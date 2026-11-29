@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:41:47Z",
+ "updated": "2026-11-29T20:59:39Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -7327,6 +7327,67 @@
    "title": "GHOST World Tour 2027 – Seul (3 koncerty)",
    "url": "https://hypebeast.com/2026/10/kenshi-yonezu-announces-global-2027-ghost-tour-dates",
    "id": "kr-2027-01-kenshi-yonezu-ghost-seoul"
+  },
+  {
+   "artist": "Anime Festival Asia Singapore 2026 (AFASG26)",
+   "title": "AFA Singapur: konwent + 3 noce koncertów, w niedzielę AFA Vocaloid Night",
+   "kind": "konwent",
+   "region": "SG",
+   "tier": 1,
+   "dateStart": "2026-11-27",
+   "dateEnd": "2026-11-29",
+   "stops": [
+    {
+     "cc": "SG",
+     "city": "Singapur",
+     "date": "2026-11-27",
+     "venue": "Suntec Singapore Convention Centre (Hall 401–406)"
+    }
+   ],
+   "lineup": [
+    "Yuki Kajiura",
+    "Kyary Pamyu Pamyu",
+    "May'n",
+    "KAF",
+    "Isekaijoucho",
+    "SACRA",
+    "Liyuu",
+    "Naomi Payton",
+    "Yuina",
+    "HoneyWorks",
+    "Hatsune Miku",
+    "kz (livetune)",
+    "Hachioji P",
+    "TeddyLoid",
+    "jon-YAKITORY",
+    "picco"
+   ],
+   "setTimes": {
+    "Yuki Kajiura": "pt 27.11 19:00",
+    "Kyary Pamyu Pamyu": "sob 28.11 19:00 (Music Fest)",
+    "KAF": "sob 28.11 19:00 (Music Fest)",
+    "HoneyWorks": "nd 29.11 19:00",
+    "kz (livetune)": "nd 29.11, AFA Vocaloid Night",
+    "Hachioji P": "nd 29.11, AFA Vocaloid Night",
+    "TeddyLoid": "nd 29.11, AFA Vocaloid Night",
+    "jon-YAKITORY": "nd 29.11, AFA Vocaloid Night",
+    "picco": "nd 29.11, AFA Vocaloid Night"
+   },
+   "about": "Największy konwent anime w Azji Płd.-Wsch. Wystawa 10–20, koncerty od 19:00: pt Yuki Kajiura LIVE vol.#22, sob AFASG26 Music Fest (Kyary, May'n, KAF i Isekaijoucho, SACRA, obsada Love Live! Superstar!!), nd HoneyWorks Vocal All Stars i AFA Vocaloid Night z Miku – DJ-sety kz (livetune), Hachioji P, TeddyLoid, jon-YAKITORY i picco.",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "wystawa S$25/dzień, koncert S$98–168 za noc"
+    },
+    {
+     "k": "Godziny",
+     "v": "wystawa 10:00–20:00, koncerty drzwi 18:00, start 19:00"
+    }
+   ],
+   "note": "Dodane ręcznie 29.11 po tweecie AFA; skan Azji nie patrzył wtedy poza Japonię i Koreę.",
+   "url": "https://animefestival.asia/afasg26",
+   "foundAt": "2026-11-29",
+   "id": "sg-2026-11-anime-festival-asia-singapore"
   }
  ]
 }

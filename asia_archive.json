@@ -1,6 +1,65 @@
 {
- "updated": "2026-10-15",
+ "updated": "2026-11-29",
  "events": [
+  {
+   "id": "asia-2026-11-29-afa-sg-vocaloid-night",
+   "artist": "AFA Vocaloid Night (AFASG26)",
+   "nameOrig": "AFA VOCALOID NIGHT feat. 初音ミク",
+   "title": "Vocaloid Night na AFA Singapur: DJ-sety kz, Hachioji P, TeddyLoid, jon-YAKITORY, picco",
+   "kind": "koncert",
+   "region": "SG",
+   "dateStart": "2026-11-29",
+   "dateEnd": "2026-11-29",
+   "stops": [
+    {
+     "date": "2026-11-29",
+     "city": "Singapur",
+     "cc": "SG",
+     "venue": "Suntec Singapore Convention Centre"
+    }
+   ],
+   "tags": [
+    "Miku",
+    "VocaP",
+    "club"
+   ],
+   "search": [
+    "AFA Vocaloid Night 2026",
+    "AFASG26 Vocaloid Night",
+    "AFA 2026 VOCALOID NIGHT 八王子P kz TeddyLoid",
+    "AFA 新加坡 2026 VOCALOID NIGHT 初音未来"
+   ],
+   "url": "https://animefestival.asia/afasg26"
+  },
+  {
+   "id": "asia-2026-11-28-afasg26-music-fest",
+   "artist": "AFASG26 Music Fest",
+   "nameOrig": "AFASG26 Music Fest",
+   "title": "Sobotni koncert AFA Singapur: Kyary, May'n, KAF i Isekaijoucho, SACRA, Love Live! Superstar!!",
+   "kind": "koncert",
+   "region": "SG",
+   "dateStart": "2026-11-28",
+   "dateEnd": "2026-11-28",
+   "stops": [
+    {
+     "date": "2026-11-28",
+     "city": "Singapur",
+     "cc": "SG",
+     "venue": "Suntec Singapore Convention Centre"
+    }
+   ],
+   "tags": [
+    "KAMITSUBAKI",
+    "KAF"
+   ],
+   "search": [
+    "AFASG26 Music Fest",
+    "AFA 2026 花譜 異世界情緒",
+    "AFA 新加坡 2026 花谱 演唱会",
+    "AFA Singapore 2026 KAF"
+   ],
+   "url": "https://animefestival.asia/afasg26"
+  },
   {
    "id": "asia-2026-10-12-kuzuha-bloody-alexandrite",
    "artist": "Kuzuha One-Man Live 'Bloody Alexandrite'",
