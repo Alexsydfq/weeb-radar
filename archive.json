@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:41:47Z",
+ "updated": "2026-11-29T05:42:29Z",
  "events": [
   {
    "id": "2026-11-miku-expo-afterparty-madrid",
@@ -23,6 +23,37 @@
     }
    ],
    "url": "https://eventosfrikis.com/2026/07/25/miku-expo-afterparty/"
+  },
+  {
+   "id": "jp-2026-11-queens-of-the-stone-age-japan",
+   "artist": "Queens of the Stone Age",
+   "title": "Trasa po Japonii: Tokio, Nagoja, Osaka",
+   "kind": "trasa",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-11-25",
+   "dateEnd": "2026-11-28",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-11-25",
+     "venue": "Zepp Haneda"
+    },
+    {
+     "cc": "JP",
+     "city": "Nagoja",
+     "date": "2026-11-26",
+     "venue": "Zepp Nagoya"
+    },
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2026-11-28",
+     "venue": "Zepp Namba"
+    }
+   ],
+   "url": "https://www.songkick.com/concerts/43322665-queens-of-the-stone-age-at-zepp-haneda"
   },
   {
    "id": "2026-11-tomohisa-yamashita-paris",
