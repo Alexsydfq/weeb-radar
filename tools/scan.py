@@ -125,7 +125,11 @@ class Http:
                     return json.loads(body) if js else body
             except urllib.error.HTTPError as e:
                 if e.code in (429, 503) and attempt < tries - 1:
-                    time.sleep(10 * (attempt + 1))
+                    # MusicBrainz odpowiada 503, gdy idziemy za szybko: zwalniamy na stałe
+                    # (do 3 s) zamiast czekać 10–20 s na każdym artyście.
+                    with self.lock:
+                        self.gap = min(self.gap * 1.5, 3.0)
+                    time.sleep(3 * (attempt + 1))
                     continue
                 if e.code in (404, 410):
                     return None
