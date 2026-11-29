@@ -1,169 +1,286 @@
 {
- "generated": "2026-11-26T04:17:56Z",
- "about": "Premiery 2026-11-12..2026-12-26 artystów z watch.json, których nie ma w music.json",
+ "generated": "2026-11-29T22:13:50Z",
+ "about": "Premiery 2026-11-15..2026-12-29 artystów z watch.json, których nie ma w music.json",
  "count": 40,
  "items": [
   {
-   "watch": "Eve (japoński wokalista)",
-   "artist": "EVE+POL",
-   "title": "UNDER",
-   "released": "2026-12-06",
+   "watch": "PolyphonicBranch",
+   "artist": "PolyphonicBranch & 初音ミク",
+   "title": "Proof of Justice",
+   "released": "2026-12-09",
+   "kind": "album",
+   "url": "https://music.apple.com/jp/album/proof-of-justice/6839907447?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "wotaku",
+   "artist": "wotaku feat. Synthesizer V AI 花響琴",
+   "title": "ナイチンゲール",
+   "released": "2026-12-09",
    "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/d9271379-4fae-4be3-a1a7-354cd3d357f7",
+   "url": "https://vocadb.net/S/1074992",
+   "source": "vocadb"
+  },
+  {
+   "watch": "wotaku",
+   "artist": "wotaku feat. 初音ミク",
+   "title": "ピヱロ",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074991",
+   "source": "vocadb"
+  },
+  {
+   "watch": "wotaku",
+   "artist": "wotaku feat. HXVOC, PASTEL",
+   "title": "蛆の、膿の、白翼の",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074990",
+   "source": "vocadb"
+  },
+  {
+   "watch": "wotaku",
+   "artist": "wotaku feat. 氷山キヨテル AI",
+   "title": "幻想期",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074989",
+   "source": "vocadb"
+  },
+  {
+   "watch": "wotaku",
+   "artist": "wotaku feat. 初音ミク",
+   "title": "darkcore",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074988",
+   "source": "vocadb"
+  },
+  {
+   "watch": "hya",
+   "artist": "hya",
+   "title": "Die Suki Simulation (feat. HATSUNE MIKU & flower) - Single",
+   "released": "2026-12-04",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/die-suki-simulation-feat-hatsune-miku-flower-single/6833352514?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "LU-NA",
+   "title": "Rain - Single",
+   "released": "2026-11-30",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/rain-single/6835784862?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Need You Needing Me - Single",
+   "released": "2026-11-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/need-you-needing-me-single/6837204964?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "It's Complicated - Single",
+   "released": "2026-11-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/its-complicated-single/6837206059?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Good Boy - Single",
+   "released": "2026-11-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/good-boy-single/6837208993?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Vane Lily",
+   "artist": "Galazee feat. SAROS II",
+   "title": "Sticky Situation",
+   "released": "2026-11-29",
+   "kind": "cover",
+   "url": "https://youtu.be/YBMYTzpH4mk",
+   "source": "vocadb"
+  },
+  {
+   "watch": "DECO*27",
+   "artist": "DECO*27 & 初音ミク",
+   "title": "Gesture - Single",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/gesture-single/6834209289?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "DECO*27",
+   "artist": "DECO*27",
+   "title": "ジェスチャ",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/57b52a04-a842-4774-a56f-d4192a415916",
    "source": "musicbrainz"
   },
   {
-   "watch": "d0tc0mmie",
-   "artist": "d0tc0mmie, GUMI & 重音テト",
-   "title": "Breakthrough!",
-   "released": "2026-12-04",
-   "kind": "album",
-   "url": "https://music.apple.com/jp/album/breakthrough/6837197058?uo=4",
+   "watch": "初星学園 (Gakuen iDOLM@STER)",
+   "artist": "初星学園, 雨夜 燕 & 有村麻央",
+   "title": "Unbalance - Single",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/unbalance-single/6833400793?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "ryo (supercell)",
+   "artist": "RYO",
+   "title": "Social Surveillance - Single",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/social-surveillance-single/6838701082?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "VISUAL ARTS / Key",
+   "artist": "鈴木このみ & VISUAL ARTS / Key",
+   "title": "Luster Piece - Single",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/luster-piece-single/6838666637?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Sasuke Haraguchi",
+   "artist": "原口沙輔 feat. ほうるり",
+   "title": "きみかぞえて",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074378",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Sasuke Haraguchi",
+   "artist": "駱駝法師, 原口沙輔, Camelots feat. ほうるり",
+   "title": "かわわたし",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074377",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Abaraya",
+   "artist": "あばらや feat. 初音ミク",
+   "title": "キレキャリオン (あばらや Remix)",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://youtu.be/EUwU9aiMZU0",
+   "source": "vocadb"
+  },
+  {
+   "watch": "AnythingBecomeMoe",
+   "artist": "Tomi feat. Synthesizer V AI 音街ウナ",
+   "title": "好きな隙間",
+   "released": "2026-11-28",
+   "kind": "cover",
+   "url": "https://youtu.be/yMLy6p1vKkU",
+   "source": "vocadb"
+  },
+  {
+   "watch": "ラプラス・ダークネス",
+   "artist": "ラプラス・ダークネス",
+   "title": "zannenzyoutourapusodexi - Single",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/zannenzyoutourapusodexi-single/6839055842?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ラプラス・ダークネス",
+   "artist": "ラプラス・ダークネス",
+   "title": "残念上等ラプソディ",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/92380dad-af83-46c0-b1c2-c17e6e917a19",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "電音部",
+   "artist": "電音部, picco & Mused",
+   "title": "May It Simple - Single",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/may-it-simple-single/6833399781?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Yakui The Maid",
+   "artist": "Yakui The Maid",
+   "title": "This is Yakui The Maid",
+   "released": "2026-11-27",
+   "kind": "album",
+   "url": "https://music.apple.com/jp/album/this-is-yakui-the-maid/6836521591?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "picco",
+   "artist": "picco, Reno, purini & Mi7s3",
+   "title": "Secret Summer (feat. Hatsune Miku, 鏡音リン, Megurine Luka & MEIKO) - Single",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/secret-summer-feat-hatsune-miku-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3-megurine-luka/6831511582?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "DECO*27",
+   "artist": "DECO*27, Hayato Yamamoto, OTOIRO feat. 初音ミク",
+   "title": "ジェスチャ",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://youtu.be/hDz5oUodoTY",
+   "source": "vocadb"
+  },
+  {
+   "watch": "0TS",
+   "artist": "0TS, Sam Ostara, JazzyWazzy feat. Bennett Fantasia",
+   "title": "Irregularity",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://youtu.be/PhOwgx9kGvg",
+   "source": "vocadb"
   },
   {
    "watch": "munina",
-   "artist": "munina",
-   "title": "Scars Became Art! (feat. KASANE TETO) - Single",
-   "released": "2026-11-28",
+   "artist": "munina feat. 重音テトSV",
+   "title": "キズがアートになっちゃった",
+   "released": "2026-11-27",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/scars-became-art-feat-kasane-teto-single/6836163068?uo=4",
+   "url": "https://youtu.be/IUWSbK_ZXDI",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Harumakigohan",
+   "artist": "はるまきごはん feat. various",
+   "title": "再会",
+   "released": "2026-11-27",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1074519",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Mili",
+   "artist": "BREXA EDGE, MILI, asu & rawfusiq",
+   "title": "Common Pulse - Single",
+   "released": "2026-11-26",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/common-pulse-single/6832966797?uo=4",
    "source": "itunes"
-  },
-  {
-   "watch": "Yoshida Yasei",
-   "artist": "吉田夜世",
-   "title": "ルルブートレグ",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072367",
-   "source": "vocadb"
-  },
-  {
-   "watch": "いのうつはSA",
-   "artist": "いのうつはSA feat. Synthesizer V AI 音街ウナ",
-   "title": "大人にはなれないの",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072801",
-   "source": "vocadb"
-  },
-  {
-   "watch": "いのうつはSA",
-   "artist": "いのうつはSA feat. Synthesizer V AI 音街ウナ",
-   "title": "はすのはな",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1070146",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Otonashi AF",
-   "artist": "音無あふ feat. 足立レイ, トモ (VoiSona Talk)",
-   "title": "ヒトデナシ",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072663",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Otonashi AF",
-   "artist": "音無あふ",
-   "title": "り♡にゅー！支配者のキャロル",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072360",
-   "source": "vocadb"
-  },
-  {
-   "watch": "はろける",
-   "artist": "はろける",
-   "title": "ふぁんぶる！",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072365",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MAMEKAKAO",
-   "artist": "豆カカオ feat. 初音ミク, Synthesizer V AI 音街ウナ",
-   "title": "L ILY",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1070167",
-   "source": "vocadb"
-  },
-  {
-   "watch": "rusino",
-   "artist": "ルシノ",
-   "title": "Dear ＊",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1072362",
-   "source": "vocadb"
-  },
-  {
-   "watch": "d0tc0mmie",
-   "artist": "d0tc0mmie feat. 夏色花梨",
-   "title": "はぃぱーかゎちー (d0tc0mmie Remix)",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1065004",
-   "source": "vocadb"
-  },
-  {
-   "watch": "NOMELON NOLEMON",
-   "artist": "NOMELON NOLEMON",
-   "title": "わたしたちのオカルト - Single",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%9F%E3%81%A1%E3%81%AE%E3%82%AA%E3%82%AB%E3%83%AB%E3%83%88-single/6832973551?uo=4",
-   "source": "itunes+musicbrainz"
-  },
-  {
-   "watch": "名取さな",
-   "artist": "名取さな",
-   "title": "Life with Sana Natori EP - EP",
-   "released": "2026-11-25",
-   "kind": "EP",
-   "url": "https://music.apple.com/jp/album/life-with-sana-natori-ep-ep/6828771907?uo=4",
-   "source": "itunes+musicbrainz"
-  },
-  {
-   "watch": "麻婆豆腐",
-   "artist": "麻婆豆腐",
-   "title": "Happy Halloween - Single",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/happy-halloween-single/6831068123?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "白銀ノエル",
-   "artist": "白銀ノエル",
-   "title": "Hikari no Umi e - Single",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/hikari-no-umi-e-single/6836187996?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "白銀ノエル",
-   "artist": "白銀ノエル",
-   "title": "ヒカリノ海ヘ",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/8faf872a-d9a2-4cf4-bda1-668a2d1eca2d",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "東京真中 (Tokyo Manaka)",
-   "artist": "東京真中, 黒うさぎ feat. 重音テトSV2",
-   "title": "プアプア",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://youtu.be/hntBfJwHjpg",
-   "source": "vocadb"
   },
   {
    "watch": "AnythingBecomeMoe",
@@ -184,40 +301,13 @@
    "source": "vocadb"
   },
   {
-   "watch": "ryo (supercell)",
-   "artist": "RYO",
-   "title": "Busutte Kotobaha, Watashiga Umarete Dekitanda. - Single",
+   "watch": "勇魚",
+   "artist": "勇魚 feat. ROSE",
+   "title": "REKNW",
    "released": "2026-11-22",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/busutte-kotobaha-watashiga-umarete-dekitanda-single/6836670579?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "picco",
-   "artist": "picco",
-   "title": "Underachieving Lover (Picco Remix) - Single",
-   "released": "2026-11-21",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/underachieving-lover-picco-remix-single/6835385551?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "HoneyWorks",
-   "artist": "Gom, HoneyWorks feat. 梵そよぎ (Unknown)",
-   "title": "99％恋愛予報",
-   "released": "2026-11-21",
-   "kind": "singiel",
-   "url": "https://youtu.be/E4_iWhKy03Y",
+   "url": "https://youtu.be/UvGbieNNygA",
    "source": "vocadb"
-  },
-  {
-   "watch": "mona（CV：夏川椎菜）",
-   "artist": "mona(CV:夏川椎菜)",
-   "title": "最強美少女は戦う☆ - Single",
-   "released": "2026-11-20",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BC%B7%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%81%AF%E6%88%A6%E3%81%86-single/6831134243?uo=4",
-   "source": "itunes+musicbrainz"
   },
   {
    "watch": "0TS",
@@ -238,21 +328,12 @@
    "source": "vocadb"
   },
   {
-   "watch": "picco",
-   "artist": "picco feat. 鏡音リン",
-   "title": "アイ情劣等生 (picco Remix)",
+   "watch": "IOSYS",
+   "artist": "IOSYS feat. Tiphyloid",
+   "title": "Convictor Yamaxanadu!",
    "released": "2026-11-20",
-   "kind": "singiel",
-   "url": "https://youtu.be/dTkZpYRjKpY",
-   "source": "vocadb"
-  },
-  {
-   "watch": "藤原ハガネ",
-   "artist": "藤原ハガネ feat. 重音テトSV",
-   "title": "コンヴェンション",
-   "released": "2026-11-20",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1065421",
+   "kind": "cover",
+   "url": "https://vocadb.net/S/1075131",
    "source": "vocadb"
   },
   {
@@ -265,15 +346,6 @@
    "source": "vocadb"
   },
   {
-   "watch": "Marasy",
-   "artist": "marasy & 初音ミク",
-   "title": "ai wo shiru - Single",
-   "released": "2026-11-19",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/ai-wo-shiru-single/6835369743?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "d0tc0mmie",
    "artist": "d0tc0mmie feat. Synthesizer V AI Megpoid, V7 AI Megpoid",
    "title": "Trending Topic",
@@ -283,85 +355,13 @@
    "source": "vocadb"
   },
   {
-   "watch": "初星学園 (Gakuen iDOLM@STER)",
-   "artist": "初星学園",
-   "title": "Gravure Solo Collection Vol.1「ねえ、言っちゃうよ。」",
+   "watch": "tamaki",
+   "artist": "TenmaRouvas feat. 鏡音リン",
+   "title": "Waste",
    "released": "2026-11-18",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/639ff568-0460-4cd5-8e33-890eb0119950",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "rumaki",
-   "artist": "rumaki",
-   "title": "Don't Swipe (feat. HATSUNE MIKU) - Single",
-   "released": "2026-11-15",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/dont-swipe-feat-hatsune-miku-single/6833873858?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "MonochroMenace",
-   "artist": "eggtan feat. Eleanor Forte Synthesizer V 2 Plus",
-   "title": "More Than Fun",
-   "released": "2026-11-15",
-   "kind": "singiel",
-   "url": "https://youtu.be/wTW6WZV2HIM",
+   "url": "https://youtu.be/rCbFSgrvJ_c",
    "source": "vocadb"
-  },
-  {
-   "watch": "いろはにほへっと あやふぶみ",
-   "artist": "いろはにほへっと あやふぶみ",
-   "title": "Gokuraku Gokigen Enbiyori - Single",
-   "released": "2026-11-14",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/gokuraku-gokigen-enbiyori-single/6829738913?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "DECO*27",
-   "artist": "DECO*27 feat. 鏡音リン, 鏡音レン",
-   "title": "愛言葉Ⅴ",
-   "released": "2026-11-14",
-   "kind": "cover",
-   "url": "https://vocadb.net/S/1062436",
-   "source": "vocadb"
-  },
-  {
-   "watch": "IDONO KAWAZU",
-   "artist": "IDONO KAWAZU & 足立レイ",
-   "title": "No-Action - Single",
-   "released": "2026-11-13",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/no-action-single/6830514270?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "AnythingBecomeMoe",
-   "artist": "color feat. Fukase (Soft)",
-   "title": "好きな隙間",
-   "released": "2026-11-13",
-   "kind": "cover",
-   "url": "https://youtu.be/gb0VJ99G-ZI",
-   "source": "vocadb"
-  },
-  {
-   "watch": "アトラスサウンドチーム",
-   "artist": "ATLUS GAME MUSIC, アトラスサウンドチーム & ユークロニア王立交響楽団",
-   "title": "Metaphor: Refantazio Orchestral Album",
-   "released": "2026-11-12",
-   "kind": "album",
-   "url": "https://music.apple.com/jp/album/metaphor-refantazio-orchestral-album/6819527207?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "アトラスサウンドチーム",
-   "artist": "アトラスサウンドチーム",
-   "title": "メタファー：リファンタジオ オーケストラアルバム",
-   "released": "2026-11-12",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/00ab6198-ef35-403f-897e-61decf893064",
-   "source": "musicbrainz"
   }
  ]
 }
