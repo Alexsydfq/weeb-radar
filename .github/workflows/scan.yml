@@ -1,7 +1,7 @@
 name: Nocny skaner API
 on:
   schedule:
-    - cron: "20 21 * * *"   # ok. 23:20 w Warszawie, przed skanem koncertów (01:00) i muzyki (05:00)
+    - cron: "17 15 * * *"   # 16:17 w Warszawie: GitHub spóźnia nocne przebiegi o 3–8 h, a wyniki mają być gotowe przed skanem o 01:00
   workflow_dispatch:
     inputs:
       limit:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/scan.py --limit "${{ inputs.limit || 0 }}" --only "${{ inputs.only || 'music,concerts,japan' }}"

@@ -55,6 +55,13 @@ COUNTRY_CC = {
 }
 DROP_PAREN = re.compile(r"dowoln|japońsk|wokalist|^vo\.|^cv|festiwal|konwent", re.I)
 
+# Limit czasu: workflow ma 75 min, więc po tylu sekundach wątki przestają brać kolejnych artystów
+# i zapisują to, co już mają (wcześniej przekroczenie godziny kasowało cały przebieg bez wyniku).
+BUDGET = int(__import__("os").environ.get("SCAN_BUDGET", "3000"))
+STARTED = time.time()
+skipped: dict[str, int] = {}
+timing: dict[str, int] = {}
+
 errors: list[str] = []
 stats: dict[str, int] = {}
 lock = threading.Lock()
@@ -113,7 +120,7 @@ class Http:
             req = urllib.request.Request(url, headers={
                 "User-Agent": self.ua, "Accept": "application/json" if js else "text/html", "Accept-Language": "en"})
             try:
-                with urllib.request.urlopen(req, timeout=30) as r:
+                with urllib.request.urlopen(req, timeout=20) as r:
                     body = r.read().decode("utf-8", "replace")
                     return json.loads(body) if js else body
             except urllib.error.HTTPError as e:
@@ -255,7 +262,9 @@ def mb_songkick(entry: str, terms: list[str], ids: dict) -> str | None:
     rec = ids.setdefault(entry, {})
     if rec.get("lock"):  # ręcznie zablokowane złe dopasowanie
         return rec.get("songkick")
-    if "songkick" in rec and rec.get("checked", "") >= (TODAY - dt.timedelta(days=30)).isoformat():
+    # 30–39 dni (rozrzut po nazwie), żeby wszyscy artyści nie wygasali tej samej nocy
+    keep = 30 + sum(map(ord, entry)) % 10
+    if "songkick" in rec and rec.get("checked", "") >= (TODAY - dt.timedelta(days=keep)).isoformat():
         return rec["songkick"]
     sk = None
     mbid = rec.get("mbid")
@@ -397,22 +406,75 @@ def load_feed():
 
 
 def known_song(c: dict, songs: list[dict]) -> bool:
+    """Czy kandydat już jest w music.json. Skan zapisuje tytuły po romanizacji („Shinka” zamiast
+    „シンカ”), więc sam tytuł nie wystarcza: liczy się też ten sam link albo ten sam artysta i dzień."""
+    if c.get("url") and any(c["url"] == s.get("url") for s in songs):
+        return True
     t = norm(re.sub(r"\s*-\s*(Single|EP)$", "", c["title"] or ""))
-    return any(t and (t in norm(s.get("title")) or norm(s.get("title")) in t) and
-               (matches(s.get("artist", ""), [c["artist"] or ""]) or matches(c["artist"] or "", [s.get("artist", "")]))
-               for s in songs)
+    if any(t and (t in norm(s.get("title")) or norm(s.get("title")) in t) and
+           (matches(s.get("artist", ""), [c["artist"] or ""]) or matches(c["artist"] or "", [s.get("artist", "")]))
+           for s in songs):
+        return True
+    return False
+
+
+def drop_known_songs(cands: list[dict], songs: list[dict]) -> list[dict]:
+    """Odrzuca znane kawałki. Gdy tytuł się nie zgadza, ale artysta z listy wydał tego dnia
+    tyle samo (albo więcej) kawałków, ile jest jego kandydatów z tego dnia, to są te same."""
+    left = [c for c in cands if not known_song(c, songs)]
+    groups: dict[tuple, list[dict]] = {}
+    for c in left:
+        groups.setdefault((c.get("watch") or c["artist"], c["released"]), []).append(c)
+    out = []
+    for (watch, day), group in groups.items():
+        terms = terms_for(watch) + [group[0]["artist"] or ""]
+        have = [s for s in songs if s.get("released") == day and
+                (matches(s.get("artist", ""), terms) or any(matches(s.get("artist", ""), [x]) for x in terms))]
+        # dwa sklepy potrafią podać ten sam kawałek pod dwiema nazwami — liczymy unikalne tytuły kandydatów
+        if not have or len(have) < len({norm(g["title"])[:8] for g in group}):
+            out.extend(group)
+    return out
+
+
+def load_reject() -> list[str]:
+    """tools/reject.json: ręcznie odrzuceni kandydaci (fragment linku albo nazwy), żeby nie wracali co noc."""
+    f = ROOT / "tools" / "reject.json"
+    if not f.exists():
+        return []
+    return [norm(x) for x in json.loads(f.read_text()).get("items", []) if x]
+
+
+def rejected(c: dict, rej: list[str]) -> bool:
+    hay = norm(" ".join(str(c.get(k) or "") for k in ("url", "name", "title", "venue", "city")))
+    return any(r and r in hay for r in rej)
+
+
+ONLINE = re.compile(r"ニコニコ動画|niconico|youtube|オンライン|online|配信", re.I)
+
+
+def event_dates(e: dict) -> tuple[str, str]:
+    ds = [d for d in [e.get("dateStart"), e.get("dateEnd")] + [s.get("date") for s in e.get("stops", [])] if d]
+    return (min(ds), max(ds)) if ds else ("", "")
 
 
 def known_event(c: dict, events: list[dict]) -> bool:
     who = [c.get("watch") or "", c.get("name") or ""]
+    terms = terms_for(who[0]) or [who[1]]
     for e in events:
-        if not (matches(e.get("artist", ""), terms_for(who[0]) or [who[1]]) or norm(e.get("artist", "")) in norm(who[1])):
+        if c.get("url") and c["url"] in (e.get("url"), e.get("tickets")):
+            return True
+        # Artysta grający na festiwalu/konwencie siedzi w line-upie albo tytule imprezy.
+        crowd = [e.get("artist", ""), e.get("title", "")] + list(e.get("lineup") or [])
+        in_crowd = any(matches(x, terms) for x in crowd) or any(
+            norm(t) and len(norm(t)) >= 4 and norm(t) in norm(" ".join(crowd)) for t in terms)
+        if not (in_crowd or norm(e.get("artist", "")) in norm(who[1])):
             continue
         dates = {e.get("dateStart"), e.get("dateEnd")} | {s.get("date") for s in e.get("stops", [])}
         cities = {norm(s.get("city", "")) for s in e.get("stops", [])}
         if c["date"] in dates or (c.get("city") and norm(c["city"]) in cities):
             return True
-        if e.get("dateStart") and e.get("dateEnd") and e["dateStart"] <= c["date"] <= e["dateEnd"]:
+        lo, hi = event_dates(e)
+        if lo and lo <= c["date"] <= (hi or lo):
             return True
     return False
 
@@ -447,11 +509,19 @@ def run_pool(label: str, entries: list[str], fn) -> list[dict]:
     res: list[dict] = []
 
     def worker():
-        for e in entries:
+        t0 = time.time()
+        for i, e in enumerate(entries):
+            if time.time() - STARTED > BUDGET:
+                with lock:
+                    skipped[label] = len(entries) - i
+                break
             r = safe(f"{label} {e}", fn, e, terms_for(e))
             if r:
                 with lock:
                     res.extend(r)
+        with lock:
+            timing[label] = int(time.time() - t0)
+        print(f"{label}: gotowe w {timing[label]} s", flush=True)
     t = threading.Thread(target=worker, name=label)
     t.start()
     return t, res
@@ -489,9 +559,16 @@ def main() -> None:
     if args.limit:
         artists = artists[: args.limit]
     # Syntezatory (Miku, Teto, 可不…) to instrumenty: premier szukamy tylko u obserwowanych twórców.
+    # Pierwsza setka (najczęściej słuchani) zawsze na początku, reszta rotuje co dzień,
+    # żeby przy limicie czasu pomijani byli co noc inni artyści.
+    head, tail = artists[:100], artists[100:]
+    if tail:
+        k = TODAY.toordinal() * 37 % len(tail)
+        artists = head + tail[k:] + tail[:k]
     music_artists = [a for a in artists if not is_synth_entry(a)]
     ids = json.loads(IDS.read_text()) if IDS.exists() else {}
     events, songs = load_feed()
+    rej = load_reject()
     OUT.mkdir(exist_ok=True)
     started = time.time()
 
@@ -521,7 +598,7 @@ def main() -> None:
         music = dedupe(music, lambda m: (norm(m["artist"])[:12], norm(re.sub(r"\s*-\s*(Single|EP)$", "", m["title"] or ""))))
         followed = followed_terms(watch["artists"], ids)
         music = [m for m in music if not synth_only(m, followed)]
-        fresh = [m for m in music if not known_song(m, songs)]
+        fresh = [m for m in drop_known_songs(music, songs) if not rejected(m, rej)]
         fresh.sort(key=lambda m: m["released"], reverse=True)
         write("music", fresh, f"Premiery {MUSIC_FROM}..{MUSIC_TO} artystów z watch.json, których nie ma w music.json")
         summary["music"] = {"found": len(music), "new": len(fresh)}
@@ -534,17 +611,20 @@ def main() -> None:
         voc_eu = [e for e in voc if e["cc"] in EUROPE]
         jp += [e for e in voc if e["cc"] in ASIA and e["category"] in ("Concert", "Festival")]  # bez klubów i targów doujin
         if "concerts" in only:
-            fresh = [e for e in eu + voc_eu if not known_event(e, events)]
+            fresh = [e for e in eu + voc_eu if not known_event(e, events) and not rejected(e, rej)]
             fresh.sort(key=lambda e: e["date"])
             write("concerts", fresh, "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json")
             summary["concerts"] = {"found": len(eu) + len(voc_eu), "new": len(fresh)}
         if "japan" in only:
             jp = dedupe(jp, lambda e: (norm(e["name"])[:30], e["date"]))
-            fresh = [e for e in jp if not known_event(e, events)]
+            fresh = [e for e in jp if not known_event(e, events) and not rejected(e, rej)
+                     and not ONLINE.search(e.get("city") or "")]  # internetowe 投稿祭 to nie lajwy
             fresh.sort(key=lambda e: e["date"])
             write("japan", fresh, "Lajwy w Japonii i Korei (Songkick, VocaDB), których nie ma w events.json")
             summary["japan"] = {"found": len(jp), "new": len(fresh)}
     summary["calls"] = stats
+    summary["timing"] = timing
+    summary["skipped"] = skipped  # artyści pominięci przez limit czasu (na wątek)
     summary["errors"] = errors
     (OUT / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     IDS.write_text(json.dumps(ids, ensure_ascii=False, indent=1, sort_keys=True))
