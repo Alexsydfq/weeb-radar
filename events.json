@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:59:39Z",
+ "updated": "2026-11-30T05:42:29Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -488,8 +488,8 @@
   {
    "about": "Irlandzki zespół noise-rockowy i post-punkowy z Dublina, dawniej występujący jako Girl Band. Trasa towarzyszy nowemu albumowi „Pugnello”.",
    "artist": "Gilla Band",
-   "changeNote": "Doszły festiwale: Primavera Sound (Barcelona, 3–5.06.2027) i Paredes de Coura (18–21.08.2027)",
-   "dateEnd": "2027-08-21",
+   "changeNote": "Doszedł Brighton 3.09.2027 (Various Brighton Venues)",
+   "dateEnd": "2027-09-03",
    "dateStart": "2026-10-07",
    "facts": [
     {
@@ -690,12 +690,18 @@
      "city": "Paredes de Coura",
      "date": "2027-08-18",
      "venue": "Paredes de Coura Festival (18–21.08)"
+    },
+    {
+     "cc": "UK",
+     "city": "Brighton",
+     "date": "2027-09-03",
+     "venue": "Various Brighton Venues"
     }
    ],
    "tickets": "https://www.ticketmaster.pl/event/gilla-band-bilety/1691255868",
    "tier": 3,
    "title": "Europa i Wielka Brytania 2027 (album „Pugnello”) + Salford i Londyn w październiku 2026",
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-11-30",
    "url": "https://www.songkick.com/artists/10184465/calendar",
    "id": "2026-10-gilla-band-europe"
   },
@@ -4791,8 +4797,8 @@
   {
    "about": "Amerykański zespół post-hardcore'owy z San Diego, znany m.in. z „King for a Day” z Kellinem Quinnem.",
    "artist": "Pierce The Veil",
-   "changeNote": "Korekta: w Berlinie 8.06 supportem Blink-182 jest Billy Talent (bez Pierce The Veil); Pierce The Veil: Mediolan 13.06 i Paryż 15.06",
-   "dateEnd": "2027-06-20",
+   "changeNote": "Doszły: Kolonia 22.06 (Palladium), Berlin 23.06 (Tempodrom), Copenhell Kopenhaga 23–26.06",
+   "dateEnd": "2027-06-26",
    "dateStart": "2027-06-13",
    "facts": [
     {
@@ -4826,7 +4832,7 @@
     "Pierce The Veil",
     "Billy Talent"
    ],
-   "note": "Występy w roli supportu Blink-182: Mediolan (I-Days, 13.06.2027) i Paryż (La Défense Arena, 15.06.2027), plus festiwale Southside i Hurricane 18.06. Wg NME na berlińskiej Waldbühne (8.06.2027) supportem jest Billy Talent, nie Pierce The Veil.",
+   "note": "Występy jako support Blink-182 (Mediolan, Paryż, Southside, Hurricane) oraz własne koncerty w Kolonii (Palladium 22.06) i Berlinie (Tempodrom 23.06) i festiwal Copenhell w Kopenhadze (23–26.06.2027), wg Songkick. Wg NME w Berlinie 8.06 supportem Blink-182 jest Billy Talent, nie Pierce The Veil.",
    "stops": [
     {
      "cc": "IT",
@@ -4851,12 +4857,30 @@
      "city": "Scheeßel",
      "date": "2027-06-18",
      "venue": "Hurricane Festival (18–20.06)"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-06-22",
+     "venue": "Palladium"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-06-23",
+     "venue": "Tempodrom"
+    },
+    {
+     "cc": "DK",
+     "city": "Kopenhaga",
+     "date": "2027-06-23",
+     "venue": "Copenhell, Refshaleøen (23–26.06)"
     }
    ],
    "tickets": "https://www.jambase.com/show/blink-182-waldbuhne-20270608",
    "tier": 3,
    "title": "Support na europejskich koncertach Blink-182 (z Billy Talent)",
-   "updatedAt": "2026-10-13",
+   "updatedAt": "2026-11-30",
    "url": "https://www.nme.com/?p=3952430",
    "id": "2027-06-pierce-the-veil-blink-182-europe"
   },
@@ -7329,21 +7353,22 @@
    "id": "kr-2027-01-kenshi-yonezu-ghost-seoul"
   },
   {
+   "about": "Największy konwent anime w Azji Płd.-Wsch. Wystawa 10–20, koncerty od 19:00: pt Yuki Kajiura LIVE vol.#22, sob AFASG26 Music Fest (Kyary, May'n, KAF i Isekaijoucho, SACRA, obsada Love Live! Superstar!!), nd HoneyWorks Vocal All Stars i AFA Vocaloid Night z Miku – DJ-sety kz (livetune), Hachioji P, TeddyLoid, jon-YAKITORY i picco.",
    "artist": "Anime Festival Asia Singapore 2026 (AFASG26)",
-   "title": "AFA Singapur: konwent + 3 noce koncertów, w niedzielę AFA Vocaloid Night",
-   "kind": "konwent",
-   "region": "SG",
-   "tier": 1,
-   "dateStart": "2026-11-27",
    "dateEnd": "2026-11-29",
-   "stops": [
+   "dateStart": "2026-11-27",
+   "facts": [
     {
-     "cc": "SG",
-     "city": "Singapur",
-     "date": "2026-11-27",
-     "venue": "Suntec Singapore Convention Centre (Hall 401–406)"
+     "k": "Bilety",
+     "v": "wystawa S$25/dzień, koncert S$98–168 za noc"
+    },
+    {
+     "k": "Godziny",
+     "v": "wystawa 10:00–20:00, koncerty drzwi 18:00, start 19:00"
     }
    ],
+   "foundAt": "2026-11-29",
+   "kind": "konwent",
    "lineup": [
     "Yuki Kajiura",
     "Kyary Pamyu Pamyu",
@@ -7362,31 +7387,30 @@
     "jon-YAKITORY",
     "picco"
    ],
+   "note": "Dodane ręcznie 29.11 po tweecie AFA; skan Azji nie patrzył wtedy poza Japonię i Koreę.",
+   "region": "SG",
    "setTimes": {
-    "Yuki Kajiura": "pt 27.11 19:00",
-    "Kyary Pamyu Pamyu": "sob 28.11 19:00 (Music Fest)",
-    "KAF": "sob 28.11 19:00 (Music Fest)",
-    "HoneyWorks": "nd 29.11 19:00",
-    "kz (livetune)": "nd 29.11, AFA Vocaloid Night",
     "Hachioji P": "nd 29.11, AFA Vocaloid Night",
+    "HoneyWorks": "nd 29.11 19:00",
+    "KAF": "sob 28.11 19:00 (Music Fest)",
+    "Kyary Pamyu Pamyu": "sob 28.11 19:00 (Music Fest)",
     "TeddyLoid": "nd 29.11, AFA Vocaloid Night",
+    "Yuki Kajiura": "pt 27.11 19:00",
     "jon-YAKITORY": "nd 29.11, AFA Vocaloid Night",
+    "kz (livetune)": "nd 29.11, AFA Vocaloid Night",
     "picco": "nd 29.11, AFA Vocaloid Night"
    },
-   "about": "Największy konwent anime w Azji Płd.-Wsch. Wystawa 10–20, koncerty od 19:00: pt Yuki Kajiura LIVE vol.#22, sob AFASG26 Music Fest (Kyary, May'n, KAF i Isekaijoucho, SACRA, obsada Love Live! Superstar!!), nd HoneyWorks Vocal All Stars i AFA Vocaloid Night z Miku – DJ-sety kz (livetune), Hachioji P, TeddyLoid, jon-YAKITORY i picco.",
-   "facts": [
+   "stops": [
     {
-     "k": "Bilety",
-     "v": "wystawa S$25/dzień, koncert S$98–168 za noc"
-    },
-    {
-     "k": "Godziny",
-     "v": "wystawa 10:00–20:00, koncerty drzwi 18:00, start 19:00"
+     "cc": "SG",
+     "city": "Singapur",
+     "date": "2026-11-27",
+     "venue": "Suntec Singapore Convention Centre (Hall 401–406)"
     }
    ],
-   "note": "Dodane ręcznie 29.11 po tweecie AFA; skan Azji nie patrzył wtedy poza Japonię i Koreę.",
+   "tier": 1,
+   "title": "AFA Singapur: konwent + 3 noce koncertów, w niedzielę AFA Vocaloid Night",
    "url": "https://animefestival.asia/afasg26",
-   "foundAt": "2026-11-29",
    "id": "sg-2026-11-anime-festival-asia-singapore"
   }
  ]

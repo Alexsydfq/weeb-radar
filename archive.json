@@ -1,6 +1,70 @@
 {
- "updated": "2026-11-29T05:42:29Z",
+ "updated": "2026-11-30T05:42:29Z",
  "events": [
+  {
+   "id": "2026-11-hololive-meet-super-karaoke-party-dreamhack-stockholm",
+   "artist": "hololive Meet SUPER KARAOKE PARTY @ DreamHack Stockholm 2026",
+   "title": "Europejska premiera hololive Meet: karaoke party, stoisko, panele i meet & greety",
+   "kind": "konwent",
+   "tier": 3,
+   "dateStart": "2026-11-27",
+   "dateEnd": "2026-11-29",
+   "stops": [
+    {
+     "cc": "SE",
+     "city": "Sztokholm",
+     "date": "2026-11-27",
+     "venue": "Stockholmsmässan, Älvsjö"
+    }
+   ],
+   "lineup": [
+    "Mori Calliope",
+    "Nerissa Ravencroft",
+    "Elizabeth Rose Bloodflame",
+    "Tsunomaki Watame",
+    "Airani Iofifteen",
+    "Gigi Murin",
+    "Rindo Chihaya"
+   ],
+   "url": "https://hololive.hololivepro.com/en/news/20261019-01-239/"
+  },
+  {
+   "id": "sg-2026-11-anime-festival-asia-singapore",
+   "artist": "Anime Festival Asia Singapore 2026 (AFASG26)",
+   "title": "AFA Singapur: konwent + 3 noce koncertów, w niedzielę AFA Vocaloid Night",
+   "kind": "konwent",
+   "region": "SG",
+   "tier": 1,
+   "dateStart": "2026-11-27",
+   "dateEnd": "2026-11-29",
+   "stops": [
+    {
+     "cc": "SG",
+     "city": "Singapur",
+     "date": "2026-11-27",
+     "venue": "Suntec Singapore Convention Centre (Hall 401–406)"
+    }
+   ],
+   "lineup": [
+    "Yuki Kajiura",
+    "Kyary Pamyu Pamyu",
+    "May'n",
+    "KAF",
+    "Isekaijoucho",
+    "SACRA",
+    "Liyuu",
+    "Naomi Payton",
+    "Yuina",
+    "HoneyWorks",
+    "Hatsune Miku",
+    "kz (livetune)",
+    "Hachioji P",
+    "TeddyLoid",
+    "jon-YAKITORY",
+    "picco"
+   ],
+   "url": "https://animefestival.asia/afasg26"
+  },
   {
    "id": "2026-11-miku-expo-afterparty-madrid",
    "artist": "Miku Expo Afterparty (Atomic Pixel Party)",
@@ -330,6 +394,30 @@
     "VJ Yuu"
    ],
    "url": "https://www.facebook.com/inbastyle/"
+  },
+  {
+   "id": "2026-11-demon-slayer-in-concert-benelux",
+   "artist": "Demon Slayer: Kimetsu no Yaiba in Concert",
+   "title": "Orkiestrowy koncert z muzyką z anime: Rotterdam i Bruksela",
+   "kind": "symfoniczny",
+   "tier": 2,
+   "dateStart": "2026-11-06",
+   "dateEnd": "2026-11-29",
+   "stops": [
+    {
+     "cc": "NL",
+     "city": "Rotterdam",
+     "date": "2026-11-06",
+     "venue": "De Doelen"
+    },
+    {
+     "cc": "BE",
+     "city": "Bruksela",
+     "date": "2026-11-29",
+     "venue": "ING Arena"
+    }
+   ],
+   "url": "https://www.dutchcomiccon.com/?p=256934"
   },
   {
    "id": "2026-11-jimmy-gnecco-france-spain",
