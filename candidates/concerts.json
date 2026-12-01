@@ -1,51 +1,6 @@
 {
- "generated": "2026-11-29T22:14:05Z",
+ "generated": "2026-12-01T06:17:07Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 4,
- "items": [
-  {
-   "watch": "Pierce The Veil",
-   "name": "Pierce the Veil @ Palladium",
-   "date": "2027-06-22",
-   "dateEnd": "2027-06-22",
-   "city": "Cologne",
-   "cc": "DE",
-   "venue": "Palladium",
-   "url": "https://www.songkick.com/festivals/3815402-pierce-the-veil-europe/id/43535802-pierce-the-veil--europe-2027",
-   "source": "songkick"
-  },
-  {
-   "watch": "Pierce The Veil",
-   "name": "Pierce the Veil @ Tempodrom",
-   "date": "2027-06-23",
-   "dateEnd": "2027-06-23",
-   "city": "Berlin",
-   "cc": "DE",
-   "venue": "Tempodrom",
-   "url": "https://www.songkick.com/concerts/43541531-pierce-the-veil-at-tempodrom",
-   "source": "songkick"
-  },
-  {
-   "watch": "Pierce The Veil",
-   "name": "Pierce the Veil @ Refshaleøen",
-   "date": "2027-06-23",
-   "dateEnd": "2027-06-26",
-   "city": "Copenhagen",
-   "cc": "DK",
-   "venue": "Refshaleøen",
-   "url": "https://www.songkick.com/festivals/49231-copenhell/id/43451517-copenhell-2027",
-   "source": "songkick"
-  },
-  {
-   "watch": "Gilla Band",
-   "name": "Gilla Band @ Various Brighton Venues",
-   "date": "2027-09-03",
-   "dateEnd": "2027-09-03",
-   "city": "Brighton",
-   "cc": "UK",
-   "venue": "Various Brighton Venues",
-   "url": "https://www.songkick.com/concerts/43543609-gilla-band-at-various-brighton-venues",
-   "source": "songkick"
-  }
- ]
+ "count": 0,
+ "items": []
 }

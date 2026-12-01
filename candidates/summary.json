@@ -1,69 +1,42 @@
 {
- "generated": "2026-11-29T22:13:50Z",
- "artists": 482,
- "seconds": 3004,
+ "generated": "2026-12-01T06:17:05Z",
+ "artists": 488,
+ "seconds": 1673,
  "music": {
-  "found": 119,
-  "new": 40
+  "found": 126,
+  "new": 20
  },
  "concerts": {
-  "found": 71,
-  "new": 4
+  "found": 70,
+  "new": 0
  },
  "japan": {
   "found": 9,
   "new": 2
  },
  "calls": {
-  "vocadb_calls": 245,
-  "songkick_calls": 148,
-  "itunes_calls": 461,
-  "errors": 34,
-  "mb_calls": 189
+  "vocadb_calls": 256,
+  "itunes_calls": 467,
+  "songkick_calls": 150,
+  "errors": 9,
+  "mb_calls": 469
  },
  "timing": {
-  "vocadb": 98,
-  "songkick": 147,
-  "itunes": 1426,
-  "mb": 3004
+  "vocadb": 107,
+  "songkick": 239,
+  "itunes": 1468,
+  "mb": 1673
  },
- "skipped": {
-  "mb": 238
- },
+ "skipped": {},
  "errors": [
   "mb Nanahira: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb r-906: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 花譜 (KAF) / V.W.P / KAMITSUBAKI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb BABYMETAL: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Camellia: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb cosMo@Bousou-P: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Kairiki Bear: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb wotaku: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Sasuke Haraguchi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Machico: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Something's off with my Vocaloid: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ヒゲドライバー (Hige Driver): HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb FLAVOR FOLEY: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Gorillaz: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb LCD Soundsystem: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb BilliumMoto: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ビートまりお: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb PSYQUI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Hachioji P: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 天音かなた: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ぽて: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Kid Cudi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Electric Light Orchestra: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb UtataP: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Nanahoshikanngenngakudan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 美波: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb いろはにほへっと あやふぶみ: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb tanaka B: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb SHIN-SHINJUKU GR SCHOOL: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Shinsei Kamattechan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb wowaka: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Sana Natori: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb ワンダーランズ×ショウタイム: HTTPError HTTP Error 503: Service Temporarily Unavailable",
   "mb YUKIYANAGI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ヴィヴィ(Vo.八木海莉): HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Nagi Nemoto: HTTPError HTTP Error 503: Service Temporarily Unavailable"
+  "mb Aimer: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb 100 gecs: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Kuishinboakachan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb ChibaNyan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb 勇魚: HTTPError HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

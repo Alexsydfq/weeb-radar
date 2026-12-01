@@ -375,6 +375,16 @@
   "songkick": null,
   "vocadb": 7368
  },
+ "ChibaNyan": {
+  "checked": "2026-12-01",
+  "mbid": null,
+  "names": [
+   "ChibaNyan",
+   "チバニャン"
+  ],
+  "songkick": null,
+  "vocadb": 131848
+ },
  "Chinozo": {
   "checked": "2026-11-09",
   "mbid": "cb10652f-7737-423a-be59-d4706919729c",
@@ -1763,6 +1773,15 @@
   ],
   "songkick": null,
   "vocadb": 91914
+ },
+ "PAS TASTA": {
+  "checked": "2026-12-01",
+  "mbid": "7a15b5b3-04f7-489b-8311-d8e5cf3de178",
+  "names": [
+   "PAS TASTA"
+  ],
+  "songkick": null,
+  "vocadb": 128986
  },
  "PEOPLE 1": {
   "checked": "2026-11-09",
@@ -3570,6 +3589,20 @@
   "songkick": null,
   "vocadb": 1159
  },
+ "やしきん": {
+  "checked": "2026-12-01",
+  "mbid": "0849420a-6d95-49ac-90aa-e665458435fa",
+  "names": [
+   "AccelP",
+   "Kobayashi Kouta",
+   "Yashikin",
+   "やしきん",
+   "アクセルP",
+   "小林康太"
+  ],
+  "songkick": null,
+  "vocadb": 2512
+ },
  "るるどらいおん": {
   "checked": "2026-11-09",
   "mbid": "7ea0f000-86e2-470b-80f7-5295a32ab176",
@@ -3968,6 +4001,16 @@
   "songkick": null,
   "vocadb": null
  },
+ "吉本おじさん": {
+  "checked": "2026-12-01",
+  "mbid": "c1ff02b4-e637-4afd-a165-3263b4d80795",
+  "names": [
+   "Yoshimoto Ojisan",
+   "吉本おじさん"
+  ],
+  "songkick": null,
+  "vocadb": 159399
+ },
  "吉田夜世": {
   "checked": "2026-11-09",
   "mbid": "25428ac3-d4be-49e4-98fe-6a131218c153",
@@ -4019,6 +4062,19 @@
   "mbid": "5304247c-e212-41cf-8121-b428ff7f7d31",
   "songkick": null,
   "vocadb": null
+ },
+ "大漠波新": {
+  "checked": "2026-12-01",
+  "mbid": "8270b625-7866-4a05-be9a-cb004a02e056",
+  "names": [
+   "Daibaku Hashin",
+   "Daibakuhashin",
+   "VocaStarP",
+   "大漠波新",
+   "다이바쿠하신"
+  ],
+  "songkick": null,
+  "vocadb": 86760
  },
  "天音かなた": {
   "checked": "2026-11-09",
@@ -4211,6 +4267,12 @@
   ],
   "songkick": null,
   "vocadb": 64434
+ },
+ "玉姫": {
+  "checked": "2026-12-01",
+  "mbid": "c6b5152c-134b-40a0-bd98-4a26f8e91671",
+  "songkick": null,
+  "vocadb": null
  },
  "理芽": {
   "checked": "2026-11-09",
