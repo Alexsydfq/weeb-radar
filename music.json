@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:42:29Z",
+ "updated": "2026-12-01T05:42:14Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -170,6 +170,18 @@
    "id": "hya-die-suki-simulation"
   },
   {
+   "about": "*Luna (LU-NA) to wokalistka i producentka z sceny eurobeat/j-pop dance, znana z remiksów i piosenek w stylu anime.",
+   "artist": "*Luna",
+   "foundAt": "2026-12-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Singiel dance-pop wydany 30 listopada 2026.",
+   "title": "Rain",
+   "url": "https://music.apple.com/jp/album/rain-single/6835784862?uo=4",
+   "id": "lu-na-rain"
+  },
+  {
    "about": "Galazee – twórca z kręgu vocaloidowego/syntezatorów głosu (lista: Vane Lily).",
    "artist": "Galazee feat. SAROS II",
    "foundAt": "2026-11-30",
@@ -180,6 +192,42 @@
    "title": "Sticky Situation",
    "url": "https://youtu.be/YBMYTzpH4mk",
    "id": "galazee-saros-ii-sticky-situation"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-29",
+   "songAbout": "Jeden z trzech singli wydanych 29 listopada 2026.",
+   "title": "Good Boy",
+   "url": "https://music.apple.com/jp/album/good-boy-single/6837208993?uo=4",
+   "id": "luna-good-boy"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-29",
+   "songAbout": "Jeden z trzech singli wydanych 29 listopada 2026.",
+   "title": "It's Complicated",
+   "url": "https://music.apple.com/jp/album/its-complicated-single/6837206059?uo=4",
+   "id": "luna-its-complicated"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-29",
+   "songAbout": "Jeden z trzech singli wydanych 29 listopada 2026.",
+   "title": "Need You Needing Me",
+   "url": "https://music.apple.com/jp/album/need-you-needing-me-single/6837204964?uo=4",
+   "id": "luna-need-you-needing-me"
   },
   {
    "about": "Abaraya – producent vocaloidowy.",
@@ -5220,78 +5268,6 @@
    "title": "This is What My Silence Means",
    "url": "https://open.spotify.com/album/1SDUMJhP6S3sQwA6XUWyhS",
    "id": "unlike-pluto-this-is-what-my-silence-means"
-  },
-  {
-   "about": "初星学園 (Hatsuboshi Gakuen) to szyld, pod którym ukazuje się muzyka z gry Gakuen iDOLM@STER od Bandai Namco. Piosenki idolek śpiewają aktorki głosowe, a piszą je m.in. znani producenci vocaloidowi.",
-   "artist": "初星学園",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Kolejny singiel z cyklu wydawnictw gry: utwór „Agitato” (3:22) w wersji wokalnej i instrumentalnej.",
-   "title": "Agitato",
-   "url": "https://open.spotify.com/album/1w9mZyiRekrAOlwJuhSdhw",
-   "id": "hatsuboshi-gakuen-agitato"
-  },
-  {
-   "about": "Producent piosenek z syntezatorami śpiewu, autor m.in. „PUPPET MUPPET”, „フレネミーム” i „フェイクダンス”.",
-   "artist": "nekozume",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Jednoutworowy singiel cyfrowy z wokalem dwóch syntezatorów śpiewu: Kasane Teto i Ui. Następca wydanego 14 września „PUPPET MUPPET”.",
-   "title": "Yes or No (feat. KASANE TETO & Ui)",
-   "url": "https://open.spotify.com/album/5ehOgrACgdmtHhPfeeUd2A",
-   "id": "nekozume-yes-or-no"
-  },
-  {
-   "about": "Producentka Otonashi AF, Yoshida Yoru i zespół Bokagaku (ボカ学) tworzą wspólny, eklektyczny utwór.",
-   "artist": "音無あふ, 吉田夜世, ボカ学 feat. 足立レイ, 重音テトSV",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Taneczny utwór z głosami Adachi Rei i Kasane Teto SV; premiera na YouTube.",
-   "title": "FLEX☆DANCE",
-   "url": "https://youtu.be/7YlhM6OCHBs",
-   "id": "otonashi-af-flex-dance"
-  },
-  {
-   "about": "Pentakill to metalowy zespół z uniwersum League of Legends.",
-   "artist": "League of Legends Music & Pentakill",
-   "foundAt": "2026-10-14",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Motyw przewodni Mistrzostw Świata LoL 2026.",
-   "title": "2026 World Championship Theme",
-   "url": "https://music.apple.com/jp/album/2026-world-championship-theme-single/6817972543?uo=4",
-   "id": "pentakill-2026-world-championship-theme"
-  },
-  {
-   "about": "THØRNS to twórca z anglojęzycznej sceny vocal synth, publikujący single z gościnnym udziałem syntezatorów śpiewu i innych producentów.",
-   "artist": "THØRNS",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Trzyminutowy singiel z udziałem Yuma; pierwsze wydawnictwo THØRNS od czerwcowego „Golden Child”.",
-   "title": "Ratatata",
-   "url": "https://open.spotify.com/album/02nfnslnV9se9SH3cKEwR4",
-   "id": "thorns-ratatata"
-  },
-  {
-   "about": "Yunosuke to producent vocaloidowy tworzący taneczną elektronikę, znany m.in. z „PaIII.SENSATION” i „PaIII.AGITATION”.",
-   "artist": "Yunosuke",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-01",
-   "songAbout": "Nowy singiel z wokalem syntezatora Hanakuma Chifuyu; następca lipcowego „Mala”.",
-   "title": "Me, the moon, and the canvas",
-   "url": "https://open.spotify.com/album/5O42VfWzKngudVN7p16ZW6",
-   "id": "yunosuke-me-the-moon-and-the-canvas"
   }
  ]
 }
