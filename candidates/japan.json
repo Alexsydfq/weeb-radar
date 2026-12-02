@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-01T06:17:08Z",
+ "generated": "2026-12-02T13:35:59Z",
  "about": "Lajwy w Japonii i Korei (Songkick, VocaDB), których nie ma w events.json",
  "count": 2,
  "items": [
-  {
-   "watch": "Broken By The Scream",
-   "name": "Broken By The Scream @ Aoyama RizM",
-   "date": "2027-01-24",
-   "dateEnd": "2027-01-24",
-   "city": "Tokyo",
-   "cc": "JP",
-   "venue": "Aoyama RizM",
-   "url": "https://www.songkick.com/concerts/43545285-broken-by-the-scream-at-aoyama-rizm",
-   "source": "songkick"
-  },
   {
    "watch": null,
    "name": "初音ミクシンフォニー 2027 横浜",
    "date": "2027-03-13",
    "dateEnd": null,
    "city": "横浜国際平和会議場",
+   "cc": "JP",
+   "category": "Concert",
+   "url": "https://x.com/mikusymphony/status/2108885503928095114",
+   "source": "vocadb"
+  },
+  {
+   "watch": null,
+   "name": "初音ミクシンフォニー 2027 東京",
+   "date": "2027-04-10",
+   "dateEnd": null,
+   "city": "東京オペラシティ コンサートホール",
    "cc": "JP",
    "category": "Concert",
    "url": "https://x.com/mikusymphony/status/2108885503928095114",

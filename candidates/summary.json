@@ -1,42 +1,39 @@
 {
- "generated": "2026-12-01T06:17:05Z",
+ "generated": "2026-12-02T13:35:57Z",
  "artists": 488,
- "seconds": 1673,
+ "seconds": 1728,
  "music": {
-  "found": 126,
-  "new": 20
+  "found": 137,
+  "new": 24
  },
  "concerts": {
-  "found": 70,
-  "new": 0
+  "found": 74,
+  "new": 2
  },
  "japan": {
-  "found": 9,
+  "found": 10,
   "new": 2
  },
  "calls": {
-  "vocadb_calls": 256,
+  "songkick_calls": 148,
   "itunes_calls": 467,
-  "songkick_calls": 150,
-  "errors": 9,
-  "mb_calls": 469
+  "vocadb_calls": 250,
+  "mb_calls": 461,
+  "errors": 6
  },
  "timing": {
-  "vocadb": 107,
-  "songkick": 239,
-  "itunes": 1468,
-  "mb": 1673
+  "vocadb": 98,
+  "songkick": 147,
+  "itunes": 1445,
+  "mb": 1728
  },
  "skipped": {},
  "errors": [
-  "mb Nanahira: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Sana Natori: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ワンダーランズ×ショウタイム: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb YUKIYANAGI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Aimer: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 100 gecs: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Kuishinboakachan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ChibaNyan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 勇魚: HTTPError HTTP Error 503: Service Temporarily Unavailable"
+  "mb NANAOAKARI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb DIVELA: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb maoneko: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Jin (Shizen no Teki-P): URLError <urlopen error [Errno 104] Connection reset by peer>",
+  "mb P丸様｡: URLError <urlopen error [Errno 104] Connection reset by peer>",
+  "mb KAFKA: HTTPError HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

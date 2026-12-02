@@ -1,25 +1,97 @@
 {
- "generated": "2026-12-01T06:17:05Z",
- "about": "Premiery 2026-11-17..2026-12-31 artystów z watch.json, których nie ma w music.json",
- "count": 20,
+ "generated": "2026-12-02T13:35:57Z",
+ "about": "Premiery 2026-11-18..2027-01-01 artystów z watch.json, których nie ma w music.json",
+ "count": 24,
  "items": [
   {
-   "watch": "LiSA",
-   "artist": "LISA",
-   "title": "Christmas Came Early",
-   "released": "2026-12-03",
+   "watch": "YUKIYANAGI",
+   "artist": "YUKIYANAGI & WE DIE YOUNG",
+   "title": "Parallel Motion - Single",
+   "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/cde9015e-5fb4-4f93-b9da-c0c13f6a80eb",
+   "url": "https://music.apple.com/jp/album/parallel-motion-single/6830867799?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Chinozo",
+   "artist": "Chinozo",
+   "title": "Mechanical Dance - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/mechanical-dance-single/6840595200?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "博衣こより",
+   "artist": "博衣こより",
+   "title": "Chemical Spark",
+   "released": "2026-12-02",
+   "kind": "album",
+   "url": "https://music.apple.com/jp/album/chemical-spark/6832830854?uo=4",
+   "source": "itunes+musicbrainz"
+  },
+  {
+   "watch": "Massive New Krew",
+   "artist": "電音部, 池袋電音部, MY NEW GEAR, 中村さんそ, Massive New Krew & ケンモチヒデフミ",
+   "title": "Itadaki Babel (Massive New Krew Remix) [Sizukusa Temari Version] - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/itadaki-babel-massive-new-krew-remix-sizukusa-temari/6837242239?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ナユタン星人",
+   "artist": "ナユタン星人",
+   "title": "Compass - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/compass-single/6839522904?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "MARUMOCHI from HoneyWorks",
+   "artist": "MARUMOCHI from HoneyWorks",
+   "title": "初恋リプライ (feat. 佐藤こはる(CV:伊藤美来)) - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4-feat-%E4%BD%90%E8%97%A4%E3%81%93%E3%81%AF%E3%82%8B-cv-%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5-single/6835699725?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "はしメロ",
+   "artist": "はしメロ",
+   "title": "エメラルド - EP",
+   "released": "2026-12-02",
+   "kind": "EP",
+   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "花冷え。",
+   "artist": "花冷え。",
+   "title": "UMAMI",
+   "released": "2026-12-02",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/0175c38f-6775-420e-9fb2-c6031bff3ac3",
    "source": "musicbrainz"
   },
   {
-   "watch": "IDONO KAWAZU",
-   "artist": "IDONO KAWAZU",
-   "title": "Loss of Frog",
+   "watch": "cosMo@Bousou-P",
+   "artist": "Various artists",
+   "title": "ラシンバース",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://youtu.be/JPB55fswHHM",
+   "source": "vocadb"
+  },
+  {
+   "watch": "MORE MORE JUMP! / Project SEKAI",
+   "artist": "Kai, MORE MORE JUMP! feat. various",
+   "title": "ラプラスショコラ",
    "released": "2026-12-01",
-   "kind": "album",
-   "url": "https://music.apple.com/jp/album/loss-of-frog/6836071673?uo=4",
-   "source": "itunes"
+   "kind": "cover",
+   "url": "https://vocadb.net/S/1076123",
+   "source": "vocadb"
   },
   {
    "watch": "VocaloKAT",
@@ -31,58 +103,22 @@
    "source": "vocadb"
   },
   {
-   "watch": "電音部",
-   "artist": "輝きノスタルジア & 電音部",
-   "title": "Samishii Nettaigyo (Cover) - Single",
+   "watch": "RiraN",
+   "artist": "RiraN & Xeno",
+   "title": "Maboroshi",
    "released": "2026-11-30",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/samishii-nettaigyo-cover-single/6823004816?uo=4",
+   "kind": "album",
+   "url": "https://music.apple.com/jp/album/maboroshi/6835426352?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "Ryu*",
-   "artist": "Ryu",
-   "title": "I Cried So Hard That I Couldn’t Breathe (Fragile) - Single",
+   "watch": "100 gecs",
+   "artist": "100 gecs",
+   "title": "Sensimilla",
    "released": "2026-11-30",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/i-cried-so-hard-that-i-couldnt-breathe-fragile-single/6839144707?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "tofubeats",
-   "artist": "tofubeats",
-   "title": "Superlight (feat. Tokkuri & SKRYU) - Single",
-   "released": "2026-11-30",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/superlight-feat-tokkuri-skryu-single/6836656151?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Chinozo",
-   "artist": "Chinozo feat. 足立レイ",
-   "title": "メカニカルダンス",
-   "released": "2026-11-30",
-   "kind": "singiel",
-   "url": "https://youtu.be/yBKJAMpSRiw",
-   "source": "vocadb"
-  },
-  {
-   "watch": "KAFKA",
-   "artist": "EGO_AGNOSTICA feat. AVER",
-   "title": "All This Anger Used To Be Love",
-   "released": "2026-11-30",
-   "kind": "singiel",
-   "url": "https://youtu.be/e3owz0fhJkM",
-   "source": "vocadb"
-  },
-  {
-   "watch": "大漠波新",
-   "artist": "大漠波新",
-   "title": "Mysterious Trend - Single",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/mysterious-trend-single/6839990413?uo=4",
-   "source": "itunes"
+   "url": "https://musicbrainz.org/release-group/952f4a97-38f3-464a-8989-e746f79c8af0",
+   "source": "musicbrainz"
   },
   {
    "watch": "AnythingBecomeMoe",
@@ -91,24 +127,6 @@
    "released": "2026-11-28",
    "kind": "cover",
    "url": "https://youtu.be/yMLy6p1vKkU",
-   "source": "vocadb"
-  },
-  {
-   "watch": "大漠波新",
-   "artist": "大漠波新",
-   "title": "See You Around (feat. KASANE TETO & HATSUNE MIKU) - Single",
-   "released": "2026-11-27",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/see-you-around-feat-kasane-teto-hatsune-miku-single/6839074749?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "大漠波新",
-   "artist": "大漠波新, yasai31 feat. various",
-   "title": "ふしぎなかぜ ",
-   "released": "2026-11-27",
-   "kind": "singiel",
-   "url": "https://youtu.be/1Ma8U1G6vOs",
    "source": "vocadb"
   },
   {
@@ -121,12 +139,39 @@
    "source": "vocadb"
   },
   {
-   "watch": "Vane Lily",
-   "artist": "Adrian Shephard feat. Synthesizer V (Unknown)",
-   "title": "Broken Vanity",
-   "released": "2026-11-27",
+   "watch": "東京真中 (Tokyo Manaka)",
+   "artist": "東京真中",
+   "title": "Poor Poor",
+   "released": "2026-11-25",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/91cb9645-a774-4d57-acbb-61f2d37b3505",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "東京真中 (Tokyo Manaka)",
+   "artist": "東京真中, 黒うさぎ feat. 重音テトSV2",
+   "title": "プアプア",
+   "released": "2026-11-25",
+   "kind": "singiel",
+   "url": "https://youtu.be/x5jKEm6OqRU",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Eve (japoński wokalista)",
+   "artist": "Eve",
+   "title": "AIYOU",
+   "released": "2026-11-25",
+   "kind": "EP",
+   "url": "https://musicbrainz.org/release-group/b7ef5d86-b4a6-4cac-9bca-98914e821586",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "AnythingBecomeMoe",
+   "artist": "2terP feat. 爪 愛夢歩",
+   "title": "制作期間",
+   "released": "2026-11-24",
    "kind": "cover",
-   "url": "https://youtu.be/7PNWRj4XZgo",
+   "url": "https://youtu.be/aIWZRBpdUoc",
    "source": "vocadb"
   },
   {
@@ -136,15 +181,6 @@
    "released": "2026-11-23",
    "kind": "cover",
    "url": "https://youtu.be/CRNaS9_XNvY",
-   "source": "vocadb"
-  },
-  {
-   "watch": "やしきん",
-   "artist": "やしきん feat. 梵そよぎ (Unknown)",
-   "title": "Dream Traveler",
-   "released": "2026-11-21",
-   "kind": "singiel",
-   "url": "https://youtu.be/N_NS5T3D5og",
    "source": "vocadb"
   },
   {

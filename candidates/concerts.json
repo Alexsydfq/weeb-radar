@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-01T06:17:07Z",
+ "generated": "2026-12-02T13:35:59Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 0,
- "items": []
+ "count": 2,
+ "items": [
+  {
+   "watch": "ALT BLK ERA",
+   "name": "ALT BLK ERA @ Gunnersbury Park",
+   "date": "2027-07-23",
+   "dateEnd": "2027-07-23",
+   "city": "London",
+   "cc": "UK",
+   "venue": "Gunnersbury Park",
+   "url": "https://www.songkick.com/concerts/43541605-rock-n-roll-circus-at-gunnersbury-park",
+   "source": "songkick"
+  },
+  {
+   "watch": "LCD Soundsystem",
+   "name": "LCD Soundsystem @ Curraghmore House & Gardens",
+   "date": "2027-07-29",
+   "dateEnd": "2027-08-01",
+   "city": "Portlaw",
+   "cc": "IE",
+   "venue": "Curraghmore House & Gardens",
+   "url": "https://www.songkick.com/festivals/2236829-all-together-now/id/43384745-all-together-now-2027",
+   "source": "songkick"
+  }
+ ]
 }
