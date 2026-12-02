@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-01T05:42:14Z",
+ "updated": "2026-12-02T05:42:11Z",
  "events": [
+  {
+   "id": "jp-2026-12-hakos-baelz-regalia",
+   "artist": "Hakos Baelz (hololive English)",
+   "title": "1st Concert „REGALIA” — Kanadevia Hall, Tokio",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-01",
+   "dateEnd": "2026-12-01",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-01",
+     "venue": "Kanadevia Hall MEETS PORT"
+    }
+   ],
+   "url": "https://regalia.hololivepro.com"
+  },
   {
    "id": "2026-11-hololive-meet-super-karaoke-party-dreamhack-stockholm",
    "artist": "hololive Meet SUPER KARAOKE PARTY @ DreamHack Stockholm 2026",

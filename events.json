@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:42:14Z",
+ "updated": "2026-12-02T05:42:11Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -6803,6 +6803,32 @@
    "title": "Wieczór DJ-ski z Vocaloidami: FAIO, Noro, Eiyan, Yuu, PIXY",
    "url": "https://club-mogra.jp/2026/12/09/10573/",
    "id": "jp-2026-12-vocaloid-dj-bar39-mogra"
+  },
+  {
+   "about": "Japoński zespół idol metal z wokalistkami, związany z wytwórnią Metal Blade Records. Łączy ciężkie granie z estetyką idolek.",
+   "artist": "Broken By The Scream",
+   "dateEnd": "2027-01-24",
+   "dateStart": "2027-01-24",
+   "foundAt": "2026-12-02",
+   "hits": [
+    "花鏑 (Hanakabura)",
+    "追憶の彼方 (Tsuioku no Nasuka)"
+   ],
+   "kind": "koncert",
+   "note": "Wpis ze skanera Songkick; godziny, ceny i sprzedaż biletów niepotwierdzone.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-01-24",
+     "venue": "Aoyama RizM"
+    }
+   ],
+   "tier": 3,
+   "title": "Broken By The Scream – lajw w Tokio",
+   "url": "https://www.songkick.com/concerts/43545285-broken-by-the-scream-at-aoyama-rizm",
+   "id": "jp-2027-01-broken-by-the-scream-aoyama-rizm"
   },
   {
    "about": "Dwudniowy lajw label hololive RECORDS z czołowymi VTuberkami agencji, w tym Sakura Miko, Shirakami Fubuki i Houshou Marine. Okazją jest album-box z 67 piosenkami.",

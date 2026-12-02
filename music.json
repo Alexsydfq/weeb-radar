@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:42:14Z",
+ "updated": "2026-12-02T05:42:11Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -170,6 +170,78 @@
    "id": "hya-die-suki-simulation"
   },
   {
+   "about": "Wokalistka anison znana z openingów Demon Slayer („Gurenge”) i Sword Art Online.",
+   "artist": "LiSA",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Zapowiedziana premiera: świąteczny singiel (12.2026).",
+   "title": "Christmas Came Early",
+   "url": "https://musicbrainz.org/release-group/cde9015e-5fb4-4f93-b9da-c0c13f6a80eb",
+   "id": "lisa-christmas-came-early"
+  },
+  {
+   "about": "Japoński producent vocaloidowy/utaite sceny niszowej, wydaje projekty z syntezatorami głosu.",
+   "artist": "IDONO KAWAZU",
+   "foundAt": "2026-12-02",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-01",
+   "songAbout": "Nowy album producenta.",
+   "title": "Loss of Frog",
+   "url": "https://music.apple.com/jp/album/loss-of-frog/6836071673?uo=4",
+   "id": "idono-kawazu-loss-of-frog"
+  },
+  {
+   "about": "Producent vocaloidowy znany z „Gimme x Gimme” i „Dame na Zenkai”.",
+   "artist": "Chinozo feat. 足立レイ",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Szybki, mroczno-elektroniczny numer z głosem Adachi Rei (UTAU).",
+   "title": "メカニカルダンス",
+   "url": "https://youtu.be/yBKJAMpSRiw",
+   "id": "chinozo-mechanical-dance"
+  },
+  {
+   "about": "電音部 to projekt idolowy z muzyką klubową (EDM) tworzoną z DJ-ami.",
+   "artist": "輝きノスタルジア & 電音部",
+   "foundAt": "2026-12-02",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Klubowy cover singla „Samishii Nettaigyo”.",
+   "title": "Samishii Nettaigyo (Cover)",
+   "url": "https://music.apple.com/jp/album/samishii-nettaigyo-cover-single/6823004816?uo=4",
+   "id": "dennoubu-samishii-nettaigyo-cover"
+  },
+  {
+   "about": "Anglojęzyczny producent sceny Vocaloid/Synthesizer V.",
+   "artist": "EGO_AGNOSTICA feat. AVER",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Emocjonalny, gniewny utwór z syntezatorem głosu AVER.",
+   "title": "All This Anger Used To Be Love",
+   "url": "https://youtu.be/e3owz0fhJkM",
+   "id": "ego-agnostica-all-this-anger-used-to-be-love"
+  },
+  {
+   "about": "Kompozytorka muzyki do Madoka Magica, Kara no Kyoukai i Sword Art Online.",
+   "artist": "梶浦由記",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-11-30",
+   "songAbout": "Piosenka z filmu Madoka Magica; według Lisani start streamingu 30.11.",
+   "title": "彼方",
+   "url": "https://www.lisani.jp/0000323292/",
+   "id": "kajiura-yuki-kanata"
+  },
+  {
    "about": "*Luna (LU-NA) to wokalistka i producentka z sceny eurobeat/j-pop dance, znana z remiksów i piosenek w stylu anime.",
    "artist": "*Luna",
    "foundAt": "2026-12-01",
@@ -180,6 +252,30 @@
    "title": "Rain",
    "url": "https://music.apple.com/jp/album/rain-single/6835784862?uo=4",
    "id": "lu-na-rain"
+  },
+  {
+   "about": "Ryu* to producent trance/hardcore związany ze sceną BEMANI i J-core.",
+   "artist": "Ryu*",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Emocjonalny singiel z elektroniczną oprawą.",
+   "title": "I Cried So Hard That I Couldn’t Breathe (Fragile)",
+   "url": "https://music.apple.com/jp/album/i-cried-so-hard-that-i-couldnt-breathe-fragile-single/6839144707?uo=4",
+   "id": "ryu-i-cried-so-hard-fragile"
+  },
+  {
+   "about": "Producent i DJ z Kobe, znany z remiksów i współpracy z idolkami oraz Vocaloidami.",
+   "artist": "tofubeats",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Taneczny singiel z gośćmi Tokkuri i SKRYU.",
+   "title": "Superlight (feat. Tokkuri & SKRYU)",
+   "url": "https://music.apple.com/jp/album/superlight-feat-tokkuri-skryu-single/6836656151?uo=4",
+   "id": "tofubeats-superlight"
   },
   {
    "about": "Galazee – twórca z kręgu vocaloidowego/syntezatorów głosu (lista: Vane Lily).",
@@ -264,6 +360,18 @@
    "title": "Trending Topic",
    "url": "https://vocadb.net/S/1060748",
    "id": "d0tc0mmie-trending-topic"
+  },
+  {
+   "about": "Producent z kręgu Vocaloid/Teto, gra mocnymi, popowymi bitami.",
+   "artist": "大漠波新",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-28",
+   "songAbout": "Nowy singiel producenta.",
+   "title": "Mysterious Trend",
+   "url": "https://music.apple.com/jp/album/mysterious-trend-single/6839990413?uo=4",
+   "id": "daimaku-hashin-mysterious-trend"
   },
   {
    "about": "DECO*27 – czołowy producent vocaloidowy, znany z „Ghost Rule”, „Vampire”, „Rabbit Hole”.",
@@ -540,6 +648,42 @@
    "title": "Irregularity",
    "url": "https://youtu.be/PhOwgx9kGvg",
    "id": "0ts-irregularity"
+  },
+  {
+   "about": "Producent anglojęzycznej sceny Synthesizer V.",
+   "artist": "Adrian Shephard feat. Synthesizer V",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-27",
+   "songAbout": "Nowy utwór z syntezatorem głosu.",
+   "title": "Broken Vanity",
+   "url": "https://youtu.be/7PNWRj4XZgo",
+   "id": "adrian-shephard-broken-vanity"
+  },
+  {
+   "about": "Producent z kręgu Vocaloid/Teto.",
+   "artist": "大漠波新, yasai31 feat. various",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-27",
+   "songAbout": "Kolaboracja z yasai31 z wieloma wokalami.",
+   "title": "ふしぎなかぜ",
+   "url": "https://youtu.be/1Ma8U1G6vOs",
+   "id": "daimaku-hashin-fushigi-na-kaze"
+  },
+  {
+   "about": "Producent z kręgu Vocaloid/Teto.",
+   "artist": "大漠波新",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-27",
+   "songAbout": "Duet Kasane Teto i Hatsune Miku.",
+   "title": "See You Around (feat. KASANE TETO & HATSUNE MIKU)",
+   "url": "https://music.apple.com/jp/album/see-you-around-feat-kasane-teto-hatsune-miku-single/6839074749?uo=4",
+   "id": "daimaku-hashin-see-you-around"
   },
   {
    "about": "Denonbu – multimedialny projekt klubowy/DJ-ski z postaciami i muzyką EDM.",
@@ -852,6 +996,18 @@
    "title": "夜と青",
    "url": "https://musicbrainz.org/release-group/2549f3d5-bb63-4c58-a076-65805b0cde31",
    "id": "supercell-yoru-to-ao"
+  },
+  {
+   "about": "Producent vocaloidowy/UTAU.",
+   "artist": "やしきん feat. 梵そよぎ",
+   "foundAt": "2026-12-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-21",
+   "songAbout": "Nowy utwór z głosem 梵そよぎ.",
+   "title": "Dream Traveler",
+   "url": "https://youtu.be/N_NS5T3D5og",
+   "id": "yashikin-dream-traveler"
   },
   {
    "about": "Atena to producent vocaloidowy związany z sceną Hatsune Miku.",
@@ -5088,186 +5244,6 @@
    "title": "Attitude",
    "url": "https://music.apple.com/jp/album/attitude-single/6814150633?uo=4",
    "id": "zaq-attitude"
-  },
-  {
-   "about": "電音部 (Denonbu) to multimedialny projekt Bandai Namco łączący postacie z muzyką klubową, do którego utwory piszą producenci sceny elektronicznej. Ma’Scar’Piece to jeden z unitów projektu, znany m.in. z „OTAKEBI”.",
-   "artist": "Ma’Scar’Piece × 電音部",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Nowy, niespełna czterominutowy singiel unitu Ma’Scar’Piece wydany pod szyldem 電音部.",
-   "title": "Vampire Kiss",
-   "url": "https://open.spotify.com/album/4yypOCvddaS8wrt7bfdAdm",
-   "id": "denonbu-mascarpiece-vampire-kiss"
-  },
-  {
-   "about": "Eve to japoński wokalista i autor piosenek wywodzący się ze sceny utaite i vocaloidowej, znany m.in. z „Kaikai Kitan” (opening „Jujutsu Kaisen”) i „Dramaturgy”.",
-   "artist": "Eve",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Jednoutworowy singiel cyfrowy, pierwsze wydawnictwo Eve od czerwcowego „あびすいんざわーるど”.",
-   "title": "AIYOU",
-   "url": "https://open.spotify.com/album/2XhSVmF3l0I59LYAn9J6Ph",
-   "id": "eve-aiyou"
-  },
-  {
-   "about": "はしメロ (Hashimero) – japoński artysta/wokalista znany z kręgu internetowej sceny muzycznej.",
-   "artist": "はしメロ",
-   "foundAt": "2026-10-15",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Singiel z melodyjnym, popowym brzmieniem.",
-   "title": "エメラルド",
-   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-single/6812189940?uo=4",
-   "id": "hashimero-emerald"
-  },
-  {
-   "about": "一二三 (Hifumi) to producent vocaloidowy kojarzony z brzmieniem w japońskim, „yokaiowym” klimacie; najbardziej znany z hitu „猛独が襲う” oraz albumu „百鬼夜行”.",
-   "artist": "一二三",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": true,
-   "released": "2026-10-02",
-   "songAbout": "Nowy, jednoutworowy singiel trwający nieco ponad trzy minuty. Tytuł nawiązuje do kamaitachi – yokai-łasicy z japońskiego folkloru, co wpisuje się w stałą tematykę tego twórcy.",
-   "title": "かまいたちに因る",
-   "url": "https://open.spotify.com/album/3R1srFxxHvoLg4Zy8sGJaD",
-   "id": "hifumi-kamaitachi-ni-yoru"
-  },
-  {
-   "about": "Hirata Shihoko to japońska wokalistka muzyki elektronicznej.",
-   "artist": "平田志穂子 & Kuniyuki Takahashi",
-   "foundAt": "2026-10-11",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Singiel w klimacie house/downtempo.",
-   "title": "Agano",
-   "url": "https://music.apple.com/jp/album/agano-single/6817770204?uo=4",
-   "id": "kuniyuki-takahashi-agano-318304"
-  },
-  {
-   "about": "Marasy to pianista i kompozytor znany z coverów na pianinie i występów z Miku na koncertach symfonicznych.",
-   "artist": "まらしぃ feat. 初音ミク",
-   "foundAt": "2026-10-06",
-   "kind": "MV",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Piosenka przewodnia koncertów Hatsune Miku Symphony 2026-2027; połączenie fortepianu i orkiestry.",
-   "title": "開演",
-   "url": "https://youtu.be/vlCN8PFNhIk",
-   "id": "marasy-feat-hatsune-miku-kaien"
-  },
-  {
-   "about": "Marasy to pianista i producent vocaloidowy, znany z aranżacji fortepianowych i współpracy z Hatsune Miku.",
-   "artist": "まらしぃ, びび, KOUICHI feat. 初音ミク NT (Ver.2) (Original++)",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Nowa kolaboracja z Hatsune Miku NT.",
-   "title": "開演",
-   "url": "https://youtu.be/vlCN8PFNhIk",
-   "id": "marasy-kaien-2026"
-  },
-  {
-   "about": "NAKISO to japoński producent vocaloidowy tworzący mroczne, narracyjne utwory z Hatsune Miku.",
-   "artist": "NAKISO feat. 初音ミク",
-   "foundAt": "2026-10-08",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Mroczny singiel o telefonie i końcu świata, z animowanym MV autorstwa RY.",
-   "title": "もしもしも (if if)",
-   "url": "https://youtu.be/7qUq1yOjoPM",
-   "id": "nakiso-if-if"
-  },
-  {
-   "about": "Nakiso to producent vocaloidowy znany z szybkich, taneczno-elektronicznych utworów.",
-   "artist": "なきそ feat. 初音ミク",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Nowy utwór z Hatsune Miku; premiera na YouTube.",
-   "title": "もしもしも",
-   "url": "https://youtu.be/7qUq1yOjoPM",
-   "id": "nakiso-moshimoshimo"
-  },
-  {
-   "about": "RADWIMPS to japoński zespół rockowy znany z muzyki do filmów Makoto Shinkai („Your Name”, „Weathering With You”).",
-   "artist": "RADWIMPS",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Nowy singiel zespołu — dostępny też w wersji „夕星-ゆうづつ-”.",
-   "title": "Yuzutsu",
-   "url": "https://music.apple.com/jp/album/yuzutsu-single/6815505067?uo=4",
-   "id": "radwimps-yuzutsu"
-  },
-  {
-   "about": "Steve Aoki to amerykański DJ i producent EDM, założyciel wytwórni Dim Mak, znany z energetycznych setów i licznych kolaboracji, także z japońskimi artystami.",
-   "artist": "Steve Aoki",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Remiks utworu „Blow The Slump Away” wydany jako jednoutworowy singiel; kolejny remiks Aokiego po wrześniowym „BAIBAI FIGHT!” grupy CANDY TUNE.",
-   "title": "Blow The Slump Away (Steve Aoki Remix)",
-   "url": "https://open.spotify.com/album/1slIZbGI867iUu5oRMqUvM",
-   "id": "steve-aoki-blow-the-slump-away-steve-aoki-remix"
-  },
-  {
-   "about": "t+pazolite to japoński producent hardcore/speedcore z wytwórni HARDCORE TANO*C, szef labelu C.H.S. Znany z utworów do gier rytmicznych, m.in. maimai, CHUNITHM i Arcaea.",
-   "artist": "t+pazolite",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Cyfrowe wydanie HARDCORE TANO*C o numerze katalogowym TCDR-0421, jeden utwór.",
-   "title": "Jack-in-the-VOX",
-   "url": "https://open.spotify.com/album/2NBNH9qtepXAJ0yQemNsB6",
-   "id": "t-pazolite-jack-in-the-vox"
-  },
-  {
-   "about": "Sasuke Haraguchi (原口沙輔) to młody japoński producent, autor viralowego „人マニア (Hito Mania)” z Kasane Teto. tofubeats to producent i wokalista z Kobe, jedna z głównych postaci japońskiej sceny klubowego popu.",
-   "artist": "tofubeats × Sasuke Haraguchi",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Remiks utworu tofubeats „Angels On The Dancefloor” przygotowany przez Sasuke Haraguchiego, wydany jako jednoutworowy singiel.",
-   "title": "Angels On The Dancefloor (原口沙輔 Remix)",
-   "url": "https://open.spotify.com/album/0TRYfCDcPHuNPlNkE3iUZA",
-   "id": "tofubeats-angels-on-the-dancefloor-haraguchi-sasuke-remix"
-  },
-  {
-   "about": "Toby Fox – twórca muzyki i gry Undertale/Deltarune.",
-   "artist": "Trevor Alan Gomes & Toby Fox",
-   "foundAt": "2026-10-10",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Aranżacja motywu z Deltarune.",
-   "title": "It's TV Time!",
-   "url": "https://musicbrainz.org/release-group/11acb1e1-d27e-4e3c-a64a-1cac020db001",
-   "id": "trevor-alan-gomes-to-b82d6850"
-  },
-  {
-   "about": "Unlike Pluto to projekt amerykańskiego producenta i wokalisty Armonda Arabshahiego, łączący alternatywny pop, rock i elektronikę; znany m.in. z „Everything Black”.",
-   "artist": "Unlike Pluto",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-02",
-   "songAbout": "Jednoutworowy singiel, kolejny po wydanym 19 września „Thorns”.",
-   "title": "This is What My Silence Means",
-   "url": "https://open.spotify.com/album/1SDUMJhP6S3sQwA6XUWyhS",
-   "id": "unlike-pluto-this-is-what-my-silence-means"
   }
  ]
 }
