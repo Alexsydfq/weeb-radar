@@ -1,8 +1,19 @@
 {
- "generated": "2026-12-02T13:35:59Z",
+ "generated": "2026-12-03T17:49:19Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 2,
+ "count": 3,
  "items": [
+  {
+   "watch": "Broken By The Scream",
+   "name": "Broken By The Scream @ Parque El Batel",
+   "date": "2027-07-01",
+   "dateEnd": "2027-07-04",
+   "city": "Cartagena",
+   "cc": "ES",
+   "venue": "Parque El Batel",
+   "url": "https://www.songkick.com/festivals/3373532-rock-imperium/id/43322970-rock-imperium-festival-2027",
+   "source": "songkick"
+  },
   {
    "watch": "ALT BLK ERA",
    "name": "ALT BLK ERA @ Gunnersbury Park",

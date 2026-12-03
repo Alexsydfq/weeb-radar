@@ -1,39 +1,47 @@
 {
- "generated": "2026-12-02T13:35:57Z",
+ "generated": "2026-12-03T17:49:17Z",
  "artists": 488,
- "seconds": 1728,
+ "seconds": 1754,
  "music": {
-  "found": 137,
-  "new": 24
+  "found": 141,
+  "new": 21
  },
  "concerts": {
-  "found": 74,
-  "new": 2
+  "found": 76,
+  "new": 3
  },
  "japan": {
   "found": 10,
   "new": 2
  },
  "calls": {
-  "songkick_calls": 148,
   "itunes_calls": 467,
+  "songkick_calls": 148,
   "vocadb_calls": 250,
-  "mb_calls": 461,
-  "errors": 6
+  "errors": 14,
+  "mb_calls": 453
  },
  "timing": {
-  "vocadb": 98,
+  "vocadb": 111,
   "songkick": 147,
-  "itunes": 1445,
-  "mb": 1728
+  "itunes": 1444,
+  "mb": 1754
  },
  "skipped": {},
  "errors": [
-  "mb NANAOAKARI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb DIVELA: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb maoneko: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Jin (Shizen no Teki-P): URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb P丸様｡: URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb KAFKA: HTTPError HTTP Error 503: Service Temporarily Unavailable"
+  "mb Nanahira: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Kikuo: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Aiobahn: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Daft Punk: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb さくらみこ: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Amelia Khor: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Unlike Pluto: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Woodkid: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Hoshimachi Suisei: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb RISH: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Kareful: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb yoshimoto ojisan: URLError <urlopen error [Errno 104] Connection reset by peer>",
+  "mb Sooda: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb しぐれうい: HTTPError HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

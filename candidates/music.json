@@ -1,16 +1,88 @@
 {
- "generated": "2026-12-02T13:35:57Z",
- "about": "Premiery 2026-11-18..2027-01-01 artystów z watch.json, których nie ma w music.json",
- "count": 24,
+ "generated": "2026-12-03T17:49:17Z",
+ "about": "Premiery 2026-11-19..2027-01-02 artystów z watch.json, których nie ma w music.json",
+ "count": 21,
  "items": [
   {
-   "watch": "YUKIYANAGI",
-   "artist": "YUKIYANAGI & WE DIE YOUNG",
-   "title": "Parallel Motion - Single",
+   "watch": "t+pazolite",
+   "artist": "t+pazolite",
+   "title": "Overactivation - Single",
    "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/parallel-motion-single/6830867799?uo=4",
+   "url": "https://music.apple.com/jp/album/overactivation-single/6840359298?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "美波 (Minami)",
+   "artist": "美波",
+   "title": "The Lost Seasons - Single",
+   "released": "2026-12-04",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/the-lost-seasons-single/6780842054?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ryo (supercell)",
+   "artist": "Ryo",
+   "title": "Yoi - Single",
+   "released": "2026-12-04",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/yoi-single/6837830631?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ryo (supercell)",
+   "artist": "Ryo",
+   "title": "Near - Single",
+   "released": "2026-12-04",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/near-single/6837831242?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "いよわ",
+   "artist": "いよわ",
+   "title": "Peace - Single",
+   "released": "2026-12-04",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/peace-single/6842268696?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "LU-NA",
+   "title": "ALMOST FOREVER - Single",
+   "released": "2026-12-03",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/almost-forever-single/6831496307?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "MARUMOCHI from HoneyWorks",
+   "artist": "MARUMOCHI from HoneyWorks",
+   "title": "影響力∞アイドル (feat. ローナ・ハーミット(CV:橘杏咲)) - Single",
+   "released": "2026-12-03",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/%E5%BD%B1%E9%9F%BF%E5%8A%9B-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB-feat-%E3%83%AD%E3%83%BC%E3%83%8A-%E3%83%8F%E3%83%BC%E3%83%9F%E3%83%83%E3%83%88-cv-%E6%A9%98%E6%9D%8F%E5%92%B2-single/6835746275?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "いよわ",
+   "artist": "いよわ feat. Synthesizer V 2 AI 音街ウナ",
+   "title": "ピース",
+   "released": "2026-12-03",
+   "kind": "singiel",
+   "url": "https://youtu.be/valtciqwTh0",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Abaraya",
+   "artist": "あばらや feat. 初音ミク V6 (Original)",
+   "title": "探o-o偵",
+   "released": "2026-12-03",
+   "kind": "singiel",
+   "url": "https://youtu.be/hOm7AepBT8M",
+   "source": "vocadb"
   },
   {
    "watch": "Chinozo",
@@ -22,102 +94,21 @@
    "source": "itunes"
   },
   {
-   "watch": "博衣こより",
-   "artist": "博衣こより",
-   "title": "Chemical Spark",
+   "watch": "Marasy",
+   "artist": "marasy",
+   "title": "Shinjinrui / Dear Doppelganger (feat. Shota Horie & Yumao) - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/shinjinrui-dear-doppelganger-feat-shota-horie-yumao/6833791820?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "LiSA",
+   "artist": "LiSA",
+   "title": "LiSA BEST -LOUD-",
    "released": "2026-12-02",
    "kind": "album",
-   "url": "https://music.apple.com/jp/album/chemical-spark/6832830854?uo=4",
-   "source": "itunes+musicbrainz"
-  },
-  {
-   "watch": "Massive New Krew",
-   "artist": "電音部, 池袋電音部, MY NEW GEAR, 中村さんそ, Massive New Krew & ケンモチヒデフミ",
-   "title": "Itadaki Babel (Massive New Krew Remix) [Sizukusa Temari Version] - Single",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/itadaki-babel-massive-new-krew-remix-sizukusa-temari/6837242239?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ナユタン星人",
-   "artist": "ナユタン星人",
-   "title": "Compass - Single",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/compass-single/6839522904?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "MARUMOCHI from HoneyWorks",
-   "artist": "MARUMOCHI from HoneyWorks",
-   "title": "初恋リプライ (feat. 佐藤こはる(CV:伊藤美来)) - Single",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4-feat-%E4%BD%90%E8%97%A4%E3%81%93%E3%81%AF%E3%82%8B-cv-%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5-single/6835699725?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "はしメロ",
-   "artist": "はしメロ",
-   "title": "エメラルド - EP",
-   "released": "2026-12-02",
-   "kind": "EP",
-   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "花冷え。",
-   "artist": "花冷え。",
-   "title": "UMAMI",
-   "released": "2026-12-02",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/0175c38f-6775-420e-9fb2-c6031bff3ac3",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "cosMo@Bousou-P",
-   "artist": "Various artists",
-   "title": "ラシンバース",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://youtu.be/JPB55fswHHM",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MORE MORE JUMP! / Project SEKAI",
-   "artist": "Kai, MORE MORE JUMP! feat. various",
-   "title": "ラプラスショコラ",
-   "released": "2026-12-01",
-   "kind": "cover",
-   "url": "https://vocadb.net/S/1076123",
-   "source": "vocadb"
-  },
-  {
-   "watch": "VocaloKAT",
-   "artist": "ThePipofDespair feat. 未抒",
-   "title": "Self-Proclaimed Angel",
-   "released": "2026-12-01",
-   "kind": "cover",
-   "url": "https://youtu.be/rLwUAjSbT-8",
-   "source": "vocadb"
-  },
-  {
-   "watch": "RiraN",
-   "artist": "RiraN & Xeno",
-   "title": "Maboroshi",
-   "released": "2026-11-30",
-   "kind": "album",
-   "url": "https://music.apple.com/jp/album/maboroshi/6835426352?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "100 gecs",
-   "artist": "100 gecs",
-   "title": "Sensimilla",
-   "released": "2026-11-30",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/952f4a97-38f3-464a-8989-e746f79c8af0",
+   "url": "https://musicbrainz.org/release-group/7472dc79-b18f-4165-870b-a18d772b9445",
    "source": "musicbrainz"
   },
   {
@@ -157,31 +148,13 @@
    "source": "vocadb"
   },
   {
-   "watch": "Eve (japoński wokalista)",
-   "artist": "Eve",
-   "title": "AIYOU",
-   "released": "2026-11-25",
-   "kind": "EP",
-   "url": "https://musicbrainz.org/release-group/b7ef5d86-b4a6-4cac-9bca-98914e821586",
+   "watch": "choko",
+   "artist": "Choko feat. MOSAIC.WAV",
+   "title": "Kyapapapa! Nekomimi Emergency",
+   "released": "2026-11-21",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/85e1f786-aeb0-4caa-a99a-04f46bbbb889",
    "source": "musicbrainz"
-  },
-  {
-   "watch": "AnythingBecomeMoe",
-   "artist": "2terP feat. 爪 愛夢歩",
-   "title": "制作期間",
-   "released": "2026-11-24",
-   "kind": "cover",
-   "url": "https://youtu.be/aIWZRBpdUoc",
-   "source": "vocadb"
-  },
-  {
-   "watch": "VocaloKAT",
-   "artist": "PsySoubi feat. asa V7",
-   "title": "Self Proclaimed Angel",
-   "released": "2026-11-23",
-   "kind": "cover",
-   "url": "https://youtu.be/CRNaS9_XNvY",
-   "source": "vocadb"
   },
   {
    "watch": "0TS",
@@ -193,12 +166,12 @@
    "source": "itunes"
   },
   {
-   "watch": "Jamie Paige",
-   "artist": "MudaiP, Cosmoto feat. 重音テトSV2",
-   "title": "Clover",
+   "watch": "勇魚",
+   "artist": "勇魚 feat. ROSE (Unknown)",
+   "title": "REKNW",
    "released": "2026-11-20",
-   "kind": "cover",
-   "url": "https://youtu.be/oqSNOQS5H40",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1071006",
    "source": "vocadb"
   },
   {
