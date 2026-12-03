@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:42:11Z",
+ "updated": "2026-12-03T05:42:35Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -60,6 +60,18 @@
    "title": "マーシャル・マキシマイザー",
    "url": "https://vocadb.net/S/777359",
    "id": "hiiragi-magnetite-marshall-maximizer"
+  },
+  {
+   "about": "紫 to japoński wykonawca, który śpiewa opening nowej odsłony serii „Monogatari”.",
+   "artist": "紫",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-18",
+   "songAbout": "Opening „<Monogatari> Series Off & Monster Season”. Premiera cyfrowa zapowiedziana na 18 grudnia.",
+   "title": "シェルター",
+   "url": "https://www.lisani.jp/0000323151/",
+   "id": "murasaki-shelter-monogatari"
   },
   {
    "about": "Producent elektroniczny/vocaloidowy, współpracuje z Hatsune Miku.",
@@ -146,6 +158,18 @@
    "id": "eve-pol-under"
   },
   {
+   "about": "Hoshimachi Suisei to jedna z najpopularniejszych wokalistek VTuberskich, związana z hololive, znana m.in. z „Stellar Stellar” i „BIBBIDIBA”.",
+   "artist": "星街すいせい (Hoshimachi Suisei) × 名探偵プリキュア!",
+   "foundAt": "2026-12-03",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Premiera zapowiedziana na 6 grudnia, 17:00 JST na YouTube: specjalny występ ze śpiewem i tańcem razem z bohaterkami „Meitantei Precure!”.",
+   "title": "星街すいせい × 名探偵プリキュア! コラボ動画",
+   "url": "https://www.oricon.co.jp/news/2495752/full/",
+   "id": "hoshimachi-suisei-meitantei-precure-collab-video"
+  },
+  {
    "about": "d0tc0mmie to producent z pogranicza hyperpopu, jersey clubu i vocaloidowego kawaii-core, znany z kolaboracji z syntezatorami głosu.",
    "artist": "d0tc0mmie, GUMI & Kasane Teto",
    "foundAt": "2026-11-21",
@@ -170,6 +194,18 @@
    "id": "hya-die-suki-simulation"
   },
   {
+   "about": "YUKIYANAGI to japoński producent elektroniki i remikser związany ze sceną vocaloidową i klubową.",
+   "artist": "YUKIYANAGI & WE DIE YOUNG",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Klubowy singiel we współpracy z WE DIE YOUNG. Premiera zapowiedziana na 4 grudnia.",
+   "title": "Parallel Motion",
+   "url": "https://music.apple.com/jp/album/parallel-motion-single/6830867799?uo=4",
+   "id": "yukiyanagi-we-die-young-parallel-motion"
+  },
+  {
    "about": "Wokalistka anison znana z openingów Demon Slayer („Gurenge”) i Sword Art Online.",
    "artist": "LiSA",
    "foundAt": "2026-12-02",
@@ -182,6 +218,102 @@
    "id": "lisa-christmas-came-early"
   },
   {
+   "about": "橘杏咲 to japońska wokalistka anisong.",
+   "artist": "橘杏咲",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-03",
+   "songAbout": "Jej wersja openingu anime o „najsilniejszej na świecie wiedźmie”, idolkowy, energiczny numer; premiera cyfrowa 3 grudnia.",
+   "title": "影響力∞アイドル",
+   "url": "https://www.lisani.jp/0000323115/",
+   "id": "tachibana-azusa-eikyouryoku-mugen-idol"
+  },
+  {
+   "about": "cosMo@暴走P to producent vocaloidowy znany z „Hatsune Miku no Shoushitsu”.",
+   "artist": "Various artists (m.in. cosMo@暴走P)",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Vocaloidowy utwór z udziałem cosMo, dostępny na YouTube.",
+   "title": "ラシンバース",
+   "url": "https://youtu.be/JPB55fswHHM",
+   "id": "cosmo-bousou-p-various-rashinverse"
+  },
+  {
+   "about": "Massive New Krew to duet producentów hardcore/EDM znany z gier rytmicznych; Denonbu to muzyczny projekt DJ-ski Bandai Namco.",
+   "artist": "電音部 × Massive New Krew × ケンモチヒデフミ",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Klubowy remiks utworu z projektu Denonbu w wersji z Sizukusą Temari.",
+   "title": "Itadaki Babel (Massive New Krew Remix) [Sizukusa Temari Version]",
+   "url": "https://music.apple.com/jp/album/itadaki-babel-massive-new-krew-remix-sizukusa-temari/6837242239?uo=4",
+   "id": "denonbu-massive-new-krew-itadaki-babel-remix"
+  },
+  {
+   "about": "Hakui Koyori to VTuberka z hololive (holoX), „mózg” grupy o różowych włosach i energicznym wokalu.",
+   "artist": "博衣こより (Hakui Koyori)",
+   "foundAt": "2026-12-03",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Album Koyori z autorskim materiałem w jej żywym, idolkowo-elektronicznym stylu.",
+   "title": "Chemical Spark",
+   "url": "https://music.apple.com/jp/album/chemical-spark/6832830854?uo=4",
+   "id": "hakui-koyori-chemical-spark"
+  },
+  {
+   "about": "HANABIE. to żeński kwartet metalcore z Tokio, łączący breakdowny z estetyką Harajuku.",
+   "artist": "花冷え。 (HANABIE.)",
+   "foundAt": "2026-12-03",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Nowy album zespołu z ich mieszanką metalcore’u i popowej energii.",
+   "title": "UMAMI",
+   "url": "https://musicbrainz.org/release-group/0175c38f-6775-420e-9fb2-c6031bff3ac3",
+   "id": "hanabie-umami"
+  },
+  {
+   "about": "はしメロ to japońska wokalistka i autorka piosenek popularna w sieci.",
+   "artist": "はしメロ",
+   "foundAt": "2026-12-03",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Nowa EP-ka artystki.",
+   "title": "エメラルド",
+   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?uo=4",
+   "id": "hashimero-emerald-ep"
+  },
+  {
+   "about": "MARUMOCHI to twórca z ekipy HoneyWorks, specjalizującej się w piosenkach o szkolnej miłości.",
+   "artist": "MARUMOCHI from HoneyWorks",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Słodka popowa piosenka o pierwszej miłości śpiewana przez postać z głosem Miku Ito.",
+   "title": "初恋リプライ (feat. 佐藤こはる (CV: 伊藤美来))",
+   "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4-feat-%E4%BD%90%E8%97%A4%E3%81%93%E3%81%AF%E3%82%8B-cv-%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5-single/6835699725?uo=4",
+   "id": "marumochi-honeyworks-hatsukoi-reply"
+  },
+  {
+   "about": "NayutalieN to producent vocaloidowy znany z „Alien Alien”.",
+   "artist": "ナユタン星人 (NayutalieN)",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Nowy singiel w jego chwytliwym, kosmicznym vocarockowym stylu.",
+   "title": "Compass",
+   "url": "https://music.apple.com/jp/album/compass-single/6839522904?uo=4",
+   "id": "nayutan-seijin-compass"
+  },
+  {
    "about": "Japoński producent vocaloidowy/utaite sceny niszowej, wydaje projekty z syntezatorami głosu.",
    "artist": "IDONO KAWAZU",
    "foundAt": "2026-12-02",
@@ -192,6 +324,42 @@
    "title": "Loss of Frog",
    "url": "https://music.apple.com/jp/album/loss-of-frog/6836071673?uo=4",
    "id": "idono-kawazu-loss-of-frog"
+  },
+  {
+   "about": "MORE MORE JUMP! to idolkowa grupa z gry Project SEKAI.",
+   "artist": "MORE MORE JUMP! × Kai",
+   "foundAt": "2026-12-03",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-01",
+   "songAbout": "Wersja piosenki w wykonaniu MORE MORE JUMP! z wirtualnymi wokalistami.",
+   "title": "ラプラスショコラ",
+   "url": "https://vocadb.net/S/1076123",
+   "id": "more-more-jump-laplace-chocolat"
+  },
+  {
+   "about": "ThePipofDespair to niezależny twórca coverów na syntezatorach śpiewu.",
+   "artist": "ThePipofDespair feat. 未抒",
+   "foundAt": "2026-12-03",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-01",
+   "songAbout": "Cover piosenki z kręgu VocaloKAT na inny bank głosu.",
+   "title": "Self-Proclaimed Angel (cover)",
+   "url": "https://youtu.be/rLwUAjSbT-8",
+   "id": "thepipofdespair-self-proclaimed-angel-cover"
+  },
+  {
+   "about": "100 gecs to amerykański duet hyperpopowy (Dylan Brady i Laura Les).",
+   "artist": "100 gecs",
+   "foundAt": "2026-12-03",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Nowy singiel duetu.",
+   "title": "Sensimilla",
+   "url": "https://musicbrainz.org/release-group/952f4a97-38f3-464a-8989-e746f79c8af0",
+   "id": "100-gecs-sensimilla"
   },
   {
    "about": "Producent vocaloidowy znany z „Gimme x Gimme” i „Dame na Zenkai”.",
@@ -252,6 +420,18 @@
    "title": "Rain",
    "url": "https://music.apple.com/jp/album/rain-single/6835784862?uo=4",
    "id": "lu-na-rain"
+  },
+  {
+   "about": "RiraN to koreański producent znany ze sceny gier rytmicznych.",
+   "artist": "RiraN & Xeno",
+   "foundAt": "2026-12-03",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-11-30",
+   "songAbout": "Wspólne wydawnictwo z Xeno.",
+   "title": "Maboroshi",
+   "url": "https://music.apple.com/jp/album/maboroshi/6835426352?uo=4",
+   "id": "riran-xeno-maboroshi"
   },
   {
    "about": "Ryu* to producent trance/hardcore związany ze sceną BEMANI i J-core.",
@@ -794,6 +974,18 @@
    "id": "mili-common-pulse"
   },
   {
+   "about": "Eve to japoński wokalista znany z „Kaikai Kitan” (opening Jujutsu Kaisen).",
+   "artist": "Eve",
+   "foundAt": "2026-12-03",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-11-25",
+   "songAbout": "Nowa EP-ka Eve.",
+   "title": "AIYOU",
+   "url": "https://musicbrainz.org/release-group/b7ef5d86-b4a6-4cac-9bca-98914e821586",
+   "id": "eve-aiyou"
+  },
+  {
    "about": "Mapo Tofu (麻婆豆腐) to producent muzyki z kręgu vocaloidowego/elektronicznego.",
    "artist": "麻婆豆腐",
    "foundAt": "2026-11-27",
@@ -854,6 +1046,18 @@
    "id": "tokyo-manaka-feat-teto-puapua"
   },
   {
+   "about": "Cover z kręgu AnythingBecomeMoe, producenta sceny syntezatorów śpiewu.",
+   "artist": "2terP feat. 爪 愛夢歩",
+   "foundAt": "2026-12-03",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-11-24",
+   "songAbout": "Wersja piosenki na bank głosu Tsume Aimubo.",
+   "title": "制作期間",
+   "url": "https://youtu.be/aIWZRBpdUoc",
+   "id": "anythingbecomemoe-seisaku-kikan-cover"
+  },
+  {
    "about": "Mage-P to producent elektroniczny związany ze sceną vocaloidową i bass music.",
    "artist": "Mage-P",
    "foundAt": "2026-11-25",
@@ -900,6 +1104,18 @@
    "title": "駄目メメ",
    "url": "https://vocadb.net/S/1068718",
    "id": "nakiso-damememe"
+  },
+  {
+   "about": "PsySoubi to niezależny twórca coverów vocaloidowych.",
+   "artist": "PsySoubi feat. asa V7",
+   "foundAt": "2026-12-03",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-11-23",
+   "songAbout": "Cover piosenki z kręgu VocaloKAT z wokalem asa.",
+   "title": "Self Proclaimed Angel (cover)",
+   "url": "https://youtu.be/CRNaS9_XNvY",
+   "id": "psysoubi-self-proclaimed-angel-cover"
   },
   {
    "about": "Vane Lily to producent i wokalista z kręgu sceny vocaloidowej i hyperpopu.",
@@ -1212,6 +1428,18 @@
    "title": "最強美少女は戦う☆",
    "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BC%B7%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%81%AF%E6%88%A6%E3%81%86-single/6831134243?uo=4",
    "id": "mona-saikyou-bishoujo-wa-tatakau"
+  },
+  {
+   "about": "Twórcy coverów z kręgu piosenek Jamie Paige, autorki utworów na syntezatory śpiewu.",
+   "artist": "MudaiP, Cosmoto feat. 重音テトSV2",
+   "foundAt": "2026-12-03",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-11-20",
+   "songAbout": "Cover „Clover” z wokalem Kasane Teto.",
+   "title": "Clover (cover)",
+   "url": "https://youtu.be/oqSNOQS5H40",
+   "id": "mudaip-cosmoto-clover-cover"
   },
   {
    "about": "なみぐる (Namigur) to producent z sceny Zundamon i Kasane Teto.",
@@ -5136,114 +5364,6 @@
    "title": "LEMON MELON COOKIE",
    "url": "https://youtu.be/6u3KsJhGC_s",
    "id": "tak-colorful-palette-lemon-melon-cookie"
-  },
-  {
-   "about": "Camellia (かめりあ) to japoński producent EDM/hardcore i vocaloidowy, znany z utworów rytmicznych i współpracy z serią Project SEKAI.",
-   "artist": "Camellia feat. 初音ミク",
-   "foundAt": "2026-10-08",
-   "kind": "cover",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Własny remix utworu \"化けの花\" w klimacie hardcore/EDM z migoczącym intro, wydany w ramach Project SEKAI.",
-   "title": "化けの花 (かめりあ's \"憑椿\" Remix) / Monstrous Flower",
-   "url": "https://youtu.be/1qHHr5Gznh0",
-   "id": "camellia-monstrous-flower-possessed-camellia-remix"
-  },
-  {
-   "about": "cosMo@暴走P to legendarny producent vocaloidowy, autor „Hatsune Miku no Shoshitsu”.",
-   "artist": "夏代孝明 / cosMo@暴走P feat. 初音ミク",
-   "foundAt": "2026-10-06",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Remiks utworu „キラー” Natsushiro Takaaki przygotowany na Project SEKAI Championship 2026; szybki, intensywny styl cosMo.",
-   "title": "キラー (remixed by cosMo＠暴走P)",
-   "url": "https://vocaloard.injpok.tokyo/",
-   "id": "cosmobousou-p-killer-remix"
-  },
-  {
-   "about": "HoneyWorks – japońska grupa twórców popu i vocaloidowych piosenek miłosnych, znana z serii o miłości w liceum.",
-   "artist": "HoneyWorks feat.カグヤ(CV:青山吉能)",
-   "foundAt": "2026-10-10",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Nowy singiel z Kaguya (głos: Yoshino Aoyama).",
-   "title": "Komyushohime (feat. Kaguya(CV:Yoshino Aoyama))",
-   "url": "https://music.apple.com/jp/album/komyushohime-feat-kaguya-cv-yoshino-aoyama-single/6817191380?uo=4",
-   "id": "honeyworks-feat-cv-238f1d21"
-  },
-  {
-   "about": "PinocchioP to japoński producent Vocaloid aktywny od 2009 roku, autor m.in. „神っぽいな (God-ish)” i „Non-breath oblige”. Znany z ironicznych tekstów i teledysków z własnymi rysunkami.",
-   "artist": "PinocchioP",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Nowy singiel z wokalami Hatsune Miku i Kasane Teto. Teledysk miał premierę 2 października 2026, a wydanie w serwisach streamingowych ma datę 3 października.",
-   "title": "ENEMy (feat. HATSUNE MIKU & KASANE TETO)",
-   "url": "https://open.spotify.com/album/55TM6SSZWQt5ApjYGFAWRn",
-   "id": "pinocchiop-enemy"
-  },
-  {
-   "about": "Surii to japoński producent i wokalista internetowy, tworzący melodyjne piosenki rockowo-popowe.",
-   "artist": "すりぃ",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Nowy singiel.",
-   "title": "ラキラキ",
-   "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%AD%E3%83%A9%E3%82%AD-single/6815596270?uo=4",
-   "id": "suri-rakiraki"
-  },
-  {
-   "about": "t+pazolite to japoński twórca J-core, speedcore i happy hardcore, znany z TANO*C i gier rytmicznych.",
-   "artist": "t+pazolite feat. 初音ミク",
-   "foundAt": "2026-10-08",
-   "kind": "cover",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Speedcore/breakcore'owy remix \"Glory Steady Go!\" z Project SEKAI (Wonderlands×Showtime Miku).",
-   "title": "Glory Steady Go! (t+pazolite REMIX)",
-   "url": "https://youtu.be/6BoNDZGQDFw",
-   "id": "t-pazolite-glory-steady-go-t-pazolite-remix"
-  },
-  {
-   "about": "TRUE (Miho Karasawa) to japońska piosenkarka i autorka tekstów, znana z piosenek do anime Kyoto Animation, m.in. „Sincerely” (Violet Evergarden) i „DREAM SOLISTER” (Hibike! Euphonium).",
-   "artist": "TRUE",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Opening audycji radiowej „TRUE MUSIC CAMP” nadawanej w interFM897 do 29 września 2026, wydany cyfrowo po zakończeniu programu. Tekst napisała Miho Karasawa, muzykę i aranżację przygotował Yousuke Yamashita.",
-   "title": "MUSIC CAMP",
-   "url": "https://open.spotify.com/album/1kRvPSteqkQUMsTHocF3yt",
-   "id": "true-music-camp"
-  },
-  {
-   "about": "TRUE (Miho Karasawa) to japońska piosenkarka i autorka tekstów, znana z piosenek do anime Kyoto Animation, m.in. „Sincerely” (Violet Evergarden) i „DREAM SOLISTER” (Hibike! Euphonium).",
-   "artist": "TRUE",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Ending audycji radiowej „TRUE MUSIC CAMP” (interFM897), wydany cyfrowo razem z openingiem „MUSIC CAMP”. Tekst napisała Miho Karasawa, muzykę i aranżację przygotował Yuki Nara.",
-   "title": "ゆるり。",
-   "url": "https://open.spotify.com/album/0r7lvbrtF2WZn3pCNOk6bx",
-   "id": "true-yururi"
-  },
-  {
-   "about": "ZAQ to japońska wokalistka i autorka tekstów znana z openingów anime (m.in. „Sparkling Daydream” z Chuunibyou); grała na Pyrkonie.",
-   "artist": "zaq",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-03",
-   "songAbout": "Nowy singiel ZAQ.",
-   "title": "Attitude",
-   "url": "https://music.apple.com/jp/album/attitude-single/6814150633?uo=4",
-   "id": "zaq-attitude"
   }
  ]
 }
