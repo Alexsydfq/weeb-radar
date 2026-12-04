@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T17:49:19Z",
+ "generated": "2026-12-04T23:18:38Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 3,
+ "count": 6,
  "items": [
   {
    "watch": "Broken By The Scream",
@@ -12,6 +12,28 @@
    "cc": "ES",
    "venue": "Parque El Batel",
    "url": "https://www.songkick.com/festivals/3373532-rock-imperium/id/43322970-rock-imperium-festival-2027",
+   "source": "songkick"
+  },
+  {
+   "watch": "Grace (Vo.Hikari Kodama)",
+   "name": "Grace Jones @ Groene Heuvels",
+   "date": "2027-07-02",
+   "dateEnd": "2027-07-04",
+   "city": "Beuningen",
+   "cc": "NL",
+   "venue": "Groene Heuvels",
+   "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
+   "source": "songkick"
+  },
+  {
+   "watch": "ATARASHII GAKKO!",
+   "name": "Atarashii Gakko! @ Groene Heuvels",
+   "date": "2027-07-02",
+   "dateEnd": "2027-07-04",
+   "city": "Beuningen",
+   "cc": "NL",
+   "venue": "Groene Heuvels",
+   "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
    "source": "songkick"
   },
   {
@@ -34,6 +56,17 @@
    "cc": "IE",
    "venue": "Curraghmore House & Gardens",
    "url": "https://www.songkick.com/festivals/2236829-all-together-now/id/43384745-all-together-now-2027",
+   "source": "songkick"
+  },
+  {
+   "watch": "Gilla Band",
+   "name": "Gilla Band @ Edinburgh Psych Fest 2027",
+   "date": "2027-09-05",
+   "dateEnd": "2027-09-05",
+   "city": "Edinburgh",
+   "cc": "UK",
+   "venue": "Edinburgh Psych Fest 2027",
+   "url": "https://www.songkick.com/festivals/3639224-edinburgh-psych-fest/id/43556748-edinburgh-psych-fest-2027",
    "source": "songkick"
   }
  ]
