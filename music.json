@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:42:35Z",
+ "updated": "2026-12-05T05:41:50Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -170,6 +170,42 @@
    "id": "hoshimachi-suisei-meitantei-precure-collab-video"
   },
   {
+   "about": "LiSA to wokalistka anisong znana z „Gurenge” (Demon Slayer) i openingów Sword Art Online.",
+   "artist": "LiSA",
+   "foundAt": "2026-12-05",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Album koncertowy z serii LiVE is Smile Always.",
+   "title": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
+   "url": "https://music.apple.com/jp/album/live-is-smile-always-15-at-kuroko-kun-hall/6835322385?uo=4",
+   "id": "lisa-live-is-smile-always-15-kuroko-kun-hall"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "ryo (supercell)",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Kolejny singiel z serii nowych wydawnictw ryo.",
+   "title": "Blind Work",
+   "url": "https://music.apple.com/jp/album/blind-work-single/6842866998?uo=4",
+   "id": "ryo-blind-work"
+  },
+  {
+   "about": "雄之助 (Yunosuke) to producent vocaloidowy o klubowym brzmieniu.",
+   "artist": "雄之助 feat. 初音ミク",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Remiks w jego tanecznym stylu z Hatsune Miku.",
+   "title": "撥条少女時計 (雄之助 Remix)",
+   "url": "https://youtu.be/bOTJs0_3gW0",
+   "id": "yunosuke-zenmai-shoujo-dokei-remix"
+  },
+  {
    "about": "d0tc0mmie to producent z pogranicza hyperpopu, jersey clubu i vocaloidowego kawaii-core, znany z kolaboracji z syntezatorami głosu.",
    "artist": "d0tc0mmie, GUMI & Kasane Teto",
    "foundAt": "2026-11-21",
@@ -180,6 +216,18 @@
    "title": "Breakthrough!",
    "url": "https://music.apple.com/jp/album/breakthrough/6837197058?uo=4",
    "id": "d0tc0mmie-gumi-kasane-teto-breakthrough"
+  },
+  {
+   "about": "電音部 (Denonbu) to multimedialny projekt klubowy z postaciami-DJ-kami.",
+   "artist": "真新宿GR学園, 電音部, 前澤 & Uztama",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Klubowy singiel szkoły 真新宿GR学園.",
+   "title": "Lightbringer",
+   "url": "https://music.apple.com/jp/album/lightbringer-single/6841376083?uo=4",
+   "id": "denonbu-lightbringer"
   },
   {
    "about": "hya – producent vocaloidowy tworzący z Hatsune Miku i flower.",
@@ -194,6 +242,114 @@
    "id": "hya-die-suki-simulation"
   },
   {
+   "about": "いるかアイス (irucaice) to twórca elektronicznego popu z syntezatorami głosu.",
+   "artist": "いるかアイス feat. 紡乃世詞音 AI",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowa piosenka z głosem 紡乃世詞音 AI.",
+   "title": "歌と言葉のコントレイル",
+   "url": "https://youtu.be/-OqofEYJIbE",
+   "id": "irucaice-uta-to-kotoba-no-contrail"
+  },
+  {
+   "about": "美波 to japońska wokalistka i autorka piosenek znana z emocjonalnego rock-popu, m.in. „カワキヲアメク”.",
+   "artist": "美波 (Minami)",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy singiel artystki.",
+   "title": "The Lost Seasons",
+   "url": "https://music.apple.com/jp/album/the-lost-seasons-single/6780842054?uo=4",
+   "id": "minami-the-lost-seasons"
+  },
+  {
+   "about": "picco to japoński producent elektroniki i muzyki vocaloidowej.",
+   "artist": "purini, Reno, picco & Mi7s3",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Taneczny singiel z Miku i Luką.",
+   "title": "Hyperlink (feat. Hatsune Miku & Megurine Luka)",
+   "url": "https://music.apple.com/jp/album/hyperlink-feat-hatsune-miku-megurine-luka-single/6831511698?uo=4",
+   "id": "picco-hyperlink"
+  },
+  {
+   "about": "Pips to wykonawca publikujący single w serwisach streamingowych.",
+   "artist": "Pips",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy singiel wydany 4 grudnia.",
+   "title": "Die a hero",
+   "url": "https://music.apple.com/jp/album/die-a-hero-single/6843116788?uo=4",
+   "id": "pips-die-a-hero"
+  },
+  {
+   "about": "Pips to wykonawca publikujący single w serwisach streamingowych.",
+   "artist": "Pips",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Koncertowa wersja utworu wydana jako singiel.",
+   "title": "live to be the villain (Live)",
+   "url": "https://music.apple.com/jp/album/live-to-be-the-villain-live-single/6843145760?uo=4",
+   "id": "pips-live-to-be-the-villain-live"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "ryo (supercell)",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy singiel wydany 4 grudnia.",
+   "title": "Near",
+   "url": "https://music.apple.com/jp/album/near-single/6837831242?uo=4",
+   "id": "ryo-near"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "ryo (supercell)",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy singiel wydany 4 grudnia.",
+   "title": "Yoi",
+   "url": "https://music.apple.com/jp/album/yoi-single/6837830631?uo=4",
+   "id": "ryo-yoi"
+  },
+  {
+   "about": "t+pazolite to czołowy producent J-core i hardcore, związany ze sceną TANO*C i grami rytmicznymi.",
+   "artist": "t+pazolite",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy, szybki singiel hardcore'owy.",
+   "title": "Overactivation",
+   "url": "https://music.apple.com/jp/album/overactivation-single/6840359298?uo=4",
+   "id": "t-pazolite-overactivation"
+  },
+  {
+   "about": "米倉千尋 to weteranka anisong, znana z piosenek do „Mobile Suit Gundam: The 08th MS Team”.",
+   "artist": "米倉千尋",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-04",
+   "songAbout": "Podwójny singiel na 30-lecie debiutu: nowe aranżacje i nowo nagrane wokale klasyków z Gundama.",
+   "title": "嵐の中で輝いて／永遠の扉",
+   "url": "https://www.lisani.jp/0000323374/",
+   "id": "yonekura-chihiro-arashi-no-naka-de-kagayaite"
+  },
+  {
    "about": "YUKIYANAGI to japoński producent elektroniki i remikser związany ze sceną vocaloidową i klubową.",
    "artist": "YUKIYANAGI & WE DIE YOUNG",
    "foundAt": "2026-12-03",
@@ -204,6 +360,42 @@
    "title": "Parallel Motion",
    "url": "https://music.apple.com/jp/album/parallel-motion-single/6830867799?uo=4",
    "id": "yukiyanagi-we-die-young-parallel-motion"
+  },
+  {
+   "about": "Abaraya (あばらや) to producent vocaloidowy.",
+   "artist": "あばらや feat. 初音ミク",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowy utwór z Hatsune Miku V6, z detektywistycznym tytułem.",
+   "title": "探o-o偵",
+   "url": "https://youtu.be/hOm7AepBT8M",
+   "id": "abaraya-tanoo-tei"
+  },
+  {
+   "about": "いよわ (Iyowa) to producent vocaloidowy znany z nerwowych, gęstych aranżacji.",
+   "artist": "いよわ feat. 音街ウナ",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Pełna wersja utworu z głosem Otomachi Una, po wcześniejszej wersji TV size.",
+   "title": "ピース",
+   "url": "https://youtu.be/valtciqwTh0",
+   "id": "iyowa-peace"
+  },
+  {
+   "about": "キノシタ (kinoshita) to producent vocaloidowy znany z kolorowego, szybkiego popu.",
+   "artist": "キノシタ feat. 初音ミク",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowy kosmiczny numer z Hatsune Miku.",
+   "title": "COSMIC☆DREAMER",
+   "url": "https://youtu.be/3vsTiUJjd-Q",
+   "id": "kinoshita-cosmic-dreamer"
   },
   {
    "about": "Wokalistka anison znana z openingów Demon Slayer („Gurenge”) i Sword Art Online.",
@@ -218,15 +410,39 @@
    "id": "lisa-christmas-came-early"
   },
   {
-   "about": "橘杏咲 to japońska wokalistka anisong.",
-   "artist": "橘杏咲",
+   "about": "*Luna (LU-NA) to wokalistka i producentka ze sceny dance/J-pop.",
+   "artist": "LU-NA",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowy singiel dance-pop.",
+   "title": "ALMOST FOREVER",
+   "url": "https://music.apple.com/jp/album/almost-forever-single/6831496307?uo=4",
+   "id": "lu-na-almost-forever"
+  },
+  {
+   "about": "P*Light to producent HARDCORE TANO*C, znany z kolorowego happy hardcore'u i gier rytmicznych.",
+   "artist": "P*Light",
+   "foundAt": "2026-12-05",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowe wydawnictwo wytwórni TANO*C (TCDR-0432).",
+   "title": "OVERNIGHT FLOWER",
+   "url": "https://www.tano-c.net/release/tcdr-0432/",
+   "id": "p-light-overnight-flower"
+  },
+  {
+   "about": "MARUMOCHI to twórca z ekipy HoneyWorks; wokal należy do postaci ローナ・ハーミット (CV: 橘杏咲).",
+   "artist": "MARUMOCHI from HoneyWorks",
    "foundAt": "2026-12-03",
    "kind": "singiel",
-   "pick": true,
+   "pick": false,
    "released": "2026-12-03",
    "songAbout": "Jej wersja openingu anime o „najsilniejszej na świecie wiedźmie”, idolkowy, energiczny numer; premiera cyfrowa 3 grudnia.",
-   "title": "影響力∞アイドル",
-   "url": "https://www.lisani.jp/0000323115/",
+   "title": "影響力∞アイドル (feat. ローナ・ハーミット(CV:橘杏咲))",
+   "url": "https://music.apple.com/jp/album/%E5%BD%B1%E9%9F%BF%E5%8A%9B-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB-feat-%E3%83%AD%E3%83%BC%E3%83%8A-%E3%83%8F%E3%83%BC%E3%83%9F%E3%83%83%E3%83%88-cv-%E6%A9%98%E6%9D%8F%E5%92%B2-single/6835746275?uo=4",
    "id": "tachibana-azusa-eikyouryoku-mugen-idol"
   },
   {
@@ -288,6 +504,18 @@
    "title": "エメラルド",
    "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?uo=4",
    "id": "hashimero-emerald-ep"
+  },
+  {
+   "about": "marasy (まらしぃ) to pianista znany z fortepianowych aranżacji Vocaloid i anime.",
+   "artist": "marasy",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Podwójny singiel z gościnnym udziałem Shoty Horie i Yumao.",
+   "title": "Shinjinrui / Dear Doppelganger (feat. Shota Horie & Yumao)",
+   "url": "https://music.apple.com/jp/album/shinjinrui-dear-doppelganger-feat-shota-horie-yumao/6833791820?uo=4",
+   "id": "marasy-shinjinrui-dear-doppelganger"
   },
   {
    "about": "MARUMOCHI to twórca z ekipy HoneyWorks, specjalizującej się w piosenkach o szkolnej miłości.",
@@ -950,6 +1178,18 @@
    "id": "picco-secret-summer"
   },
   {
+   "about": "USAO to producent HARDCORE TANO*C znany z ciężkiego hardcore'u i muzyki do gier rytmicznych.",
+   "artist": "USAO",
+   "foundAt": "2026-12-05",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-11-27",
+   "songAbout": "Nowe wydawnictwo wytwórni TANO*C (TCDR-0431).",
+   "title": "Iron Arteries",
+   "url": "https://www.tano-c.net/release/tcdr-0431/",
+   "id": "usao-iron-arteries"
+  },
+  {
    "about": "Yakui The Maid – kawaii/club-pop'owa maid-artystka.",
    "artist": "Yakui The Maid",
    "foundAt": "2026-11-30",
@@ -960,6 +1200,18 @@
    "title": "This is Yakui The Maid",
    "url": "https://music.apple.com/jp/album/this-is-yakui-the-maid/6836521591?uo=4",
    "id": "yakui-the-maid-this-is-yakui-the-maid"
+  },
+  {
+   "about": "Laplus Darknesss to VTuberka z hololive (holoX), znana też z „Onee-sama♡Love Call” z IOSYS.",
+   "artist": "ラプラス・ダークネス",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-26",
+   "songAbout": "Nowy singiel Laplus.",
+   "title": "mosi mosi?",
+   "url": "https://musicbrainz.org/release-group/141462dd-5382-4b8b-8e6c-d700c5d89cf8",
+   "id": "laplus-darknesss-mosi-mosi"
   },
   {
    "about": "Mili – japońsko-amerykański zespół znany z openingów gier/anime, gościł m.in. na Pyrkonie.",
@@ -1164,6 +1416,18 @@
    "title": "Psychedelic Highway",
    "url": "https://music.apple.com/jp/album/psychedelic-highway-ep/6833928211?uo=4",
    "id": "tak-psychedelic-highway-ep"
+  },
+  {
+   "about": "Choko to wokalistka denpa/doujin, a MOSAIC.WAV to weterani akihabarowego denpa popu.",
+   "artist": "Choko feat. MOSAIC.WAV",
+   "foundAt": "2026-12-05",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-21",
+   "songAbout": "Słodki, szalony denpa kawałek o kocich uszkach.",
+   "title": "Kyapapapa! Nekomimi Emergency",
+   "url": "https://musicbrainz.org/release-group/85e1f786-aeb0-4caa-a99a-04f46bbbb889",
+   "id": "choko-mosaic-wav-kyapapapa-nekomimi-emergency"
   },
   {
    "about": "HoneyWorks to japoński zespół producentów od serii piosenek o szkolnych miłościach (Kokuhaku Jikkou Iinkai), z licznymi adaptacjami anime i filmowymi.",
@@ -1524,6 +1788,18 @@
    "title": "Ice",
    "url": "https://music.apple.com/jp/album/ice-single/6836746599?uo=4",
    "id": "ryu-ice"
+  },
+  {
+   "about": "Srav3R to producent hardcore'u związany z HARDCORE TANO*C.",
+   "artist": "Srav3R",
+   "foundAt": "2026-12-05",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-11-20",
+   "songAbout": "Nowe wydawnictwo wytwórni TANO*C (TCDR-0430).",
+   "title": "Olympus",
+   "url": "https://www.tano-c.net/release/tcdr-0430/",
+   "id": "srav3r-olympus"
   },
   {
    "about": "Unlike Pluto to amerykański duet elektroniczny znany z remiksów i anime-owych kolaboracji.",
@@ -5292,78 +5568,6 @@
    "title": "強気MAX宣言",
    "url": "https://www.lisani.jp/news/",
    "id": "suzuki-konomi-tsuyoki-max-sengen"
-  },
-  {
-   "about": "beatMARIO (COOL&CREATE) to jeden z najbardziej znanych producentów J-core i electro, związany z serią Touhou.",
-   "artist": "ビートまりお",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-05",
-   "songAbout": "Nowy singiel producenta.",
-   "title": "Limo Nana",
-   "url": "https://music.apple.com/jp/album/limo-nana-single/6818034092?uo=4",
-   "id": "beatmario-limo-nana"
-  },
-  {
-   "about": "Mili to japońsko-amerykański zespół znany z filmowego, fantasy popu, m.in. „world.execute(me);” i utworów do gier; grali m.in. na Pyrkonie.",
-   "artist": "Mili",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-05",
-   "songAbout": "Nowy singiel zespołu Mili.",
-   "title": "Rendezvous",
-   "url": "https://music.apple.com/jp/album/rendezvous-single/6817152221?uo=4",
-   "id": "mili-rendezvous"
-  },
-  {
-   "about": "FLAVOR FOLEY to anglojęzyczny krąg producentów muzyki na syntezatory śpiewu (Jamie Paige, Vane Lily, ricedeity), znany z „BUTCHER VANITY” i „Spoken For”; autorzy piosenki przewodniej MIKU EXPO 2026 EUROPE.",
-   "artist": "FLAVOR FOLEY",
-   "foundAt": "2026-10-04",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-04",
-   "songAbout": "Jednoutworowy singiel cyfrowy, pierwszy od lipcowego „streetcat”.",
-   "title": "Clover",
-   "url": "https://open.spotify.com/album/5qnwdZRh6XDboLQ1pG1dYx",
-   "id": "flavor-foley-clover"
-  },
-  {
-   "about": "OZIGIRI – japoński producent/artysta elektroniczny.",
-   "artist": "OZIGIRI",
-   "foundAt": "2026-10-10",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-04",
-   "songAbout": "Singiel wydany 4 października.",
-   "title": "Usagi Chainsaw",
-   "url": "https://music.apple.com/jp/album/usagi-chainsaw-single/6818685213?uo=4",
-   "id": "ozigiri-3d8170e1"
-  },
-  {
-   "about": "Akatsuki Records to japońska wytwórnia związana z J-core i muzyką doujin.",
-   "artist": "暁Records",
-   "foundAt": "2026-10-11",
-   "kind": "EP",
-   "pick": false,
-   "released": "2026-10-04",
-   "songAbout": "EP z utworami z kręgu doujin/J-core.",
-   "title": "MAID I MADE",
-   "url": "https://musicbrainz.org/release-group/b2529371-99b6-4723-977b-90a39b309fbc",
-   "id": "records-maid-i-made-193645"
-  },
-  {
-   "about": "TAK to japoński producent znany z energetycznych utworów dla Project SEKAI i współpracy z hololive.",
-   "artist": "TAK × Colorful Palette (MORE MORE JUMP!)",
-   "foundAt": "2026-10-08",
-   "kind": "cover",
-   "pick": false,
-   "released": "2026-10-04",
-   "songAbout": "Wesoła, popowa wersja z 3D MV w wykonaniu Colorful Palette i Hatsune Miku, wydana w Project SEKAI.",
-   "title": "LEMON MELON COOKIE",
-   "url": "https://youtu.be/6u3KsJhGC_s",
-   "id": "tak-colorful-palette-lemon-melon-cookie"
   }
  ]
 }
