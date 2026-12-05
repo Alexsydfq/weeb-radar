@@ -1,78 +1,69 @@
 {
- "generated": "2026-12-04T23:18:24Z",
- "about": "Premiery 2026-11-20..2027-01-03 artystów z watch.json, których nie ma w music.json",
- "count": 28,
+ "generated": "2026-12-05T22:50:24Z",
+ "about": "Premiery 2026-11-21..2027-01-04 artystów z watch.json, których nie ma w music.json",
+ "count": 18,
  "items": [
   {
-   "watch": "LiSA",
-   "artist": "LiSA",
-   "title": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
-   "released": "2026-12-05",
+   "watch": "YUKIYANAGI",
+   "artist": "Moon Jelly & YUKIYANAGI",
+   "title": "Soooo in Love! - Single",
+   "released": "2026-12-06",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/soooo-in-love-single/6842490328?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "TRAP CHICK",
+   "artist": "TRAP CHICK",
+   "title": "Ghost Train - Single",
+   "released": "2026-12-06",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/ghost-train-single/6843157550?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Mage-P",
+   "artist": "Mage-P",
+   "title": "Staring Into It",
+   "released": "2026-12-06",
    "kind": "album",
-   "url": "https://music.apple.com/jp/album/live-is-smile-always-15-at-kuroko-kun-hall/6835322385?uo=4",
+   "url": "https://music.apple.com/jp/album/staring-into-it/6843371620?uo=4",
    "source": "itunes"
   },
   {
    "watch": "ryo (supercell)",
    "artist": "RYO",
-   "title": "Blind Work - Single",
-   "released": "2026-12-05",
+   "title": "I'm a Girl Too - Single",
+   "released": "2026-12-06",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/blind-work-single/6842866998?uo=4",
+   "url": "https://music.apple.com/jp/album/im-a-girl-too-single/6843290846?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "Yunosuke",
-   "artist": "雄之助 feat. 初音ミク",
-   "title": "撥条少女時計 (雄之助 Remix)",
+   "watch": "Riproducer",
+   "artist": "footlongdingledong, R.I.P feat. 扉歌ドア, 足立レイ -DELTA-",
+   "title": "masquerade",
    "released": "2026-12-05",
-   "kind": "singiel",
-   "url": "https://youtu.be/bOTJs0_3gW0",
+   "kind": "cover",
+   "url": "https://youtu.be/aXVpDIHUgvQ",
    "source": "vocadb"
   },
   {
-   "watch": "t+pazolite",
-   "artist": "t+pazolite",
-   "title": "Overactivation - Single",
+   "watch": "Parang",
+   "artist": "Parang",
+   "title": "Futari World - Single",
    "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/overactivation-single/6840359298?uo=4",
+   "url": "https://music.apple.com/jp/album/futari-world-single/6843226905?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "美波 (Minami)",
-   "artist": "美波",
-   "title": "The Lost Seasons - Single",
+   "watch": "雨衣",
+   "artist": "Yu-ra & 雨衣",
+   "title": "Wasurechau Yo? - Single",
    "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/the-lost-seasons-single/6780842054?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "電音部",
-   "artist": "真新宿GR学園, 電音部, 前澤 & Uztama",
-   "title": "Lightbringer - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/lightbringer-single/6841376083?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "Ryo",
-   "title": "Yoi - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/yoi-single/6837830631?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "Ryo",
-   "title": "Near - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/near-single/6837831242?uo=4",
+   "url": "https://music.apple.com/jp/album/wasurechau-yo-single/6839623570?uo=4",
    "source": "itunes"
   },
   {
@@ -85,93 +76,30 @@
    "source": "itunes"
   },
   {
-   "watch": "picco",
-   "artist": "purini, Reno, picco & Mi7s3",
-   "title": "Hyperlink (feat. Hatsune Miku & Megurine Luka) - Single",
+   "watch": "Steve Aoki",
+   "artist": "Steve Aoki, Reinier Zonneveld & Sofiloud",
+   "title": "Acid Pogo (ft. Sofiloud)",
    "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/hyperlink-feat-hatsune-miku-megurine-luka-single/6831511698?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "picco",
-   "artist": "Kreisligalegende, Felix Harrer & Picco",
-   "title": "Gloria",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/e945afc8-a565-40bf-9758-defa7ee0462a",
+   "url": "https://musicbrainz.org/release-group/b1348eb8-cde4-4d0f-9a7c-abdf03a43587",
    "source": "musicbrainz"
   },
   {
-   "watch": "Pips",
-   "artist": "Pips",
-   "title": "Die a hero - Single",
+   "watch": "TRAP CHICK",
+   "artist": "TRAP CHICK feat. 初音ミク, 重音テトSV",
+   "title": "유령열차",
    "released": "2026-12-04",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/die-a-hero-single/6843116788?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Pips",
-   "artist": "Pips",
-   "title": "live to be the villain (Live) - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/live-to-be-the-villain-live-single/6843145760?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "irucaice",
-   "artist": "いるかアイス feat. 紡乃世詞音 AI",
-   "title": "歌と言葉のコントレイル",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://youtu.be/-OqofEYJIbE",
+   "url": "https://youtu.be/Vt-iCfowxfI",
    "source": "vocadb"
   },
   {
-   "watch": "*Luna",
-   "artist": "LU-NA",
-   "title": "ALMOST FOREVER - Single",
+   "watch": "Parang",
+   "artist": "Parang feat. 歌愛ユキ",
+   "title": "ふたりわーるど",
    "released": "2026-12-03",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/almost-forever-single/6831496307?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "MARUMOCHI from HoneyWorks",
-   "artist": "MARUMOCHI from HoneyWorks",
-   "title": "影響力∞アイドル (feat. ローナ・ハーミット(CV:橘杏咲)) - Single",
-   "released": "2026-12-03",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E5%BD%B1%E9%9F%BF%E5%8A%9B-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB-feat-%E3%83%AD%E3%83%BC%E3%83%8A-%E3%83%8F%E3%83%BC%E3%83%9F%E3%83%83%E3%83%88-cv-%E6%A9%98%E6%9D%8F%E5%92%B2-single/6835746275?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "いよわ",
-   "artist": "いよわ feat. Synthesizer V 2 AI 音街ウナ",
-   "title": "ピース",
-   "released": "2026-12-03",
-   "kind": "singiel",
-   "url": "https://youtu.be/valtciqwTh0",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Abaraya",
-   "artist": "あばらや feat. 初音ミク V6 (Original)",
-   "title": "探o-o偵",
-   "released": "2026-12-03",
-   "kind": "singiel",
-   "url": "https://youtu.be/hOm7AepBT8M",
-   "source": "vocadb"
-  },
-  {
-   "watch": "kinoshita",
-   "artist": "キノシタ feat. 初音ミク",
-   "title": "COSMIC☆DREAMER",
-   "released": "2026-12-03",
-   "kind": "singiel",
-   "url": "https://youtu.be/3vsTiUJjd-Q",
+   "url": "https://youtu.be/W1_6fh1WvPw",
    "source": "vocadb"
   },
   {
@@ -181,15 +109,6 @@
    "released": "2026-12-02",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/mechanical-dance-single/6840595200?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Marasy",
-   "artist": "marasy",
-   "title": "Shinjinrui / Dear Doppelganger (feat. Shota Horie & Yumao) - Single",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/shinjinrui-dear-doppelganger-feat-shota-horie-yumao/6833791820?uo=4",
    "source": "itunes"
   },
   {
@@ -211,48 +130,39 @@
    "source": "vocadb"
   },
   {
-   "watch": "ラプラス・ダークネス",
-   "artist": "ラプラス・ダークネス",
-   "title": "mosi mosi?",
-   "released": "2026-11-26",
+   "watch": "Atena",
+   "artist": "Atena",
+   "title": "Organ Orgie",
+   "released": "2026-11-27",
    "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/141462dd-5382-4b8b-8e6c-d700c5d89cf8",
+   "url": "https://musicbrainz.org/release-group/ef9b6cbf-9ac6-4c2c-83a7-a52fd8feeddf",
    "source": "musicbrainz"
   },
   {
-   "watch": "choko",
-   "artist": "Choko feat. MOSAIC.WAV",
-   "title": "Kyapapapa! Nekomimi Emergency",
-   "released": "2026-11-21",
+   "watch": "DECO*27",
+   "artist": "DECO*27, Hayato Yamamoto, OTOIRO feat. 初音ミク",
+   "title": "ジェスチャ",
+   "released": "2026-11-27",
    "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/85e1f786-aeb0-4caa-a99a-04f46bbbb889",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "0TS",
-   "artist": "0TS",
-   "title": "Just a little bit (About me) [Remaster] - Single",
-   "released": "2026-11-20",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/just-a-little-bit-about-me-remaster-single/6837296868?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "勇魚",
-   "artist": "勇魚 feat. ROSE (Unknown)",
-   "title": "REKNW",
-   "released": "2026-11-20",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1071006",
+   "url": "https://youtu.be/hDz5oUodoTY",
    "source": "vocadb"
   },
   {
-   "watch": "electrovoid",
-   "artist": "JorroTreul feat. Yuma, Hayden",
-   "title": "seventyw8",
-   "released": "2026-11-20",
-   "kind": "cover",
-   "url": "https://youtu.be/S-VO58CLvSA",
+   "watch": "東京真中 (Tokyo Manaka)",
+   "artist": "東京真中",
+   "title": "Poor Poor",
+   "released": "2026-11-25",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/91cb9645-a774-4d57-acbb-61f2d37b3505",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "東京真中 (Tokyo Manaka)",
+   "artist": "東京真中, 黒うさぎ feat. 重音テトSV2",
+   "title": "プアプア",
+   "released": "2026-11-25",
+   "kind": "singiel",
+   "url": "https://youtu.be/x5jKEm6OqRU",
    "source": "vocadb"
   }
  ]
