@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-05T22:50:27Z",
+ "generated": "2026-12-06T22:59:16Z",
  "about": "Lajwy w Japonii i Korei (Songkick, VocaDB), których nie ma w events.json",
  "count": 3,
  "items": [
   {
-   "watch": null,
-   "name": "OИE 1st LIVE 111-BLOSSOM-",
-   "date": "2027-01-09",
-   "dateEnd": null,
-   "city": "ヒューリックホール東京",
+   "watch": "Brutalismus 3000",
+   "name": "Brutalismus 3000 @ SGC Hall Ariake",
+   "date": "2027-03-11",
+   "dateEnd": "2027-03-11",
+   "city": "Tokyo",
    "cc": "JP",
-   "category": "Concert",
-   "url": "https://1stplace.co.jp/news/4701",
-   "source": "vocadb"
+   "venue": "SGC Hall Ariake",
+   "url": "https://www.songkick.com/concerts/43559133-underworld-at-sgc-hall-ariake",
+   "source": "songkick"
   },
   {
    "watch": null,

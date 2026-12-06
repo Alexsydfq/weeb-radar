@@ -1,70 +1,52 @@
 {
- "generated": "2026-12-05T22:50:24Z",
- "about": "Premiery 2026-11-21..2027-01-04 artystów z watch.json, których nie ma w music.json",
- "count": 18,
+ "generated": "2026-12-06T22:59:14Z",
+ "about": "Premiery 2026-11-22..2027-01-05 artystów z watch.json, których nie ma w music.json",
+ "count": 14,
  "items": [
   {
-   "watch": "YUKIYANAGI",
-   "artist": "Moon Jelly & YUKIYANAGI",
-   "title": "Soooo in Love! - Single",
+   "watch": "Camellia",
+   "artist": "camellia",
+   "title": "nostalgia - Single",
    "released": "2026-12-06",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/soooo-in-love-single/6842490328?uo=4",
+   "url": "https://music.apple.com/jp/album/nostalgia-single/6835804776?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "TRAP CHICK",
-   "artist": "TRAP CHICK",
-   "title": "Ghost Train - Single",
-   "released": "2026-12-06",
+   "watch": "Jimmy Gnecco",
+   "artist": "Jimmy Gnecco",
+   "title": "Another Day Without You - Single",
+   "released": "2026-12-05",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/ghost-train-single/6843157550?uo=4",
+   "url": "https://music.apple.com/jp/album/another-day-without-you-single/6843759348?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "Mage-P",
-   "artist": "Mage-P",
-   "title": "Staring Into It",
-   "released": "2026-12-06",
-   "kind": "album",
-   "url": "https://music.apple.com/jp/album/staring-into-it/6843371620?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "RYO",
-   "title": "I'm a Girl Too - Single",
-   "released": "2026-12-06",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/im-a-girl-too-single/6843290846?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Riproducer",
-   "artist": "footlongdingledong, R.I.P feat. 扉歌ドア, 足立レイ -DELTA-",
-   "title": "masquerade",
+   "watch": "cosMo@Bousou-P",
+   "artist": "cosMo@暴走P",
+   "title": "スピーディ・ブラの激唱",
    "released": "2026-12-05",
    "kind": "cover",
-   "url": "https://youtu.be/aXVpDIHUgvQ",
+   "url": "https://youtu.be/Ksox9nSVYuQ",
    "source": "vocadb"
   },
   {
-   "watch": "Parang",
-   "artist": "Parang",
-   "title": "Futari World - Single",
-   "released": "2026-12-04",
+   "watch": "Jamie Paige",
+   "artist": "Jamie Paige feat. 重音テトSV",
+   "title": "Magic Up",
+   "released": "2026-12-05",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/futari-world-single/6843226905?uo=4",
-   "source": "itunes"
+   "url": "https://vocadb.net/S/1077807",
+   "source": "vocadb"
   },
   {
-   "watch": "雨衣",
-   "artist": "Yu-ra & 雨衣",
-   "title": "Wasurechau Yo? - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/wasurechau-yo-single/6839623570?uo=4",
-   "source": "itunes"
+   "watch": "Something's off with my Vocaloid",
+   "artist": "うちのボカロは様子がおかしい feat. various",
+   "title": "うまぴょい伝説",
+   "released": "2026-12-05",
+   "kind": "cover",
+   "url": "https://vocadb.net/S/1077791",
+   "source": "vocadb"
   },
   {
    "watch": "いよわ",
@@ -76,17 +58,17 @@
    "source": "itunes"
   },
   {
-   "watch": "Steve Aoki",
-   "artist": "Steve Aoki, Reinier Zonneveld & Sofiloud",
-   "title": "Acid Pogo (ft. Sofiloud)",
+   "watch": "32ki",
+   "artist": "d0tc0mmie, nihosika, toneclusterr & 32ki",
+   "title": "Breakthrough!",
    "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/b1348eb8-cde4-4d0f-9a7c-abdf03a43587",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/ca4fd061-27b0-4997-b321-a5a8125df884",
    "source": "musicbrainz"
   },
   {
    "watch": "TRAP CHICK",
-   "artist": "TRAP CHICK feat. 初音ミク, 重音テトSV",
+   "artist": "TRAP CHICK feat. 初音ミク, 重音テトSV2",
    "title": "유령열차",
    "released": "2026-12-04",
    "kind": "singiel",
@@ -112,15 +94,6 @@
    "source": "itunes"
   },
   {
-   "watch": "LiSA",
-   "artist": "LiSA",
-   "title": "LiSA BEST -LOUD-",
-   "released": "2026-12-02",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/7472dc79-b18f-4165-870b-a18d772b9445",
-   "source": "musicbrainz"
-  },
-  {
    "watch": "AnythingBecomeMoe",
    "artist": "Tomi feat. Synthesizer V AI 音街ウナ",
    "title": "好きな隙間",
@@ -128,15 +101,6 @@
    "kind": "cover",
    "url": "https://youtu.be/yMLy6p1vKkU",
    "source": "vocadb"
-  },
-  {
-   "watch": "Atena",
-   "artist": "Atena",
-   "title": "Organ Orgie",
-   "released": "2026-11-27",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/ef9b6cbf-9ac6-4c2c-83a7-a52fd8feeddf",
-   "source": "musicbrainz"
   },
   {
    "watch": "DECO*27",

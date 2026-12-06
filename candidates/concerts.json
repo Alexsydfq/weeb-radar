@@ -1,19 +1,8 @@
 {
- "generated": "2026-12-05T22:50:27Z",
+ "generated": "2026-12-06T22:59:16Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 6,
+ "count": 1,
  "items": [
-  {
-   "watch": "Broken By The Scream",
-   "name": "Broken By The Scream @ Parque El Batel",
-   "date": "2027-07-01",
-   "dateEnd": "2027-07-04",
-   "city": "Cartagena",
-   "cc": "ES",
-   "venue": "Parque El Batel",
-   "url": "https://www.songkick.com/festivals/3373532-rock-imperium/id/43322970-rock-imperium-festival-2027",
-   "source": "songkick"
-  },
   {
    "watch": "Grace (Vo.Hikari Kodama)",
    "name": "Grace Jones @ Groene Heuvels",
@@ -23,50 +12,6 @@
    "cc": "NL",
    "venue": "Groene Heuvels",
    "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
-   "source": "songkick"
-  },
-  {
-   "watch": "ATARASHII GAKKO!",
-   "name": "Atarashii Gakko! @ Groene Heuvels",
-   "date": "2027-07-02",
-   "dateEnd": "2027-07-04",
-   "city": "Beuningen",
-   "cc": "NL",
-   "venue": "Groene Heuvels",
-   "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
-   "source": "songkick"
-  },
-  {
-   "watch": "ALT BLK ERA",
-   "name": "ALT BLK ERA @ Gunnersbury Park",
-   "date": "2027-07-23",
-   "dateEnd": "2027-07-23",
-   "city": "London",
-   "cc": "UK",
-   "venue": "Gunnersbury Park",
-   "url": "https://www.songkick.com/concerts/43541605-rock-n-roll-circus-at-gunnersbury-park",
-   "source": "songkick"
-  },
-  {
-   "watch": "LCD Soundsystem",
-   "name": "LCD Soundsystem @ Curraghmore House & Gardens",
-   "date": "2027-07-29",
-   "dateEnd": "2027-08-01",
-   "city": "Portlaw",
-   "cc": "IE",
-   "venue": "Curraghmore House & Gardens",
-   "url": "https://www.songkick.com/festivals/2236829-all-together-now/id/43384745-all-together-now-2027",
-   "source": "songkick"
-  },
-  {
-   "watch": "Gilla Band",
-   "name": "Gilla Band @ Edinburgh Psych Fest 2027",
-   "date": "2027-09-05",
-   "dateEnd": "2027-09-05",
-   "city": "Edinburgh",
-   "cc": "UK",
-   "venue": "Edinburgh Psych Fest 2027",
-   "url": "https://www.songkick.com/festivals/3639224-edinburgh-psych-fest/id/43556748-edinburgh-psych-fest-2027",
    "source": "songkick"
   }
  ]
