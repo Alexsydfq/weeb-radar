@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:41:50Z",
+ "updated": "2026-12-06T05:41:46Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -170,6 +170,54 @@
    "id": "hoshimachi-suisei-meitantei-precure-collab-video"
   },
   {
+   "about": "Mage-P to producent elektroniczny związany ze sceną vocaloidową i bass music.",
+   "artist": "Mage-P",
+   "foundAt": "2026-12-06",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Nowy album producenta, elektronika z mocnym bassem.",
+   "title": "Staring Into It",
+   "url": "https://music.apple.com/jp/album/staring-into-it/6843371620?uo=4",
+   "id": "mage-p-staring-into-it"
+  },
+  {
+   "about": "YUKIYANAGI to japoński producent elektroniki i remikser związany ze sceną vocaloidową i klubową.",
+   "artist": "Moon Jelly & YUKIYANAGI",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Nowy singiel w kolaboracji z Moon Jelly, taneczny klimat elektroniczny.",
+   "title": "Soooo in Love!",
+   "url": "https://music.apple.com/jp/album/soooo-in-love-single/6842490328?uo=4",
+   "id": "moon-jelly-yukiyanagi-soooo-in-love"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "ryo (supercell)",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Kolejny singiel ryo z serii jego ostatnich wydawnictw.",
+   "title": "I'm a Girl Too",
+   "url": "https://music.apple.com/jp/album/im-a-girl-too-single/6843290846?uo=4",
+   "id": "ryo-im-a-girl-too"
+  },
+  {
+   "about": "TRAP CHICK to twórca z kręgu sceny vocaloidowej, tworzący elektroniczne utwory m.in. z Hatsune Miku i Kasane Teto.",
+   "artist": "TRAP CHICK",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Singiel w sklepach od 6 grudnia; ta sama piosenka ukazała się wcześniej na YouTube pod koreańskim tytułem 유령열차 (z Miku i Teto SV).",
+   "title": "Ghost Train",
+   "url": "https://music.apple.com/jp/album/ghost-train-single/6843157550?uo=4",
+   "id": "trap-chick-ghost-train"
+  },
+  {
    "about": "LiSA to wokalistka anisong znana z „Gurenge” (Demon Slayer) i openingów Sword Art Online.",
    "artist": "LiSA",
    "foundAt": "2026-12-05",
@@ -180,6 +228,18 @@
    "title": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
    "url": "https://music.apple.com/jp/album/live-is-smile-always-15-at-kuroko-kun-hall/6835322385?uo=4",
    "id": "lisa-live-is-smile-always-15-kuroko-kun-hall"
+  },
+  {
+   "about": "Riproducer to twórca z zachodniej sceny vocaloidowej / syntezatorów głosu.",
+   "artist": "footlongdingledong, R.I.P feat. 扉歌ドア, 足立レイ -DELTA-",
+   "foundAt": "2026-12-06",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Nowy utwór z głosami 扉歌ドア i Adachi Rei -DELTA-, opublikowany na YouTube.",
+   "title": "masquerade",
+   "url": "https://youtu.be/aXVpDIHUgvQ",
+   "id": "riproducer-masquerade"
   },
   {
    "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
@@ -230,6 +290,18 @@
    "id": "denonbu-lightbringer"
   },
   {
+   "about": "Mori Calliope to raperka i VTuberka z hololive EN, znana m.in. z „Dead Beats”; do tego pakietu dołączyły inne VTuberki hololive.",
+   "artist": "Hakos Baelz, Houshou Marine, Kobo Kanaeru, Nekomata Okayu, Mori Calliope & Yukoku Roberu",
+   "foundAt": "2026-12-06",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Pakiet muzyczny do gry rytmicznej Rift of the NecroDancer z utworami: PSYCHO, I I I, もぐもぐYUMMY！, The Grim Reaper is a Live-Streamer i Pop-Talk.",
+   "title": "Rift of the NecroDancer Music Pack 2",
+   "url": "https://hololive.hololivepro.com/en/news/20261204-01-427/",
+   "id": "hololive-rift-of-the-necrodancer-music-pack-2"
+  },
+  {
    "about": "hya – producent vocaloidowy tworzący z Hatsune Miku i flower.",
    "artist": "hya",
    "foundAt": "2026-11-30",
@@ -264,6 +336,18 @@
    "title": "The Lost Seasons",
    "url": "https://music.apple.com/jp/album/the-lost-seasons-single/6780842054?uo=4",
    "id": "minami-the-lost-seasons"
+  },
+  {
+   "about": "Parang (파랑) to koreański producent ze sceny gier rytmicznych i Vocaloid.",
+   "artist": "Parang",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Singiel w sklepach od 4 grudnia; wersja ふたりわーるど z głosem Kano Yuki ukazała się 3 grudnia na YouTube.",
+   "title": "Futari World",
+   "url": "https://music.apple.com/jp/album/futari-world-single/6843226905?uo=4",
+   "id": "parang-futari-world"
   },
   {
    "about": "picco to japoński producent elektroniki i muzyki vocaloidowej.",
@@ -326,6 +410,18 @@
    "id": "ryo-yoi"
   },
   {
+   "about": "Steve Aoki to amerykański DJ i producent EDM, znany z kolaboracji z artystami z Japonii.",
+   "artist": "Steve Aoki, Reinier Zonneveld & Sofiloud",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Kolaboracyjny singiel w klimacie acid techno / big room.",
+   "title": "Acid Pogo (ft. Sofiloud)",
+   "url": "https://musicbrainz.org/release-group/b1348eb8-cde4-4d0f-9a7c-abdf03a43587",
+   "id": "steve-aoki-acid-pogo"
+  },
+  {
    "about": "t+pazolite to czołowy producent J-core i hardcore, związany ze sceną TANO*C i grami rytmicznymi.",
    "artist": "t+pazolite",
    "foundAt": "2026-12-05",
@@ -348,6 +444,18 @@
    "title": "嵐の中で輝いて／永遠の扉",
    "url": "https://www.lisani.jp/0000323374/",
    "id": "yonekura-chihiro-arashi-no-naka-de-kagayaite"
+  },
+  {
+   "about": "雨衣 (Amai) to syntezator głosu używany przez producentów sceny vocaloidowej; Yu-ra to współpracujący twórca.",
+   "artist": "Yu-ra & 雨衣",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Nowy singiel z wokalem 雨衣.",
+   "title": "Wasurechau Yo?",
+   "url": "https://music.apple.com/jp/album/wasurechau-yo-single/6839623570?uo=4",
+   "id": "yu-ra-ame-wasurechau-yo"
   },
   {
    "about": "YUKIYANAGI to japoński producent elektroniki i remikser związany ze sceną vocaloidową i klubową.",
@@ -504,6 +612,18 @@
    "title": "エメラルド",
    "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?uo=4",
    "id": "hashimero-emerald-ep"
+  },
+  {
+   "about": "LiSA to wokalistka anisong znana z openingów Demon Slayer („Gurenge”) i Sword Art Online.",
+   "artist": "LiSA",
+   "foundAt": "2026-12-06",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Album best-of z rockową, mocniejszą częścią dorobku LiSA.",
+   "title": "LiSA BEST -LOUD-",
+   "url": "https://musicbrainz.org/release-group/7472dc79-b18f-4165-870b-a18d772b9445",
+   "id": "lisa-best-loud"
   },
   {
    "about": "marasy (まらしぃ) to pianista znany z fortepianowych aranżacji Vocaloid i anime.",
@@ -1068,6 +1188,18 @@
    "title": "Broken Vanity",
    "url": "https://youtu.be/7PNWRj4XZgo",
    "id": "adrian-shephard-broken-vanity"
+  },
+  {
+   "about": "Atena to producent vocaloidowy związany ze sceną Hatsune Miku.",
+   "artist": "Atena",
+   "foundAt": "2026-12-06",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-27",
+   "songAbout": "Nowy singiel Atena wydany 27 listopada.",
+   "title": "Organ Orgie",
+   "url": "https://musicbrainz.org/release-group/ef9b6cbf-9ac6-4c2c-83a7-a52fd8feeddf",
+   "id": "atena-organ-orgie"
   },
   {
    "about": "Producent z kręgu Vocaloid/Teto.",
@@ -5508,54 +5640,6 @@
    "title": "さよならは言わない",
    "url": "https://www.thefirsttimes.jp/?p=888924",
    "id": "yama-sayonara-wa-iwanai"
-  },
-  {
-   "about": "Camellia (kamelia) to jeden z najbardziej znanych producentów J-core i hardcore, związany m.in. z Taiko no Tatsujin i Vocaloid.",
-   "artist": "Camellia",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-06",
-   "songAbout": "Szalony utwór w stylu hardcore/taiko — wydany przy współpracy z „Taiko no Tatsujin”.",
-   "title": "Don-doko Don-tastic!!!",
-   "url": "https://musicbrainz.org/release-group/2b5dd9d7-3e96-4efa-b3f1-77c173c95727",
-   "id": "camellia-don-doko-don-tastic"
-  },
-  {
-   "about": "Harumakigohan to japoński producent vocaloidowy znany z melancholijnych utworów z Miku.",
-   "artist": "Harumaki Gohan feat. 初音ミク",
-   "foundAt": "2026-10-08",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-06",
-   "songAbout": "Nowy singiel w klimacie deep house z 2D MV o wypaleniu zawodowym.",
-   "title": "マイバッド (My Bad)",
-   "url": "https://youtu.be/BBCRBlHT_Go",
-   "id": "harumakigohan-my-bad"
-  },
-  {
-   "about": "Kanaria to japoński producent vocaloidowy, autor hitów takich jak \"KING\" i \"Ghost\".",
-   "artist": "Kanaria × Vivid BAD SQUAD",
-   "foundAt": "2026-10-08",
-   "kind": "cover",
-   "pick": false,
-   "released": "2026-10-06",
-   "songAbout": "Wersja Project SEKAI z 3D MV, śpiewana przez Vivid BAD SQUAD i Kagamine Lena; mroczny, mocny klimat.",
-   "title": "デーモンロード (Demon Lord)",
-   "url": "https://youtu.be/5QMGGR_qC58",
-   "id": "kanaria-demon-lord"
-  },
-  {
-   "about": "Shirakami Fubuki to VTuberka z hololive (1. generacja), zwana „Ojou-sama” i znana z lisich motywów.",
-   "artist": "白上フブキ",
-   "foundAt": "2026-10-09",
-   "kind": "singiel",
-   "pick": false,
-   "released": "2026-10-06",
-   "songAbout": "Singiel VTuberki wydany w sklepach muzycznych.",
-   "title": "FOXXXROOM",
-   "url": "https://music.apple.com/jp/album/foxxxroom-single/6815579913?uo=4",
-   "id": "shirakami-fubuki-foxxxroom"
   },
   {
    "about": "Suzuki Konomi to japońska wokalistka anison, znana z openingów anime, m.in. „This Game” (No Game No Life).",

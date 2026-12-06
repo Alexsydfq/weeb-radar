@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-05T05:41:50Z",
+ "updated": "2026-12-06T05:41:46Z",
  "events": [
+  {
+   "id": "2026-12-upiko-paris",
+   "artist": "Upiko",
+   "title": "UPIRISE TOUR 2026 — Europa",
+   "kind": "koncert",
+   "tier": 1,
+   "dateStart": "2026-12-05",
+   "dateEnd": "2026-12-05",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2026-12-05",
+     "venue": "Pan Piper"
+    }
+   ],
+   "url": "https://www.jame-world.com/en/concerts.html?page=8"
+  },
+  {
+   "id": "2026-12-manga-barcelona-night-party-aiobahn",
+   "artist": "Manga Barcelona Night Party 2026 (Atomic Pixel Party)",
+   "title": "Nocna impreza przy Manga Barcelona z Aiobahn",
+   "kind": "rave",
+   "tier": 3,
+   "dateStart": "2026-12-04",
+   "dateEnd": "2026-12-05",
+   "stops": [
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-04",
+     "venue": "Atlantic Sound BCN"
+    }
+   ],
+   "lineup": [
+    "Aiobahn"
+   ],
+   "url": "https://www.songkick.com/festivals/3812493-manga-barcelona-night-party-by-atomic-pixel-party/id/43498072-manga-barcelona-night-party-by-atomic-pixel-party-2026"
+  },
+  {
+   "id": "2026-12-mori-calliope-irys-barcelona",
+   "artist": "Mori Calliope (z IRyS)",
+   "title": "Mori Calliope with IRyS – Barcelona, 2 pokazy",
+   "kind": "koncert",
+   "tier": 3,
+   "dateStart": "2026-12-04",
+   "dateEnd": "2026-12-05",
+   "stops": [
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-04",
+     "venue": "Glòries Multicines Mooby"
+    },
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-05",
+     "venue": "Glòries Multicines Mooby"
+    }
+   ],
+   "lineup": [
+    "Mori Calliope",
+    "IRyS"
+   ],
+   "url": "https://www.songkick.com/concerts/43538684-mori-calliope-at-glories-multicines-mooby"
+  },
   {
    "id": "jp-2026-12-hakos-baelz-regalia",
    "artist": "Hakos Baelz (hololive English)",
@@ -413,6 +480,36 @@
     "VJ Yuu"
    ],
    "url": "https://www.facebook.com/inbastyle/"
+  },
+  {
+   "id": "2026-11-otaku-party-die-anime-party-de",
+   "artist": "Otaku Party — Die Anime Party",
+   "title": "Imprezy anime w Trewirze, Kaiserslautern i Koblencji",
+   "kind": "rave",
+   "tier": 2,
+   "dateStart": "2026-11-07",
+   "dateEnd": "2026-12-05",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Trewir",
+     "date": "2026-11-07",
+     "venue": "Forum Concert / Metropolis"
+    },
+    {
+     "cc": "DE",
+     "city": "Kaiserslautern",
+     "date": "2026-11-14",
+     "venue": "Puls Club"
+    },
+    {
+     "cc": "DE",
+     "city": "Koblencja",
+     "date": "2026-12-05",
+     "venue": "Nova"
+    }
+   ],
+   "url": "https://www.regioactive.de/party/otaku-party-die-anime-termine-tickets-ffcf6aa111cf"
   },
   {
    "id": "2026-11-demon-slayer-in-concert-benelux",
