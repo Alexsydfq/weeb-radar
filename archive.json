@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:41:46Z",
+ "updated": "2026-12-07T05:42:59Z",
  "events": [
   {
    "id": "2026-12-upiko-paris",
@@ -18,6 +18,24 @@
     }
    ],
    "url": "https://www.jame-world.com/en/concerts.html?page=8"
+  },
+  {
+   "id": "2026-12-german-film-comic-con-dortmund",
+   "artist": "German Film & Comic Con Dortmund 2026",
+   "title": "Konwent popkultury w Dortmundzie (Messe Dortmund)",
+   "kind": "konwent",
+   "tier": 3,
+   "dateStart": "2026-12-05",
+   "dateEnd": "2026-12-06",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Dortmund",
+     "date": "2026-12-05",
+     "venue": "Messe Dortmund, hale 4–7"
+    }
+   ],
+   "url": "https://www.messe-dortmund.de/en/trade-fair-calendar/trade-fair-calendar/trade-fair-details/german-film-comic-con-dortmund-2026/"
   },
   {
    "id": "2026-12-manga-barcelona-night-party-aiobahn",
@@ -67,6 +85,33 @@
     "IRyS"
    ],
    "url": "https://www.songkick.com/concerts/43538684-mori-calliope-at-glories-multicines-mooby"
+  },
+  {
+   "id": "kr-2026-12-agf-2026-korea",
+   "artist": "AGF 2026 (Anime X Game Festival Korea)",
+   "title": "Konwent anime/gier w KINTEX – sceny seiyuu, DJ Kazu, NIJISANJI",
+   "kind": "konwent",
+   "region": "KR",
+   "tier": 2,
+   "dateStart": "2026-12-04",
+   "dateEnd": "2026-12-06",
+   "stops": [
+    {
+     "cc": "KR",
+     "city": "Goyang (Ilsan)",
+     "date": "2026-12-04",
+     "venue": "KINTEX Hale 1–5"
+    }
+   ],
+   "lineup": [
+    "Rie Takahashi",
+    "Koki Uchiyama",
+    "Megumi Han",
+    "Yurie Igoma",
+    "DJ Kazu",
+    "3SKM (NIJISANJI)"
+   ],
+   "url": "https://www.gamemeca.com/en/view.php?gid=1782509"
   },
   {
    "id": "jp-2026-12-hakos-baelz-regalia",
@@ -828,6 +873,49 @@
     "Virgin Orchestra"
    ],
    "url": "https://www.songkick.com/concerts/43285077-queens-of-the-stone-age-at-laugardalsholl"
+  },
+  {
+   "id": "jp-2026-10-yoasobi-super-planet-dome-tour",
+   "artist": "YOASOBI – 超惑星 (SUPER PLANET)",
+   "title": "ASIA 10-CITY DOME & STADIUM TOUR 2026–2027: 10 dat w kopułach Japonii",
+   "kind": "trasa",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-10-24",
+   "dateEnd": "2026-12-06",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2026-10-24",
+     "venue": "Kyocera Dome Osaka (24–25.10)"
+    },
+    {
+     "cc": "JP",
+     "city": "Nagoya",
+     "date": "2026-11-07",
+     "venue": "Vantelin Dome Nagoya (7–8.11)"
+    },
+    {
+     "cc": "JP",
+     "city": "Sapporo",
+     "date": "2026-11-14",
+     "venue": "Daiwa House Premist Dome (14–15.11)"
+    },
+    {
+     "cc": "JP",
+     "city": "Fukuoka",
+     "date": "2026-11-28",
+     "venue": "Mizuho PayPay Dome (28–29.11)"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-05",
+     "venue": "Tokyo Dome (5–6.12)"
+    }
+   ],
+   "url": "https://www.haveagood-holiday.com/en/articles/yoasobi-singapore-national-stadium-2027"
   },
   {
    "id": "2026-10-goreshit-manchester",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:41:46Z",
+ "updated": "2026-12-07T05:42:59Z",
  "songs": [
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -74,6 +74,30 @@
    "id": "murasaki-shelter-monogatari"
   },
   {
+   "about": "Kenshi Yonezu to japoński producent i wokalista, dawny twórca vocaloidowy (Hachi), autor „Lemon” i „KICK BACK”.",
+   "artist": "Kenshi Yonezu",
+   "foundAt": "2026-12-07",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-14",
+   "songAbout": "Premiera zapowiedziana na 14 grudnia: piosenka przewodnia filmu Kusuriya.",
+   "title": "春が灯り",
+   "url": "https://www.lisani.jp/0000323680/",
+   "id": "kenshi-yonezu-haru-ga-akari"
+  },
+  {
+   "about": "Ikuta Lilas to wokalistka duetu YOASOBI (jako ikura), solo znana też z openingów anime i gier.",
+   "artist": "Ikuta Lilas",
+   "foundAt": "2026-12-07",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-10",
+   "songAbout": "Premiera zapowiedziana na 10 grudnia: główny motyw nowej odsłony serii Layton.",
+   "title": "The New World",
+   "url": "https://www.lisani.jp/0000323623/",
+   "id": "ikuta-lilas-the-new-world"
+  },
+  {
    "about": "Producent elektroniczny/vocaloidowy, współpracuje z Hatsune Miku.",
    "artist": "PolyphonicBranch & 初音ミク",
    "foundAt": "2026-11-30",
@@ -144,6 +168,18 @@
    "title": "蛆の、膿の、白翼の",
    "url": "https://vocadb.net/S/1074990",
    "id": "wotaku-ujino-umino-shiroki-tsubasa"
+  },
+  {
+   "about": "Camellia (Cametek) to japoński producent hardcore/EDM, znany z utworów w grach rytmicznych (Arcaea, maimai, CHUNITHM).",
+   "artist": "Camellia",
+   "foundAt": "2026-12-07",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Nowy singiel wydany 6 grudnia; elektroniczny kawałek w stylu producenta.",
+   "title": "nostalgia",
+   "url": "https://music.apple.com/jp/album/nostalgia-single/6835804776?uo=4",
+   "id": "camellia-nostalgia"
   },
   {
    "about": "Eve to japoński wokalista i autor, znany z hitów „Kaikai Kitan” (opening Jujutsu Kaisen) i „Dramaturgy”.",
@@ -218,6 +254,42 @@
    "id": "trap-chick-ghost-train"
   },
   {
+   "about": "cosMo@暴走P to legendarny producent vocaloidowy, autor „Hatsune Miku no Shoushitsu” i „Initial Sound”.",
+   "artist": "cosMo@暴走P",
+   "foundAt": "2026-12-07",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Nowy utwór wrzucony 5 grudnia na YouTube, w jego szybkim, gęstym stylu.",
+   "title": "スピーディ・ブラの激唱",
+   "url": "https://youtu.be/Ksox9nSVYuQ",
+   "id": "cosmo-bousou-p-speedy-bra-no-gekishou"
+  },
+  {
+   "about": "Jamie Paige to amerykańska producentka i wokalistka, znana z „Clover” i „Tempo”, bliska scenie vocaloidowej.",
+   "artist": "Jamie Paige feat. 重音テトSV",
+   "foundAt": "2026-12-07",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Nowy singiel z wokalem Kasane Teto SV, wydany 5 grudnia.",
+   "title": "Magic Up",
+   "url": "https://vocadb.net/S/1077807",
+   "id": "jamie-paige-magic-up"
+  },
+  {
+   "about": "Jimmy Gnecco to amerykański wokalista i autor, lider zespołu Ours, znany z emocjonalnego, wysokiego głosu.",
+   "artist": "Jimmy Gnecco",
+   "foundAt": "2026-12-07",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Nowy singiel wydany 5 grudnia, nastrojowy utwór rockowo-balladowy.",
+   "title": "Another Day Without You",
+   "url": "https://music.apple.com/jp/album/another-day-without-you-single/6843759348?uo=4",
+   "id": "jimmy-gnecco-another-day-without-you"
+  },
+  {
    "about": "LiSA to wokalistka anisong znana z „Gurenge” (Demon Slayer) i openingów Sword Art Online.",
    "artist": "LiSA",
    "foundAt": "2026-12-05",
@@ -252,6 +324,18 @@
    "title": "Blind Work",
    "url": "https://music.apple.com/jp/album/blind-work-single/6842866998?uo=4",
    "id": "ryo-blind-work"
+  },
+  {
+   "about": "„Uchi no Vocaloid wa Yousu ga Okashii” to twórca coverów i luźnych utworów na głosach vocaloidowych.",
+   "artist": "うちのボカロは様子がおかしい feat. various",
+   "foundAt": "2026-12-07",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Cover „Umapyoi Densetsu” z Uma Musume w wersji z wieloma głosami syntezowanymi.",
+   "title": "うまぴょい伝説",
+   "url": "https://vocadb.net/S/1077791",
+   "id": "uchi-no-vocaloid-umapyoi-densetsu"
   },
   {
    "about": "雄之助 (Yunosuke) to producent vocaloidowy o klubowym brzmieniu.",
@@ -5592,42 +5676,6 @@
    "title": "アルティメットセンパイ",
    "url": "https://youtu.be/xSbxsecpDOY",
    "id": "pinocchiop-ultimate-senpai"
-  },
-  {
-   "about": "Ito Miku – japońska seiyuu i wokalistka anison.",
-   "artist": "伊藤美来",
-   "foundAt": "2026-10-16",
-   "kind": "album",
-   "pick": false,
-   "released": "2026-10-07",
-   "songAbout": "Jubileuszowy album best na 10-lecie kariery.",
-   "title": "10th Anniversary Best Album「swirl」",
-   "url": "https://musicbrainz.org/release-group/f11cf331-9612-4b9a-804f-91786eb4c0b3",
-   "id": "ito-miku-swirl"
-  },
-  {
-   "about": "MARUMOCHI from HoneyWorks to wokalista związany ze sceną HoneyWorks i idolowymi piosenkami.",
-   "artist": "MARUMOCHI from HoneyWorks",
-   "foundAt": "2026-10-09",
-   "kind": "EP",
-   "pick": false,
-   "released": "2026-10-07",
-   "songAbout": "EP-ka z udziałem Hakoniwa Lily.",
-   "title": "影響力∞アイドル (feat. ハコニワリリィ)",
-   "url": "https://music.apple.com/jp/album/%E5%BD%B1%E9%9F%BF%E5%8A%9B-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB-feat-%E3%83%8F%E3%82%B3%E3%83%8B%E3%83%AF%E3%83%AA%E3%83%AA%E3%82%A3-ep/6815915313?uo=4",
-   "id": "marumochi-honeyworks-eikyouryoku-idol"
-  },
-  {
-   "about": "Ito Miku to seiyuu i wokalistka anisong.",
-   "artist": "伊藤美来",
-   "foundAt": "2026-10-11",
-   "kind": "album",
-   "pick": false,
-   "released": "2026-10-07",
-   "songAbout": "Nowy album, wydany przy okazji 10-lecia kariery.",
-   "title": "39rpm",
-   "url": "https://musicbrainz.org/release-group/12cf9768-349c-4516-b075-1cd212783518",
-   "id": "x-1a68ca"
   },
   {
    "about": "yama to japoński wokalista, znany z Haruka i utworów do anime; popularny w sieci dzięki maskowanemu wizerunkowi.",
