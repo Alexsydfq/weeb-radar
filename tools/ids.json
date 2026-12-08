@@ -122,6 +122,16 @@
   "songkick": null,
   "vocadb": 105192
  },
+ "Adeliae": {
+  "checked": "2026-12-08",
+  "mbid": "b7c24d7a-6552-4ccb-b42d-25f5ad74d73a",
+  "names": [
+   "Adeliae",
+   "アデリー"
+  ],
+  "songkick": null,
+  "vocadb": 83844
+ },
  "Ado": {
   "checked": "2026-11-09",
   "mbid": "e134b52f-2e9e-4734-9bc3-bea9648d1fa1",
@@ -321,6 +331,17 @@
   "mbid": "b4cd749e-adce-4cb5-8a73-cdd0c7e4b9cc",
   "songkick": "10169256-brutalismus-3000",
   "vocadb": null
+ },
+ "ByTheWay Sato": {
+  "checked": "2026-12-08",
+  "mbid": null,
+  "names": [
+   "ByTheWay Sato",
+   "Sato Chinamini",
+   "佐藤ちなみに"
+  ],
+  "songkick": null,
+  "vocadb": 131303
  },
  "COOL&CREATE": {
   "checked": "2026-11-09",
@@ -786,6 +807,12 @@
   "songkick": null,
   "vocadb": 123316
  },
+ "Haruko Momoi": {
+  "checked": "2026-12-08",
+  "mbid": null,
+  "songkick": null,
+  "vocadb": null
+ },
  "Harumakigohan": {
   "checked": "2026-11-09",
   "mbid": null,
@@ -1086,6 +1113,12 @@
  "Kingdom Hearts Orchestra": {
   "checked": "2026-11-14",
   "songkick": "9444049-kingdom-hearts-orchestra"
+ },
+ "Kizuna AI": {
+  "checked": "2026-12-08",
+  "mbid": null,
+  "songkick": "10144349-kizuna-ai",
+  "vocadb": null
  },
  "Kobaryo": {
   "checked": "2026-11-09",
@@ -2427,6 +2460,17 @@
   "songkick": null,
   "vocadb": 66892
  },
+ "Tanchiky": {
+  "checked": "2026-12-08",
+  "mbid": "077f584f-8425-4c7e-a1c6-135b4adbcbcc",
+  "names": [
+   "Tanchiky",
+   "Wanchiki",
+   "旦Chiky"
+  ],
+  "songkick": null,
+  "vocadb": 68655
+ },
  "The Legend of Zelda: Symphony of the Goddesses": {
   "checked": "2026-11-14",
   "songkick": null
@@ -3566,6 +3610,12 @@
   "songkick": null,
   "vocadb": 30828
  },
+ "みきまりあ": {
+  "checked": "2026-12-08",
+  "mbid": "56bd3263-2dd6-4040-b783-e379fd1182e3",
+  "songkick": null,
+  "vocadb": null
+ },
  "みつあくま": {
   "checked": "2026-11-09",
   "mbid": "804b0918-34a1-42a2-81f0-e1bf7ee22633",
@@ -4111,6 +4161,17 @@
   "mbid": "6da15c42-5c12-49c4-9539-3249130247af",
   "songkick": null,
   "vocadb": null
+ },
+ "市瀬るぽ": {
+  "checked": "2026-12-08",
+  "mbid": "e073b69b-a50b-49e3-bf9d-30b897ca0316",
+  "names": [
+   "Ichinose LUPO",
+   "市瀬るぽ",
+   "이치노세 루포"
+  ],
+  "songkick": null,
+  "vocadb": 2099
  },
  "平田志穂子": {
   "checked": "2026-11-09",

@@ -1,52 +1,79 @@
 {
- "generated": "2026-12-06T22:59:14Z",
- "about": "Premiery 2026-11-22..2027-01-05 artystów z watch.json, których nie ma w music.json",
- "count": 14,
+ "generated": "2026-12-08T04:55:53Z",
+ "about": "Premiery 2026-11-24..2027-01-07 artystów z watch.json, których nie ma w music.json",
+ "count": 19,
  "items": [
   {
-   "watch": "Camellia",
-   "artist": "camellia",
-   "title": "nostalgia - Single",
+   "watch": "Ado",
+   "artist": "Ado",
+   "title": "Adoの歌ってみたアルバムその2",
+   "released": "2026-12-23",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/6338ee81-13f2-4f07-8f28-ea04f8e886b2",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "TAK",
+   "artist": "TAK",
+   "title": "Big Boom - Single",
+   "released": "2026-12-08",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/big-boom-single/6840868187?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Don't Be Mad - Single",
+   "released": "2026-12-08",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/dont-be-mad-single/6840832506?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Leave It to Me - Single",
+   "released": "2026-12-08",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/leave-it-to-me-single/6840833008?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "suzie",
+   "artist": "Various artists",
+   "title": "cold spell",
+   "released": "2026-12-08",
+   "kind": "singiel",
+   "url": "https://youtu.be/vZjqX_NAn7U",
+   "source": "vocadb"
+  },
+  {
+   "watch": "DECO*27",
+   "artist": "ファントム P feat. V7 AI Megpoid",
+   "title": "弱虫モンブラン (Reloaded)",
+   "released": "2026-12-07",
+   "kind": "cover",
+   "url": "https://youtu.be/Wj7CCWx2ICQ",
+   "source": "vocadb"
+  },
+  {
+   "watch": "BilliumMoto",
+   "artist": "BilliumMoto & Silentroom",
+   "title": "A Capriccio in Blue",
    "released": "2026-12-06",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/nostalgia-single/6835804776?uo=4",
-   "source": "itunes"
+   "url": "https://musicbrainz.org/release-group/15858525-99b9-458f-8550-cf5838e4f57e",
+   "source": "musicbrainz"
   },
   {
-   "watch": "Jimmy Gnecco",
-   "artist": "Jimmy Gnecco",
-   "title": "Another Day Without You - Single",
-   "released": "2026-12-05",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/another-day-without-you-single/6843759348?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "cosMo@Bousou-P",
-   "artist": "cosMo@暴走P",
-   "title": "スピーディ・ブラの激唱",
-   "released": "2026-12-05",
-   "kind": "cover",
-   "url": "https://youtu.be/Ksox9nSVYuQ",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Jamie Paige",
-   "artist": "Jamie Paige feat. 重音テトSV",
-   "title": "Magic Up",
-   "released": "2026-12-05",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1077807",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Something's off with my Vocaloid",
-   "artist": "うちのボカロは様子がおかしい feat. various",
-   "title": "うまぴょい伝説",
-   "released": "2026-12-05",
-   "kind": "cover",
-   "url": "https://vocadb.net/S/1077791",
-   "source": "vocadb"
+   "watch": "iroha(sasaki)",
+   "artist": "iroha",
+   "title": "irohacore, pt.3",
+   "released": "2026-12-06",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/097c92d4-d9fb-4b0b-9206-8135311ee917",
+   "source": "musicbrainz"
   },
   {
    "watch": "いよわ",
@@ -92,6 +119,24 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/mechanical-dance-single/6840595200?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "Adeliae",
+   "artist": "Adeliae, 初音ミク & 重音テト",
+   "title": "Hey, Chappy. - Single",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/hey-chappy-single/6835750971?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Adeliae",
+   "artist": "Adeliae, Hatsune Miku & Kasane Teto",
+   "title": "Hey, Chappy.",
+   "released": "2026-12-02",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/a6408c01-95ac-42f0-b359-8755596c112e",
+   "source": "musicbrainz"
   },
   {
    "watch": "AnythingBecomeMoe",
