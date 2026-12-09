@@ -540,6 +540,7 @@ ORCHESTRAL = [
     "Genshin Impact Concert", "Dragon Quest Symphony", "Persona Concert", "Final Fantasy VII Rebirth Orchestra",
     "Undertale Concert", "Hiroyuki Sawano", "Yoko Shimomura", "Nobuo Uematsu", "Keiichi Okabe",
     "Game Music Festival", "Candlelight Anime",
+    "Frieren: Beyond Journey's End / Frieren Film Concert", "Evan Call",
 ]
 
 
