@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T04:55:53Z",
- "about": "Premiery 2026-11-24..2027-01-07 artystów z watch.json, których nie ma w music.json",
- "count": 19,
+ "generated": "2026-12-09T01:51:14Z",
+ "about": "Premiery 2026-11-25..2027-01-08 artystów z watch.json, których nie ma w music.json",
+ "count": 26,
  "items": [
   {
    "watch": "Ado",
@@ -11,6 +11,42 @@
    "kind": "album",
    "url": "https://musicbrainz.org/release-group/6338ee81-13f2-4f07-8f28-ea04f8e886b2",
    "source": "musicbrainz"
+  },
+  {
+   "watch": "煮ル果実",
+   "artist": "煮ル果実",
+   "title": "Centenarian - Single",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/centenarian-single/6839117506?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Jin (Shizen no Teki-P)",
+   "artist": "JIN",
+   "title": "Forever, in Every Life (Original Version) - Single",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/forever-in-every-life-original-version-single/6844502035?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Jin (Shizen no Teki-P)",
+   "artist": "JIN",
+   "title": "Our Jersey Numders (Original Version) - Single",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "星街すいせい",
+   "artist": "星街すいせい",
+   "title": "だって僕は - Single",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF-single/6827435117?uo=4",
+   "source": "itunes+musicbrainz"
   },
   {
    "watch": "TAK",
@@ -38,6 +74,24 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/leave-it-to-me-single/6840833008?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "Aiobahn",
+   "artist": "Aiobahn +81",
+   "title": "Drunken Goddess Reflux SOUNDTRACK",
+   "released": "2026-12-08",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/ad80602b-8c94-494e-aa85-1dbec8bb2bd1",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "Aiobahn",
+   "artist": "Aiobahn +81",
+   "title": "Drunken Goddess Reflux",
+   "released": "2026-12-08",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/79835a22-d471-4667-be26-3b39b35e7d24",
+   "source": "musicbrainz"
   },
   {
    "watch": "suzie",
@@ -139,6 +193,33 @@
    "source": "musicbrainz"
   },
   {
+   "watch": "d0tc0mmie",
+   "artist": "Chenomio & d0tc0mmie",
+   "title": "Schrodinger's Me - Single",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/schrodingers-me-single/6837240903?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "d0tc0mmie",
+   "artist": "Chenomio, d0tc0mmie",
+   "title": "シュレーディンガーズ・ミー",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/e0df8d6c-91a8-4c41-aa24-8f136539ef26",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "d0tc0mmie",
+   "artist": "d0tc0mmie feat. 夏色花梨",
+   "title": "はぃぱーかゎちー (d0tc0mmie Remix)",
+   "released": "2026-11-28",
+   "kind": "singiel",
+   "url": "https://youtu.be/EdqdHLF2Y7M",
+   "source": "vocadb"
+  },
+  {
    "watch": "AnythingBecomeMoe",
    "artist": "Tomi feat. Synthesizer V AI 音街ウナ",
    "title": "好きな隙間",
@@ -154,24 +235,6 @@
    "released": "2026-11-27",
    "kind": "singiel",
    "url": "https://youtu.be/hDz5oUodoTY",
-   "source": "vocadb"
-  },
-  {
-   "watch": "東京真中 (Tokyo Manaka)",
-   "artist": "東京真中",
-   "title": "Poor Poor",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/91cb9645-a774-4d57-acbb-61f2d37b3505",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "東京真中 (Tokyo Manaka)",
-   "artist": "東京真中, 黒うさぎ feat. 重音テトSV2",
-   "title": "プアプア",
-   "released": "2026-11-25",
-   "kind": "singiel",
-   "url": "https://youtu.be/x5jKEm6OqRU",
    "source": "vocadb"
   }
  ]
