@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T01:51:16Z",
+ "generated": "2026-12-10T06:15:08Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 1,
+ "count": 2,
  "items": [
   {
    "watch": "Grace (Vo.Hikari Kodama)",
@@ -12,6 +12,17 @@
    "cc": "NL",
    "venue": "Groene Heuvels",
    "url": "https://www.songkick.com/festivals/79961-down-the-rabbit-hole/id/43536171-down-the-rabbit-hole-2027",
+   "source": "songkick"
+  },
+  {
+   "watch": "Steve Aoki",
+   "name": "Steve Aoki @ Jardins du Lydia",
+   "date": "2027-07-09",
+   "dateEnd": "2027-07-11",
+   "city": "Le Barcarès",
+   "cc": "FR",
+   "venue": "Jardins du Lydia",
+   "url": "https://www.songkick.com/festivals/2210119-les-deferlantes-sud-de-france/id/43526662-les-dferlantes-sud-de-france-2027",
    "source": "songkick"
   }
  ]

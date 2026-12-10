@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T01:51:14Z",
- "about": "Premiery 2026-11-25..2027-01-08 artystów z watch.json, których nie ma w music.json",
- "count": 26,
+ "generated": "2026-12-10T06:15:06Z",
+ "about": "Premiery 2026-11-26..2027-01-09 artystów z watch.json, których nie ma w music.json",
+ "count": 30,
  "items": [
   {
    "watch": "Ado",
@@ -10,6 +10,51 @@
    "released": "2026-12-23",
    "kind": "album",
    "url": "https://musicbrainz.org/release-group/6338ee81-13f2-4f07-8f28-ea04f8e886b2",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "First Class - Single",
+   "released": "2026-12-10",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/first-class-single/6841448403?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Love You Like It Could Kill Me - Single",
+   "released": "2026-12-10",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/love-you-like-it-could-kill-me-single/6841448812?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "I've Never Liked Christmas - Single",
+   "released": "2026-12-10",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/ive-never-liked-christmas-single/6841452833?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "白上フブキ",
+   "artist": "白上フブキ",
+   "title": "Kitsune no Utage - Single",
+   "released": "2026-12-10",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/kitsune-no-utage-single/6843907360?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "白上フブキ",
+   "artist": "白上フブキ",
+   "title": "キツネノウタゲ",
+   "released": "2026-12-10",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/daf905e0-1987-4b10-99cf-c600a780e332",
    "source": "musicbrainz"
   },
   {
@@ -64,15 +109,6 @@
    "released": "2026-12-08",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/dont-be-mad-single/6840832506?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "luna",
-   "title": "Leave It to Me - Single",
-   "released": "2026-12-08",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/leave-it-to-me-single/6840833008?uo=4",
    "source": "itunes"
   },
   {

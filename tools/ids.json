@@ -68,7 +68,7 @@
   "vocadb": 83861
  },
  "3-nen E-gumi Utatan": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -152,7 +152,7 @@
   "vocadb": null
  },
  "Aiobahn": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "85188b12-0c2a-4879-a98d-fa0f6efb4e89",
   "names": [
    "Aiobahn",
@@ -162,7 +162,7 @@
   "vocadb": 56310
  },
  "Aiobahn +81": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "a39cf062-a860-4e22-ac59-1a8ebc65a8ff",
   "names": [
    "Aiobahn",
@@ -210,7 +210,7 @@
   "songkick": "10404525-anime-symphony"
  },
  "AnythingBecomeMoe": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "873c89a4-3032-4211-9cbf-dce2a8cab2f4",
   "names": [
    "ABM",
@@ -227,7 +227,7 @@
   "vocadb": 131886
  },
  "Aoris": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "aoris"
@@ -407,7 +407,7 @@
   "vocadb": 131848
  },
  "Chinozo": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "cb10652f-7737-423a-be59-d4706919729c",
   "names": [
    "Chinozo",
@@ -447,7 +447,7 @@
   "vocadb": null
  },
  "DECO*27": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "bd247ab3-c22d-4b5d-a6fd-437771cacbbe",
   "names": [
    "DECO*27",
@@ -540,7 +540,7 @@
   "vocadb": null
  },
  "Del The Funky Homosapien": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "a31a5e0c-d37a-41a8-90d5-9e256a47d83b",
   "songkick": "6636479",
   "vocadb": null
@@ -616,6 +616,10 @@
   "songkick": null,
   "vocadb": null
  },
+ "Evan Call": {
+  "checked": "2026-12-10",
+  "songkick": null
+ },
  "Eve (japoński wokalista)": {
   "checked": "2026-10-09",
   "lock": true,
@@ -662,6 +666,10 @@
   "mbid": "aa7a2827-f74b-473c-bd79-03d065835cf7",
   "songkick": "323763",
   "vocadb": null
+ },
+ "Frieren: Beyond Journey's End / Frieren Film Concert": {
+  "checked": "2026-12-10",
+  "songkick": null
  },
  "Fubuki Shirakami": {
   "checked": "2026-11-09",
@@ -758,7 +766,7 @@
   "vocadb": 2350
  },
  "HARU NEMURI": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "songkick": "9562659-haru-nemuri",
   "vocadb": null
@@ -796,7 +804,7 @@
   "vocadb": null
  },
  "Haraguchi Sasuke": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Haraguchi Sasuke",
@@ -1405,7 +1413,7 @@
   "vocadb": 167161
  },
  "Mannequin": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "2b6514cd-d424-45fe-ab85-bd8719f4492d",
   "songkick": "293223",
   "vocadb": null
@@ -1441,7 +1449,7 @@
   "vocadb": null
  },
  "MendoZID": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "3c6e6d84-8107-4d22-8754-ea3246a81355",
   "names": [
    "MendoZID",
@@ -1664,7 +1672,7 @@
   "vocadb": null
  },
  "Nanahoshikanngenngakudan": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Fujun Isei KouyuuP",
@@ -1694,7 +1702,7 @@
   "vocadb": null
  },
  "Nayutalien": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Nayuta Seiji",
@@ -1727,7 +1735,7 @@
   "songkick": null
  },
  "Nilfruits": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "NILFRUITS",
@@ -1745,7 +1753,7 @@
   "vocadb": null
  },
  "Ninomae Ina’nis": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "4ca9110a-8313-455f-9ddf-ee26d6db028a",
   "songkick": null,
   "vocadb": null
@@ -1970,7 +1978,7 @@
   "vocadb": 61538
  },
  "Porter Robinson": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f",
   "names": [
    "Air2Earth",
@@ -1994,7 +2002,7 @@
   "vocadb": null
  },
  "P丸様。": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "3f2b7a4c-5176-49a6-8ea9-818f7487e4a9",
   "songkick": null,
   "vocadb": null
@@ -2012,7 +2020,7 @@
   "vocadb": null
  },
  "Queen": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
   "names": [
    "Queen",
@@ -2049,7 +2057,7 @@
   "vocadb": 1470
  },
  "RISH": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "89f059c7-660c-4547-b3df-19528d93e610",
   "names": [
    "Kotono Harukana",
@@ -2078,7 +2086,7 @@
   "vocadb": null
  },
  "Rei Adachi": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -2233,7 +2241,7 @@
   "vocadb": null
  },
  "Sasuke Haraguchi": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Haraguchi Sasuke",
@@ -2296,7 +2304,7 @@
   "vocadb": null
  },
  "Shogo Nomura": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Shogo Nomura"
@@ -2317,7 +2325,7 @@
   "vocadb": 130611
  },
  "Something's off with my Vocaloid": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Ishikawa Uchino",
@@ -2390,7 +2398,7 @@
   "vocadb": null
  },
  "THE DU": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "c429be67-5009-4325-b9f6-dd5debded2c7",
   "songkick": null,
   "vocadb": null
@@ -2432,7 +2440,7 @@
   "vocadb": 162006
  },
  "TRUE": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "ff5404bc-147f-47ee-bf7e-1fc21eb082e0",
   "songkick": "527310-true",
   "vocadb": null
@@ -2529,7 +2537,7 @@
   "vocadb": 329
  },
  "Ui": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "0a62679b-9f99-4bf5-9481-80669e776ca8",
   "songkick": "429290-ui",
   "vocadb": null
@@ -2552,7 +2560,7 @@
  },
  "Unlike Pluto": {
   "bandsintown": "https://www.bandsintown.com/a/2431991",
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "6a310a97-aff0-47ce-a581-edac22897d2d",
   "songkick": "7119134",
   "vocadb": null
@@ -2607,7 +2615,7 @@
   "vocadb": 82200
  },
  "WitcheswithGlitches": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -2688,13 +2696,13 @@
   "songkick": "130382-yoko-shimomura"
  },
  "Yoko Takahashi": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "songkick": "10383433-yoko-takahashi",
   "vocadb": null
  },
  "Yoshida Yasei": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": null,
   "names": [
    "Yasson",
@@ -2915,7 +2923,7 @@
   "vocadb": 91440
  },
  "hololive (Suisei, Koyori, La+, Fubuki, Miko, Luna, Matsuri, Pekora, Ina'nis)": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "a612a1bd-9dc0-45d1-8607-ffd95c3e81be",
   "songkick": "10399351-hololive",
   "vocadb": null
@@ -2966,7 +2974,7 @@
   "vocadb": 9917
  },
  "kinoshita": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "060ec49d-ba3b-4ce8-b120-7a113a9ecb50",
   "names": [
    "kinoshita",
@@ -3232,7 +3240,7 @@
   "vocadb": 71756
  },
  "suzie": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "180fc11e-f280-4a7d-a0dd-79870acb791f",
   "names": [
    "chinjireta",
@@ -3299,7 +3307,7 @@
   "vocadb": 9571
  },
  "vally.exe": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "47c2ec53-b946-4a91-a05e-ce04a5706eb1",
   "names": [
    "Vally",
@@ -3319,7 +3327,7 @@
   "vocadb": 60331
  },
  "wowaka": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "85642e3c-8e39-437c-8b4f-ae4a16d19d21",
   "names": [
    "GenjitsutouhiP",
@@ -3376,7 +3384,7 @@
   "vocadb": null
  },
  "Żabson": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "cc68557d-46a9-4587-9c93-ebe25c9cd2bf",
   "songkick": "9730714-zabson",
   "vocadb": null
@@ -3455,7 +3463,7 @@
   "vocadb": 127103
  },
  "えみぃ": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "cdee1cd2-e895-45aa-b1f0-2e3c18d4c5e3",
   "songkick": null,
   "vocadb": null
@@ -3544,7 +3552,7 @@
   "vocadb": 64856
  },
  "ずんだもん": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "5fe8a265-2513-4c52-a24f-3d6049970559",
   "songkick": null,
   "vocadb": null
@@ -3872,7 +3880,7 @@
   "vocadb": 41371
  },
  "マサラダ": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "feb1930e-4d98-4e7c-8771-58f70edc73d2",
   "names": [
    "Masarada",
@@ -3980,7 +3988,7 @@
   "vocadb": 66892
  },
  "兎田ぺこら": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "6eac2e29-944c-4fe6-97bf-5af3c93d5442",
   "songkick": null,
   "vocadb": null
@@ -4021,7 +4029,7 @@
   "vocadb": 75138
  },
  "十王星南": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "4113f93d-f21a-4bd7-bf77-c3a92641737e",
   "songkick": null,
   "vocadb": null
@@ -4198,7 +4206,7 @@
   "vocadb": null
  },
  "早川博隆": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "c7ea1d8f-8c0f-4d5b-8c1d-438eb388e608",
   "names": [
    "Hayakawa Hirotaka",
@@ -4318,7 +4326,7 @@
   "vocadb": 849
  },
  "煮ル果実": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "de18cbae-1f60-4318-9687-357005bffc47",
   "names": [
    "NILFRUITS",
@@ -4354,7 +4362,7 @@
   "vocadb": null
  },
  "白銀ノエル": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "4a0b2532-55a9-4b25-8ec2-8224bf3d366c",
   "songkick": null,
   "vocadb": null
@@ -4530,7 +4538,7 @@
   "vocadb": null
  },
  "赤見かるび": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-10",
   "mbid": "3d26f996-bf73-425b-9d31-e6ba5db3e98d",
   "songkick": null,
   "vocadb": null
