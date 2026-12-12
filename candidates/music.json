@@ -1,8 +1,26 @@
 {
- "generated": "2026-12-11T08:09:35Z",
- "about": "Premiery 2026-11-27..2027-01-10 artystów z watch.json, których nie ma w music.json",
- "count": 42,
+ "generated": "2026-12-12T08:25:59Z",
+ "about": "Premiery 2026-11-28..2027-01-11 artystów z watch.json, których nie ma w music.json",
+ "count": 49,
  "items": [
+  {
+   "watch": "VISUAL ARTS / Key",
+   "artist": "Key",
+   "title": "Summer Pockets Piano Arrange Album \"ILLUMINA\"",
+   "released": "2026-12-29",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/952ad34a-06a9-43a1-b383-d11322b32140",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "VISUAL ARTS / Key",
+   "artist": "Key",
+   "title": "anemoi キャラクターソング『Echo』",
+   "released": "2026-12-29",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/8f748187-f6d8-494e-8abb-290fc2353ddf",
+   "source": "musicbrainz"
+  },
   {
    "watch": "Ado",
    "artist": "Ado",
@@ -13,6 +31,24 @@
    "source": "musicbrainz"
   },
   {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "I Won't Chase You - Single",
+   "released": "2026-12-12",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/i-wont-chase-you-single/6842313397?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Adeliae",
+   "artist": "Adeliae feat. various",
+   "title": "大発明！",
+   "released": "2026-12-12",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1080279",
+   "source": "vocadb"
+  },
+  {
    "watch": "Densetsu.EXE",
    "artist": "Densetsu.EXE",
    "title": "3+1 - Single",
@@ -20,6 +56,114 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/3-1-single/6842413747?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "DJ Myosuke",
+   "artist": "DJ Myosuke & KAJI",
+   "title": "Megaton Kaji - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/megaton-kaji-single/6843295323?uo=4",
+   "source": "itunes+musicbrainz"
+  },
+  {
+   "watch": "電音部",
+   "artist": "真新宿GR学園 & 電音部",
+   "title": "Applause - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/applause-single/6842846422?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Enako",
+   "artist": "ENAKO",
+   "title": "Starlight Rose - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Madeon",
+   "artist": "Madeon & Louis The Child",
+   "title": "Dancing On Your Grave (Louis The Child Remix) - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/dancing-on-your-grave-louis-the-child-remix-single/6839617624?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "picco",
+   "artist": "Mi7s3, Reno, picco & purini",
+   "title": "pass it (feat. 鏡音リン & 鏡音レン) - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/pass-it-feat-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3-%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3-single/6831511797?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "picco",
+   "artist": "vai5000, picco & KAIRUI",
+   "title": "ineedu - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/ineedu-single/6839920621?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "picco",
+   "artist": "vai5000, KAIRUI, picco feat. 初音ミク",
+   "title": "ineedu",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://youtu.be/M120e3VyJPA",
+   "source": "vocadb"
+  },
+  {
+   "watch": "兎田ぺこら",
+   "artist": "兎田ぺこら, 宝鐘マリン & 輪堂千速",
+   "title": "ただいま おかえり 帰れる場所 - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE-%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A-%E5%B8%B0%E3%82%8C%E3%82%8B%E5%A0%B4%E6%89%80-single/6835326855?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ryo (supercell)",
+   "artist": "Ryo",
+   "title": "One - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/one-single/6838264631?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "ryo (supercell)",
+   "artist": "Ryo",
+   "title": "Only - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/only-single/6838264420?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ratatat",
+   "artist": "E.Vax, NZO & Ratatat",
+   "title": "When I'm gone (NZO Remix) - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/when-im-gone-nzo-remix-single/6839688117?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ratatat",
+   "artist": "E.VAX & Ratatat",
+   "title": "When I'm gone (NZO remix)",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/df0e1bf6-78ec-4781-af48-b3a1928c6f50",
+   "source": "musicbrainz"
   },
   {
    "watch": "Unlike Pluto",
@@ -42,15 +186,6 @@
   {
    "watch": "*Luna",
    "artist": "luna",
-   "title": "A Little Too Into You - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/a-little-too-into-you-single/6841951369?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "luna",
    "title": "I'll Never Forgive You - Single",
    "released": "2026-12-11",
    "kind": "singiel",
@@ -67,66 +202,30 @@
    "source": "itunes"
   },
   {
-   "watch": "Enako",
-   "artist": "ENAKO",
-   "title": "Starlight Rose - Single",
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "A Little Too Into You - Single",
    "released": "2026-12-11",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
+   "url": "https://music.apple.com/jp/album/a-little-too-into-you-single/6841951369?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "Madeon",
-   "artist": "Madeon & Louis The Child",
-   "title": "Dancing On Your Grave (Louis The Child Remix) - Single",
+   "watch": "Kairiki Bear",
+   "artist": "かいりきベア feat. 初音ミク",
+   "title": "メタモルヒロイン",
    "released": "2026-12-11",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/dancing-on-your-grave-louis-the-child-remix-single/6839617624?uo=4",
-   "source": "itunes"
+   "url": "https://youtu.be/6ZfpoqjH8Pg",
+   "source": "vocadb"
   },
   {
-   "watch": "兎田ぺこら",
-   "artist": "兎田ぺこら, 宝鐘マリン & 輪堂千速",
-   "title": "ただいま おかえり 帰れる場所 - Single",
+   "watch": "Mitchie M",
+   "artist": "Mitchie M feat. V4 GUMI (Native)",
+   "title": "最強魔法少女",
    "released": "2026-12-11",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE-%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A-%E5%B8%B0%E3%82%8C%E3%82%8B%E5%A0%B4%E6%89%80-single/6835326855?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "Ryo",
-   "title": "Only - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/only-single/6838264420?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "Ryo",
-   "title": "One - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/one-single/6838264631?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Ratatat",
-   "artist": "E.Vax, NZO & Ratatat",
-   "title": "When I'm gone (NZO Remix) - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/when-im-gone-nzo-remix-single/6839688117?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "picco",
-   "artist": "vai5000, KAIRUI, picco feat. 初音ミク",
-   "title": "ineedu",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://youtu.be/M120e3VyJPA",
+   "url": "https://youtu.be/pMTGh8fIAGs",
    "source": "vocadb"
   },
   {
@@ -137,15 +236,6 @@
    "kind": "cover",
    "url": "https://vocadb.net/S/1080123",
    "source": "vocadb"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "luna",
-   "title": "First Class - Single",
-   "released": "2026-12-10",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/first-class-single/6841448403?uo=4",
-   "source": "itunes"
   },
   {
    "watch": "Queen",
@@ -186,15 +276,6 @@
   {
    "watch": "Jin (Shizen no Teki-P)",
    "artist": "JIN",
-   "title": "Our Jersey Numders (Original Version) - Single",
-   "released": "2026-12-09",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Jin (Shizen no Teki-P)",
-   "artist": "JIN",
    "title": "Forever, in Every Life (Original Version) - Single",
    "released": "2026-12-09",
    "kind": "singiel",
@@ -208,19 +289,19 @@
    "released": "2026-12-09",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF-single/6827435117?uo=4",
-   "source": "itunes+musicbrainz"
-  },
-  {
-   "watch": "TAK",
-   "artist": "TAK",
-   "title": "Big Boom - Single",
-   "released": "2026-12-08",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/big-boom-single/6840868187?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "Aiobahn +81",
+   "watch": "Imagine Dragons",
+   "artist": "Imagine Dragons & Lil Baby",
+   "title": "Don't Forget Where You Came From",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/781408cd-d39f-41b1-adff-c465e02577df",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "Aiobahn",
    "artist": "Aiobahn +81",
    "title": "Drunken Goddess Reflux",
    "released": "2026-12-08",
@@ -328,15 +409,6 @@
    "source": "itunes"
   },
   {
-   "watch": "Adeliae",
-   "artist": "Adeliae, Hatsune Miku & Kasane Teto",
-   "title": "Hey, Chappy.",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/a6408c01-95ac-42f0-b359-8755596c112e",
-   "source": "musicbrainz"
-  },
-  {
    "watch": "d0tc0mmie",
    "artist": "Chenomio & d0tc0mmie",
    "title": "Schrodinger's Me - Single",
@@ -370,15 +442,6 @@
    "released": "2026-11-28",
    "kind": "cover",
    "url": "https://youtu.be/yMLy6p1vKkU",
-   "source": "vocadb"
-  },
-  {
-   "watch": "DECO*27",
-   "artist": "DECO*27, Hayato Yamamoto, OTOIRO feat. 初音ミク",
-   "title": "ジェスチャ",
-   "released": "2026-11-27",
-   "kind": "singiel",
-   "url": "https://youtu.be/hDz5oUodoTY",
    "source": "vocadb"
   }
  ]
