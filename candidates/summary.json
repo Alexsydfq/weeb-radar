@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T08:25:59Z",
+ "generated": "2026-12-13T06:38:26Z",
  "artists": 495,
- "seconds": 2520,
+ "seconds": 2395,
  "music": {
-  "found": 136,
+  "found": 113,
   "new": 49
  },
  "concerts": {
@@ -11,49 +11,56 @@
   "new": 2
  },
  "japan": {
-  "found": 12,
+  "found": 8,
   "new": 3
  },
  "calls": {
-  "vocadb_calls": 254,
   "itunes_calls": 474,
-  "songkick_calls": 188,
-  "mb_calls": 500,
-  "errors": 26
+  "vocadb_calls": 254,
+  "songkick_calls": 181,
+  "mb_calls": 485,
+  "errors": 33
  },
  "timing": {
   "vocadb": 99,
-  "songkick": 451,
-  "itunes": 1466,
-  "mb": 2520
+  "songkick": 423,
+  "itunes": 1469,
+  "mb": 2395
  },
  "skipped": {},
  "errors": [
-  "mb PinocchioP: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Yoshida Yasei: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb suisoh: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Madeon: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 0TS: URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb ChibaNyan: URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb Adeliae: URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb Haruko Momoi: URLError <urlopen error [Errno 104] Connection reset by peer>",
-  "mb 夏色まつり: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 星街すいせい: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb D.watt: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Pochi Korone: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb るるどらいおん: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb TOGENASHI TOGEARI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb PSYQUI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb EmoCosine: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb OMGkawaiiAngel: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ななひら: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Brutalismus 3000: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb あやぽんず*: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb ShibayanRecords: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb 夢限大みゅーたいぷ: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Lotus Juice: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb TOOBOE: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb Nakuru Aitsuki: HTTPError HTTP Error 503: Service Temporarily Unavailable",
-  "mb チマメ隊: HTTPError HTTP Error 503: Service Temporarily Unavailable"
+  "mb DECO*27: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb MARETU: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Sana Natori: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb マサラダ (Masarada): HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Densetsu.EXE: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb NOMELON NOLEMON: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb 9Lana: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb ナナホシ管弦楽団 (Nanahoshi Orchestra): HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb REDALiCE: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Patra Suou: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb HoneyWorks: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb DAZBEE: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Ado: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Gorillaz: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Lapis Aoki: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Merli: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb 煮ル果実: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Haruko Momoi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Yoko Takahashi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb 南ノ南: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb KoronePochi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb TENKO SHIBUKI: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb LonePi: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb kono_ken: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb NanahoshiKangengakudan: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Wonderful★opportunity!: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Ponchi♪: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Ratatat: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Jack Stauber: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb みつあくま: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Ninomae Ina’nis: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb Sakuzyo: HTTPError HTTP Error 503: Service Temporarily Unavailable",
+  "mb ChibaNyan: HTTPError HTTP Error 503: Service Temporarily Unavailable"
  ]
 }

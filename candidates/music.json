@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T08:25:59Z",
- "about": "Premiery 2026-11-28..2027-01-11 artystów z watch.json, których nie ma w music.json",
+ "generated": "2026-12-13T06:38:26Z",
+ "about": "Premiery 2026-11-29..2027-01-12 artystów z watch.json, których nie ma w music.json",
  "count": 49,
  "items": [
   {
@@ -22,15 +22,6 @@
    "source": "musicbrainz"
   },
   {
-   "watch": "Ado",
-   "artist": "Ado",
-   "title": "Adoの歌ってみたアルバムその2",
-   "released": "2026-12-23",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/6338ee81-13f2-4f07-8f28-ea04f8e886b2",
-   "source": "musicbrainz"
-  },
-  {
    "watch": "*Luna",
    "artist": "luna",
    "title": "I Won't Chase You - Single",
@@ -38,6 +29,24 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/i-wont-chase-you-single/6842313397?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "MAMEKAKAO",
+   "artist": "豆カカオ feat. 初音ミク",
+   "title": "形而上のあい！！！",
+   "released": "2026-12-12",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1080738",
+   "source": "vocadb"
+  },
+  {
+   "watch": "タケノコ少年",
+   "artist": "タケノコ少年 feat. 初音ミク",
+   "title": "BURN to be DIVA",
+   "released": "2026-12-12",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1080726",
+   "source": "vocadb"
   },
   {
    "watch": "Adeliae",
@@ -73,24 +82,6 @@
    "released": "2026-12-11",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/applause-single/6842846422?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Enako",
-   "artist": "ENAKO",
-   "title": "Starlight Rose - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Madeon",
-   "artist": "Madeon & Louis The Child",
-   "title": "Dancing On Your Grave (Louis The Child Remix) - Single",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/dancing-on-your-grave-louis-the-child-remix-single/6839617624?uo=4",
    "source": "itunes"
   },
   {
@@ -157,15 +148,6 @@
    "source": "itunes"
   },
   {
-   "watch": "Ratatat",
-   "artist": "E.VAX & Ratatat",
-   "title": "When I'm gone (NZO remix)",
-   "released": "2026-12-11",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/df0e1bf6-78ec-4781-af48-b3a1928c6f50",
-   "source": "musicbrainz"
-  },
-  {
    "watch": "Unlike Pluto",
    "artist": "Unlike Pluto",
    "title": "Nothing Burns Like Love - Single",
@@ -211,6 +193,24 @@
    "source": "itunes"
   },
   {
+   "watch": "Enako",
+   "artist": "ENAKO",
+   "title": "Starlight Rose - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Madeon",
+   "artist": "Madeon & Louis The Child",
+   "title": "Dancing On Your Grave (Louis The Child Remix) - Single",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/dancing-on-your-grave-louis-the-child-remix-single/6839617624?uo=4",
+   "source": "itunes"
+  },
+  {
    "watch": "Kairiki Bear",
    "artist": "かいりきベア feat. 初音ミク",
    "title": "メタモルヒロイン",
@@ -238,15 +238,6 @@
    "source": "vocadb"
   },
   {
-   "watch": "Queen",
-   "artist": "QUEEN",
-   "title": "Eternal - EP",
-   "released": "2026-12-10",
-   "kind": "EP",
-   "url": "https://music.apple.com/jp/album/eternal-ep/6843598934?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "白上フブキ",
    "artist": "白上フブキ",
    "title": "Kitsune no Utage - Single",
@@ -265,6 +256,15 @@
    "source": "musicbrainz"
   },
   {
+   "watch": "Queen",
+   "artist": "QUEEN",
+   "title": "Eternal - EP",
+   "released": "2026-12-10",
+   "kind": "EP",
+   "url": "https://music.apple.com/jp/album/eternal-ep/6843598934?uo=4",
+   "source": "itunes"
+  },
+  {
    "watch": "煮ル果実",
    "artist": "煮ル果実",
    "title": "Centenarian - Single",
@@ -272,6 +272,15 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/centenarian-single/6839117506?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "星街すいせい",
+   "artist": "星街すいせい",
+   "title": "だって僕は - Single",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF-single/6827435117?uo=4",
+   "source": "itunes+musicbrainz"
   },
   {
    "watch": "Jin (Shizen no Teki-P)",
@@ -283,15 +292,6 @@
    "source": "itunes"
   },
   {
-   "watch": "星街すいせい",
-   "artist": "星街すいせい",
-   "title": "だって僕は - Single",
-   "released": "2026-12-09",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF-single/6827435117?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "Imagine Dragons",
    "artist": "Imagine Dragons & Lil Baby",
    "title": "Don't Forget Where You Came From",
@@ -299,6 +299,24 @@
    "kind": "singiel",
    "url": "https://musicbrainz.org/release-group/781408cd-d39f-41b1-adff-c465e02577df",
    "source": "musicbrainz"
+  },
+  {
+   "watch": "ナユタン星人",
+   "artist": "ナユタン星人 feat. 初音ミク",
+   "title": "ナユタン星人さん20周年お祝いメッセージ",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1080837",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Guitarheropianozero",
+   "artist": "Panny feat. ANRI Requiem",
+   "title": "Silhouette",
+   "released": "2026-12-09",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1080130",
+   "source": "vocadb"
   },
   {
    "watch": "Aiobahn",
@@ -344,6 +362,15 @@
    "kind": "album",
    "url": "https://musicbrainz.org/release-group/097c92d4-d9fb-4b0b-9206-8135311ee917",
    "source": "musicbrainz"
+  },
+  {
+   "watch": "electrovoid",
+   "artist": "monozecrahh feat. 足立レイ -DELTA-",
+   "title": "Raise Up Your Bat",
+   "released": "2026-12-05",
+   "kind": "cover",
+   "url": "https://youtu.be/YYZ1M9qm0dI",
+   "source": "vocadb"
   },
   {
    "watch": "いよわ",
@@ -409,40 +436,13 @@
    "source": "itunes"
   },
   {
-   "watch": "d0tc0mmie",
-   "artist": "Chenomio & d0tc0mmie",
-   "title": "Schrodinger's Me - Single",
-   "released": "2026-11-28",
+   "watch": "Adeliae",
+   "artist": "Adeliae, Hatsune Miku & Kasane Teto",
+   "title": "Hey, Chappy.",
+   "released": "2026-12-02",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/schrodingers-me-single/6837240903?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "d0tc0mmie",
-   "artist": "Chenomio, d0tc0mmie",
-   "title": "シュレーディンガーズ・ミー",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/e0df8d6c-91a8-4c41-aa24-8f136539ef26",
+   "url": "https://musicbrainz.org/release-group/a6408c01-95ac-42f0-b359-8755596c112e",
    "source": "musicbrainz"
-  },
-  {
-   "watch": "d0tc0mmie",
-   "artist": "d0tc0mmie feat. 夏色花梨",
-   "title": "はぃぱーかゎちー (d0tc0mmie Remix)",
-   "released": "2026-11-28",
-   "kind": "singiel",
-   "url": "https://youtu.be/EdqdHLF2Y7M",
-   "source": "vocadb"
-  },
-  {
-   "watch": "AnythingBecomeMoe",
-   "artist": "Tomi feat. Synthesizer V AI 音街ウナ",
-   "title": "好きな隙間",
-   "released": "2026-11-28",
-   "kind": "cover",
-   "url": "https://youtu.be/yMLy6p1vKkU",
-   "source": "vocadb"
   }
  ]
 }
