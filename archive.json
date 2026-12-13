@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-07T05:42:59Z",
+ "updated": "2026-12-13T19:25:48Z",
  "events": [
+  {
+   "id": "2026-12-shinkai-concert-paris",
+   "artist": "Les Films de Makoto Shinkai en Concert",
+   "title": "Światowa premiera koncertu muzyki z filmów Makoto Shinkai (Paryż)",
+   "kind": "symfoniczny",
+   "tier": 2,
+   "dateStart": "2026-12-12",
+   "dateEnd": "2026-12-12",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2026-12-12",
+     "venue": "Palais des Congrès"
+    }
+   ],
+   "url": "https://bit.ly/ShinkaiParis2026"
+  },
+  {
+   "id": "jp-2026-12-vocaloid-dj-bar39-mogra",
+   "artist": "VOCALOID DJ BAR39 (MOGRA)",
+   "title": "Wieczór DJ-ski z Vocaloidami: FAIO, Noro, Eiyan, Yuu, PIXY",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-09",
+   "dateEnd": "2026-12-09",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2026-12-09",
+     "venue": "MOGRA"
+    }
+   ],
+   "lineup": [
+    "FAIO",
+    "Noro",
+    "Eiyan",
+    "Yuu",
+    "PIXY"
+   ],
+   "url": "https://club-mogra.jp/2026/12/09/10573/"
+  },
   {
    "id": "2026-12-upiko-paris",
    "artist": "Upiko",
@@ -36,6 +80,30 @@
     }
    ],
    "url": "https://www.messe-dortmund.de/en/trade-fair-calendar/trade-fair-calendar/trade-fair-details/german-film-comic-con-dortmund-2026/"
+  },
+  {
+   "id": "2026-12-manga-barcelona",
+   "artist": "Manga Barcelona 32",
+   "title": "Reol, NIGHTMARE, ALI, Lotus Juice",
+   "kind": "konwent",
+   "tier": 3,
+   "dateStart": "2026-12-05",
+   "dateEnd": "2026-12-08",
+   "stops": [
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-05",
+     "venue": "Fira Barcelona Gran Via"
+    }
+   ],
+   "lineup": [
+    "Lotus Juice (sob. 5.12, 13:00 · wt. 8.12, 14:00)",
+    "ALI (sob. 5.12, 18:30 · niedz. 6.12, 13:00)",
+    "Reol (niedz. 6.12, 16:00 · pon. 7.12, 13:00)",
+    "NIGHTMARE (pon. 7.12, 18:30 · wt. 8.12, 15:30)"
+   ],
+   "url": "https://www.akibastation.es/2026/07/manga-barcelona-2026-conciertos.html"
   },
   {
    "id": "2026-12-manga-barcelona-night-party-aiobahn",
@@ -579,6 +647,64 @@
     }
    ],
    "url": "https://www.dutchcomiccon.com/?p=256934"
+  },
+  {
+   "id": "2026-11-lotus-juice-shao-dow-duel-elements-uk",
+   "artist": "Lotus Juice + Shao Dow",
+   "title": "The Duel Elements Tour 【風神雷神】",
+   "kind": "trasa",
+   "tier": 3,
+   "dateStart": "2026-11-05",
+   "dateEnd": "2026-12-08",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Birmingham",
+     "date": "2026-11-05",
+     "venue": "Hare & Hounds"
+    },
+    {
+     "cc": "UK",
+     "city": "Cardiff",
+     "date": "2026-11-06",
+     "venue": "The Canopi"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2026-11-07",
+     "venue": "Hootananny Brixton"
+    },
+    {
+     "cc": "UK",
+     "city": "Manchester",
+     "date": "2026-11-08",
+     "venue": "Manchester Academy 3"
+    },
+    {
+     "cc": "UK",
+     "city": "Glasgow",
+     "date": "2026-11-09",
+     "venue": "Nice n' Sleazy"
+    },
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-05",
+     "venue": "Fira Gran Via (Manga Barcelona)"
+    },
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2026-12-08",
+     "venue": "Fira Gran Via (Manga Barcelona)"
+    }
+   ],
+   "lineup": [
+    "Lotus Juice",
+    "Shao Dow"
+   ],
+   "url": "https://www.datathistle.com/event/3025214-lotus-juice-and-shao-dow-duel-elements-tour/"
   },
   {
    "id": "2026-11-jimmy-gnecco-france-spain",

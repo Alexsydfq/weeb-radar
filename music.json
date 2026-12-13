@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-07T05:42:59Z",
+ "updated": "2026-12-13T19:25:48Z",
  "songs": [
+  {
+   "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
+   "artist": "Key (VISUAL ARTS)",
+   "foundAt": "2026-12-13",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-29",
+   "songAbout": "Zapowiedziana premiera (29 grudnia): piosenki postaci z gry anemoi.",
+   "title": "anemoi キャラクターソング『Echo』",
+   "url": "https://musicbrainz.org/release-group/8f748187-f6d8-494e-8abb-290fc2353ddf",
+   "id": "key-anemoi-echo"
+  },
+  {
+   "about": "Ado to japońska wokalistka, głos „Usseewa” i piosenek z filmu One Piece Film: Red.",
+   "artist": "Ado",
+   "foundAt": "2026-12-09",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Zapowiedziany album z coverami „utattemita” (premiera 23 grudnia), kontynuacja pierwszego.",
+   "title": "Adoの歌ってみたアルバムその2",
+   "url": "https://musicbrainz.org/release-group/6338ee81-13f2-4f07-8f28-ea04f8e886b2",
+   "id": "ado-utattemita-album-2"
+  },
+  {
+   "about": "Akami Karubi to japońska VTuberka i streamerka, która wydaje też własne piosenki.",
+   "artist": "赤見かるび",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Zapowiedziany singiel (23 grudnia) od producenta ゆこぴ, autora „強風オールバック”.",
+   "title": "健康ナビゲーション",
+   "url": "https://kai-you.net/article/97383",
+   "id": "akami-karubi-kenkou-navigation"
+  },
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
    "artist": "柊マグネタイト feat. 可不",
@@ -38,6 +74,18 @@
    "id": "hiiragi-magnetite-kyoto-shindo"
   },
   {
+   "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów.",
+   "artist": "柊マグネタイト",
+   "foundAt": "2026-12-10",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Zapowiedziana premiera albumu (23.12.2026), 13 utworów.",
+   "title": "旧世界レガシー",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%8A%E3%83%9E%E3%82%B0%E3%83%8D%E3%82%BF%E3%82%A4%E3%83%88",
+   "id": "hiiragi-magnetite-kyuusekai-legacy"
+  },
+  {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
    "artist": "柊マグネタイト feat. 裏命",
    "foundAt": "2026-11-25",
@@ -60,6 +108,30 @@
    "title": "マーシャル・マキシマイザー",
    "url": "https://vocadb.net/S/777359",
    "id": "hiiragi-magnetite-marshall-maximizer"
+  },
+  {
+   "about": "HIMEHINA to japoński duet wirtualnych wokalistek (Hime i Hina).",
+   "artist": "HIMEHINA",
+   "foundAt": "2026-12-13",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Zapowiedziany album z coverami (23 grudnia), m.in. „ビビデバ”, „UNDEAD” i „ラビットホール”.",
+   "title": "ヒメヒナウタミタ参",
+   "url": "https://kai-you.net/article/96232",
+   "id": "himehina-utamita-san"
+  },
+  {
+   "about": "Tsunomaki Watame to śpiewająca VTuberka-owieczka z hololive, znana z zamiłowania do anisongów.",
+   "artist": "角巻わため",
+   "foundAt": "2026-12-11",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-23",
+   "songAbout": "Premiera zapowiedziana na 23 grudnia: jej pierwszy solowy utwór do anime, energetyczny anisong.",
+   "title": "リスポーン!!",
+   "url": "https://mikiki.tokyo.jp/articles/-/46810",
+   "id": "tsunomaki-watame-respawn"
   },
   {
    "about": "紫 to japoński wykonawca, który śpiewa opening nowej odsłony serii „Monogatari”.",
@@ -86,6 +158,318 @@
    "id": "kenshi-yonezu-haru-ga-akari"
   },
   {
+   "about": "Adeliae to producent muzyczny współpracujący z syntezatorami głosu.",
+   "artist": "Adeliae feat. various",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Nowy utwór na kilka głosów syntezowanych, wydany 12 grudnia.",
+   "title": "大発明！",
+   "url": "https://vocadb.net/S/1080279",
+   "id": "adeliae-daihatsumei"
+  },
+  {
+   "about": "Kazama Iroha to VTuberka z hololive (holoX), samurajka grupy.",
+   "artist": "風真いろは",
+   "foundAt": "2026-12-13",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Cover słynnego openingu z Bakemonogatari, część kolaboracji z serią Monogatari.",
+   "title": "恋愛サーキュレーション (cover)",
+   "url": "https://www.youtube.com/watch?v=vkTPo4gYHqc",
+   "id": "kazama-iroha-renai-circulation"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Nowy singiel wydany 12 grudnia.",
+   "title": "I Won't Chase You",
+   "url": "https://music.apple.com/jp/album/i-wont-chase-you-single/6842313397?uo=4",
+   "id": "luna-i-wont-chase-you"
+  },
+  {
+   "about": "電音部 (Denonbu) to multimedialny projekt klubowy z postaciami-DJ-kami.",
+   "artist": "真新宿GR学園 & 電音部",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Klubowy singiel szkoły 真新宿GR学園.",
+   "title": "Applause",
+   "url": "https://music.apple.com/jp/album/applause-single/6842846422?uo=4",
+   "id": "denonbu-shin-shinjuku-applause"
+  },
+  {
+   "about": "Densetsu.EXE – producent z kręgu denpa/hardcore i sceny internetowej.",
+   "artist": "Densetsu.EXE",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy singiel wydany 11 grudnia.",
+   "title": "3+1",
+   "url": "https://music.apple.com/jp/album/3-1-single/6842413747?uo=4",
+   "id": "densetsu-exe-3-plus-1"
+  },
+  {
+   "about": "DJ Myosuke to producent hardcore z HARDCORE TANO*C, znany z serii „Megaton”.",
+   "artist": "DJ Myosuke feat. KAJI",
+   "foundAt": "2026-12-11",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Kolejna odsłona serii Megaton, ciężki hardcore z wokalem KAJI.",
+   "title": "Megaton KAJI",
+   "url": "https://x.com/myosuke",
+   "id": "dj-myosuke-kaji-megaton-kaji"
+  },
+  {
+   "about": "Enako to japońska cosplayerka i wokalistka, znana też z działalności w internecie i współpracy ze sceną anime.",
+   "artist": "ENAKO",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy singiel wydany 11 grudnia.",
+   "title": "Starlight Rose",
+   "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
+   "id": "enako-starlight-rose"
+  },
+  {
+   "about": "Laplus Darknesss to VTuberka z hololive (holoX), znana też z „Onee-sama♡Love Call” z IOSYS.",
+   "artist": "ラプラス・ダークネス",
+   "foundAt": "2026-12-13",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Cover piosenki Mayoi Hachikuji z serii Monogatari, w ramach kolaboracji.",
+   "title": "帰り道 (cover)",
+   "url": "https://www.youtube.com/watch?v=-ETsNmFtAfk",
+   "id": "laplus-darknesss-kaerimichi"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Jeden z kilku singli wydanych 11 grudnia.",
+   "title": "A Little Too Into You",
+   "url": "https://music.apple.com/jp/album/a-little-too-into-you-single/6841951369?uo=4",
+   "id": "luna-a-little-too-into-you"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Jeden z kilku singli wydanych 11 grudnia.",
+   "title": "Every Day Is Chaos",
+   "url": "https://music.apple.com/jp/album/every-day-is-chaos-single/6841942543?uo=4",
+   "id": "luna-every-day-is-chaos"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Jeden z kilku singli wydanych 11 grudnia.",
+   "title": "I'll Never Forgive You",
+   "url": "https://music.apple.com/jp/album/ill-never-forgive-you-single/6841951970?uo=4",
+   "id": "luna-ill-never-forgive-you"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Jeden z kilku singli wydanych 11 grudnia.",
+   "title": "You Made Me Mean",
+   "url": "https://music.apple.com/jp/album/you-made-me-mean-single/6841952709?uo=4",
+   "id": "luna-you-made-me-mean"
+  },
+  {
+   "about": "Madeon to francuski producent elektroniczny, autor „Good Faith” i „Adventure”, bliski scenie weeb-electro (współpraca z Porter Robinson).",
+   "artist": "Madeon & Louis The Child",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Remiks utworu Madeona w wykonaniu Louis The Child, wydany 11 grudnia.",
+   "title": "Dancing On Your Grave (Louis The Child Remix)",
+   "url": "https://music.apple.com/jp/album/dancing-on-your-grave-louis-the-child-remix-single/6839617624?uo=4",
+   "id": "madeon-louis-the-child-dancing-on-your-grave-remix"
+  },
+  {
+   "about": "Mitchie M to producent vocaloidowy słynący z bardzo naturalnego strojenia głosu („Freely Tomorrow”).",
+   "artist": "Mitchie M feat. GUMI",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy kolorowy utwór z GUMI w klimacie magical girl, z premierą na YouTube.",
+   "title": "最強魔法少女",
+   "url": "https://youtu.be/pMTGh8fIAGs",
+   "id": "mitchie-m-saikyou-mahou-shoujo"
+  },
+  {
+   "about": "Miyamori Bungaku (宮守文学) to producent vocaloidowy piszący m.in. dla Project SEKAI.",
+   "artist": "宮守文学 feat. various",
+   "foundAt": "2026-12-12",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Wersja utworu w wykonaniu grupy Wonderlands×Showtime z Project SEKAI (wpis z VocaDB).",
+   "title": "ダンサーインザバニー",
+   "url": "https://vocadb.net/S/1080123",
+   "id": "miyamori-bungaku-dancer-in-the-bunny"
+  },
+  {
+   "about": "picco to japoński producent elektroniki i muzyki vocaloidowej.",
+   "artist": "Mi7s3, Reno, picco & purini",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Taneczny singiel z Kagamine Rin i Len.",
+   "title": "pass it (feat. 鏡音リン & 鏡音レン)",
+   "url": "https://music.apple.com/jp/album/pass-it-feat-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3-%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3-single/6831511797?uo=4",
+   "id": "picco-purini-reno-mi7s3-pass-it"
+  },
+  {
+   "about": "picco to japoński producent vocaloidowy i elektroniczny, związany z Project SEKAI i grami rytmicznymi.",
+   "artist": "vai5000, KAIRUI, picco feat. 初音ミク",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy utwór z Hatsune Miku, opublikowany na YouTube 11 grudnia.",
+   "title": "ineedu",
+   "url": "https://youtu.be/M120e3VyJPA",
+   "id": "picco-vai5000-kairui-ineedu"
+  },
+  {
+   "about": "Ratatat to amerykański duet instrumentalnej elektroniki i rocka (Mike Stroud i Evan Mast).",
+   "artist": "E.Vax, NZO & Ratatat",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Remiks wydany 11 grudnia, wspólnie z E.Vax i NZO.",
+   "title": "When I'm gone (NZO Remix)",
+   "url": "https://music.apple.com/jp/album/when-im-gone-nzo-remix-single/6839688117?uo=4",
+   "id": "ratatat-e-vax-nzo-when-im-gone-remix"
+  },
+  {
+   "about": "りりあ。 (Ririya) to japońska wokalistka i autorka piosenek, znana z internetowej sceny utaite/vocaloid-pop.",
+   "artist": "りりあ。",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-11",
+   "songAbout": "Nowa piosenka — opening anime „Nabe ni Dangan o Ukenagara”; wiadomość Lisani z 11 grudnia.",
+   "title": "君となら歩けるよ。",
+   "url": "https://www.lisani.jp/0000324179/",
+   "id": "ririya-kimi-to-nara-arukeru-yo"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "Ryo",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Kolejny singiel z serii nowych wydawnictw ryo, 11 grudnia.",
+   "title": "One",
+   "url": "https://music.apple.com/jp/album/one-single/6838264631?uo=4",
+   "id": "ryo-one"
+  },
+  {
+   "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
+   "artist": "Ryo",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Kolejny singiel z serii nowych wydawnictw ryo, 11 grudnia.",
+   "title": "Only",
+   "url": "https://music.apple.com/jp/album/only-single/6838264420?uo=4",
+   "id": "ryo-only"
+  },
+  {
+   "about": "Shirakami Fubuki to lisia VTuberka z hololive i wokalistka.",
+   "artist": "白上フブキ",
+   "foundAt": "2026-12-13",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Cover utworu producenta ルシノ (oryginalnie z Hatsune Miku).",
+   "title": "ループザルーム (cover)",
+   "url": "https://www.youtube.com/watch?v=8v-66M4498Y",
+   "id": "shirakami-fubuki-loop-the-room"
+  },
+  {
+   "about": "Unlike Pluto to amerykański duet/producent electro i future bass, współpracujący ze sceną anime i gier.",
+   "artist": "Unlike Pluto",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy singiel w elektronicznym stylu, wydany 11 grudnia.",
+   "title": "Nothing Burns Like Love",
+   "url": "https://music.apple.com/jp/album/nothing-burns-like-love-single/6842570337?uo=4",
+   "id": "unlike-pluto-nothing-burns-like-love"
+  },
+  {
+   "about": "Usada Pekora i Houshou Marine to VTuberki z hololive; Rindo Chihaya to VTuberka z agencji hololive.",
+   "artist": "兎田ぺこら, 宝鐘マリン & 輪堂千速",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Wspólny singiel trzech VTuberek hololive, wydany 11 grudnia.",
+   "title": "ただいま おかえり 帰れる場所",
+   "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE-%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A-%E5%B8%B0%E3%82%8C%E3%82%8B%E5%A0%B4%E6%89%80-single/6835326855?uo=4",
+   "id": "usada-pekora-marine-chihaya-tadaima-okaeri"
+  },
+  {
+   "about": "AZKi to wokalistka-VTuberka z hololive, stawiająca przede wszystkim na muzykę.",
+   "artist": "AZKi",
+   "foundAt": "2026-12-13",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-10",
+   "songAbout": "Nowa autorska piosenka z MV.",
+   "title": "RE:iGN",
+   "url": "https://www.youtube.com/watch?v=z9mvEimUiKg",
+   "id": "azki-reign"
+  },
+  {
+   "about": "Himemori Luna to VTuberka z hololive (4. gen), księżniczka o słodkim głosie.",
+   "artist": "姫森ルーナ",
+   "foundAt": "2026-12-13",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-10",
+   "songAbout": "Cover openingu Digimon Adventure (oryg. Kouji Wada).",
+   "title": "Butter-Fly (cover)",
+   "url": "https://www.youtube.com/watch?v=3GOncdL3DiA",
+   "id": "himemori-luna-butter-fly"
+  },
+  {
    "about": "Ikuta Lilas to wokalistka duetu YOASOBI (jako ikura), solo znana też z openingów anime i gier.",
    "artist": "Ikuta Lilas",
    "foundAt": "2026-12-07",
@@ -96,6 +480,138 @@
    "title": "The New World",
    "url": "https://www.lisani.jp/0000323623/",
    "id": "ikuta-lilas-the-new-world"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-10",
+   "songAbout": "Singiel wydany 10 grudnia.",
+   "title": "First Class",
+   "url": "https://music.apple.com/jp/album/first-class-single/6841448403?uo=4",
+   "id": "luna-first-class"
+  },
+  {
+   "about": "Queen to legendarny brytyjski zespół rockowy z Freddiem Mercurym.",
+   "artist": "Queen",
+   "foundAt": "2026-12-12",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-10",
+   "songAbout": "Nowe EP zespołu wydane 10 grudnia.",
+   "title": "Eternal",
+   "url": "https://music.apple.com/jp/album/eternal-ep/6843598934?uo=4",
+   "id": "queen-eternal-ep"
+  },
+  {
+   "about": "Reol to japońska wokalistka i producentka, dawna członkini giga, znana z mrocznego, elektronicznego popu i hitów „Drop Pop Candy” oraz „No title”.",
+   "artist": "Reol",
+   "foundAt": "2026-12-12",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-10",
+   "songAbout": "Nowy utwór — opening 2. sezonu anime „The Fable”; ogłoszenie wersji cyfrowej i CD (Lisani, 10 grudnia).",
+   "title": "NOIR",
+   "url": "https://www.lisani.jp/0000324021/",
+   "id": "reol-noir"
+  },
+  {
+   "about": "ReoNa to wokalistka anisong znana z piosenek do serii Sword Art Online.",
+   "artist": "ReoNa",
+   "foundAt": "2026-12-08",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-10",
+   "songAbout": "Premiera zapowiedziana na 10 grudnia: nowy utwór z pierwszego albumu best, udostępniany przed jego wydaniem.",
+   "title": "あの頃死んでしまわなくてよかった",
+   "url": "https://www.lisani.jp/0000321175/",
+   "id": "reona-ano-koro-shinde-shimawanakute-yokatta"
+  },
+  {
+   "about": "Shirakami Fubuki to lisia VTuberka z hololive i wokalistka.",
+   "artist": "白上フブキ",
+   "foundAt": "2026-12-11",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-10",
+   "songAbout": "Nowy singiel Fubuki, wydany 10 grudnia.",
+   "title": "キツネノウタゲ",
+   "url": "https://music.apple.com/jp/album/kitsune-no-utage-single/6843907360?uo=4",
+   "id": "shirakami-fubuki-kitsune-no-utage"
+  },
+  {
+   "about": "Shishiro Botan to VTuberka z hololive (5. gen), lwica z talentem do FPS-ów i śpiewu.",
+   "artist": "獅白ぼたん",
+   "foundAt": "2026-12-13",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-10",
+   "songAbout": "Nowa autorska piosenka z MV.",
+   "title": "Particle",
+   "url": "https://www.youtube.com/watch?v=sKj8QpaOuEw",
+   "id": "shishiro-botan-particle"
+  },
+  {
+   "about": "Takane Lui to VTuberka z hololive (holoX).",
+   "artist": "鷹嶺ルイ",
+   "foundAt": "2026-12-13",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-10",
+   "songAbout": "Cover openingu Hitagi Senjougahary z Bakemonogatari.",
+   "title": "staple stable (cover)",
+   "url": "https://www.youtube.com/watch?v=hCJkkiGfHpk",
+   "id": "takane-lui-staple-stable"
+  },
+  {
+   "about": "Hoshimachi Suisei to VTuberka hololive i wokalistka znana z „Stellar Stellar” i „Template”.",
+   "artist": "星街すいせい",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy singiel Suisei wydany 9 grudnia.",
+   "title": "だって僕は",
+   "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF-single/6827435117?uo=4",
+   "id": "hoshimachi-suisei-datte-boku-wa"
+  },
+  {
+   "about": "Imagine Dragons to amerykański zespół pop-rockowy („Believer”, „Enemy” z Arcane).",
+   "artist": "Imagine Dragons & Lil Baby",
+   "foundAt": "2026-12-13",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy singiel w duecie z raperem Lil Baby.",
+   "title": "Don't Forget Where You Came From",
+   "url": "https://musicbrainz.org/release-group/781408cd-d39f-41b1-adff-c465e02577df",
+   "id": "imagine-dragons-lil-baby-dont-forget"
+  },
+  {
+   "about": "Jin (Shizen no Teki-P) to twórca vocaloidowy i kompozytor, znany z serii Kagerou Project.",
+   "artist": "JIN",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy singiel wydany 9 grudnia w wersji oryginalnej.",
+   "title": "Forever, in Every Life (Original Version)",
+   "url": "https://music.apple.com/jp/album/forever-in-every-life-original-version-single/6844502035?uo=4",
+   "id": "jin-forever-in-every-life"
+  },
+  {
+   "about": "Jin (Shizen no Teki-P) to twórca vocaloidowy i kompozytor, znany z serii Kagerou Project.",
+   "artist": "JIN",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy singiel wydany 9 grudnia w wersji oryginalnej.",
+   "title": "Our Jersey Numders (Original Version)",
+   "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
+   "id": "jin-our-jersey-numders"
   },
   {
    "about": "Producent elektroniczny/vocaloidowy, współpracuje z Hatsune Miku.",
@@ -159,6 +675,18 @@
   },
   {
    "about": "wotaku – producent denpa/vocaloidowy o mrocznym, hałaśliwym stylu.",
+   "artist": "wotaku",
+   "foundAt": "2026-12-13",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy album z wieloma głosami syntezowanymi, wydany przez KARENT.",
+   "title": "シアター",
+   "url": "https://karent.jp/album/6081",
+   "id": "wotaku-theater"
+  },
+  {
+   "about": "wotaku – producent denpa/vocaloidowy o mrocznym, hałaśliwym stylu.",
    "artist": "wotaku feat. HXVOC, PASTEL",
    "foundAt": "2026-11-30",
    "kind": "singiel",
@@ -168,6 +696,102 @@
    "title": "蛆の、膿の、白翼の",
    "url": "https://vocadb.net/S/1074990",
    "id": "wotaku-ujino-umino-shiroki-tsubasa"
+  },
+  {
+   "about": "Aiobahn to japoński producent i DJ, współtwórca sceny anisong/future bass, znany z występów na europejskich konwentach.",
+   "artist": "Aiobahn +81",
+   "foundAt": "2026-12-09",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Wersja soundtrackowa albumu Drunken Goddess Reflux, wydana 8 grudnia.",
+   "title": "Drunken Goddess Reflux SOUNDTRACK",
+   "url": "https://musicbrainz.org/release-group/ad80602b-8c94-494e-aa85-1dbec8bb2bd1",
+   "id": "aiobahn-drunken-goddess-reflux-soundtrack"
+  },
+  {
+   "about": "Aiobahn to japoński producent i DJ, współtwórca sceny anisong/future bass, znany z występów na europejskich konwentach.",
+   "artist": "Aiobahn +81",
+   "foundAt": "2026-12-09",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Nowy album Aiobahn +81 wydany 8 grudnia, razem z wersją SOUNDTRACK.",
+   "title": "Drunken Goddess Reflux",
+   "url": "https://musicbrainz.org/release-group/79835a22-d471-4667-be26-3b39b35e7d24",
+   "id": "aiobahn-drunken-goddess-reflux"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Jeden z dwóch singli wydanych 8 grudnia.",
+   "title": "Don't Be Mad",
+   "url": "https://music.apple.com/jp/album/dont-be-mad-single/6840832506?uo=4",
+   "id": "luna-dont-be-mad"
+  },
+  {
+   "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
+   "artist": "luna",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Jeden z dwóch singli wydanych 8 grudnia.",
+   "title": "Leave It to Me",
+   "url": "https://music.apple.com/jp/album/leave-it-to-me-single/6840833008?uo=4",
+   "id": "luna-leave-it-to-me"
+  },
+  {
+   "about": "suzie to producent z kręgu Vocaloid/hyperpop.",
+   "artist": "Various artists (suzie)",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Nowy utwór wykryty w VocaDB, premiera na YouTube 8 grudnia.",
+   "title": "cold spell",
+   "url": "https://youtu.be/vZjqX_NAn7U",
+   "id": "suzie-cold-spell"
+  },
+  {
+   "about": "TAK (탁) to koreański producent Vocaloid, współtwórca utworów do Project SEKAI, znany z „Lemon Melon Cookie”.",
+   "artist": "TAK",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Nowy singiel TAK wydany 8 grudnia.",
+   "title": "Big Boom",
+   "url": "https://music.apple.com/jp/album/big-boom-single/6840868187?uo=4",
+   "id": "tak-big-boom"
+  },
+  {
+   "about": "Phantom P to producent publikujący covery i własne utwory z głosem Megpoid; oryginał jest autorstwa DECO*27.",
+   "artist": "ファントム P feat. V7 AI Megpoid (oryg. DECO*27)",
+   "foundAt": "2026-12-09",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-07",
+   "songAbout": "Nowa wersja „Yowamushi Montblanc” DECO*27 z syntezatorem V7 AI Megpoid.",
+   "title": "弱虫モンブラン (Reloaded)",
+   "url": "https://youtu.be/Wj7CCWx2ICQ",
+   "id": "phantom-p-yowamushi-montblanc-reloaded"
+  },
+  {
+   "about": "BilliumMoto to producent elektroniczny związany ze sceną gier rytmicznych i Vocaloid; Silentroom to jego współpracownik z kręgu gier muzycznych.",
+   "artist": "BilliumMoto & Silentroom",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Kolaboracyjny singiel wydany 6 grudnia.",
+   "title": "A Capriccio in Blue",
+   "url": "https://musicbrainz.org/release-group/15858525-99b9-458f-8550-cf5838e4f57e",
+   "id": "billiummoto-silentroom-a-capriccio-in-blue"
   },
   {
    "about": "Camellia (Cametek) to japoński producent hardcore/EDM, znany z utworów w grach rytmicznych (Arcaea, maimai, CHUNITHM).",
@@ -204,6 +828,18 @@
    "title": "星街すいせい × 名探偵プリキュア! コラボ動画",
    "url": "https://www.oricon.co.jp/news/2495752/full/",
    "id": "hoshimachi-suisei-meitantei-precure-collab-video"
+  },
+  {
+   "about": "iroha (sasaki) to japoński producent związany ze sceną denpa i elektroniczną.",
+   "artist": "iroha",
+   "foundAt": "2026-12-09",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Trzecia część serii irohacore, wydana 6 grudnia.",
+   "title": "irohacore, pt.3",
+   "url": "https://musicbrainz.org/release-group/097c92d4-d9fb-4b0b-9206-8135311ee917",
+   "id": "iroha-irohacore-pt-3"
   },
   {
    "about": "Mage-P to producent elektroniczny związany ze sceną vocaloidową i bass music.",
@@ -338,6 +974,18 @@
    "id": "uchi-no-vocaloid-umapyoi-densetsu"
   },
   {
+   "about": "Yukihana Lamy i Hakui Koyori to VTuberki z hololive.",
+   "artist": "雪花ラミィ × 博衣こより",
+   "foundAt": "2026-12-08",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Nowa piosenka napisana do gry rytmicznej hololive Dreams, z okazji świątecznego eventu.",
+   "title": "Holy Hurry Merry Go Round!!",
+   "url": "https://www.youtube.com/watch?v=rdGK1zm-PFk",
+   "id": "yukihana-lamy-hakui-koyori-holy-hurry-merry-go-round"
+  },
+  {
    "about": "雄之助 (Yunosuke) to producent vocaloidowy o klubowym brzmieniu.",
    "artist": "雄之助 feat. 初音ミク",
    "foundAt": "2026-12-05",
@@ -408,6 +1056,18 @@
    "title": "歌と言葉のコントレイル",
    "url": "https://youtu.be/-OqofEYJIbE",
    "id": "irucaice-uta-to-kotoba-no-contrail"
+  },
+  {
+   "about": "VTuberki hololive z gałęzi japońskiej i angielskiej.",
+   "artist": "さくらみこ, 姫森ルーナ, Ninomae Ina'nis & Shiori Novella",
+   "foundAt": "2026-12-11",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-04",
+   "songAbout": "Świąteczna piosenka z gry rytmicznej hololive Dreams, pełna wersja.",
+   "title": "Holiday Dream",
+   "url": "https://www.youtube.com/watch?v=Gz7PCIqWLVk",
+   "id": "miko-luna-ina-shiori-holiday-dream"
   },
   {
    "about": "美波 to japońska wokalistka i autorka piosenek znana z emocjonalnego rock-popu, m.in. „カワキヲアメク”.",
@@ -566,6 +1226,18 @@
    "id": "abaraya-tanoo-tei"
   },
   {
+   "about": "HANABIE. to żeński kwartet metalcore z Tokio, łączący breakdowny z estetyką Harajuku.",
+   "artist": "花冷え。",
+   "foundAt": "2026-12-08",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowe MV do utworu z albumu UMAMI, z matchą jako motywem przewodnim.",
+   "title": "抹茶日和",
+   "url": "https://youtu.be/eig2a9sGQJ0",
+   "id": "hanabie-matcha-biyori"
+  },
+  {
    "about": "いよわ (Iyowa) to producent vocaloidowy znany z nerwowych, gęstych aranżacji.",
    "artist": "いよわ feat. 音街ウナ",
    "foundAt": "2026-12-05",
@@ -638,6 +1310,30 @@
    "id": "tachibana-azusa-eikyouryoku-mugen-idol"
   },
   {
+   "about": "TenmaRouvas to producent vocaloidowy tworzący m.in. z Kagamine Rin i Len.",
+   "artist": "TenmaRouvas feat. 鏡音レン",
+   "foundAt": "2026-12-12",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-03",
+   "songAbout": "Nowy utwór z głosem Kagamine Len, opublikowany na YouTube 3 grudnia.",
+   "title": "Misery",
+   "url": "https://youtu.be/QUycnYd7t44",
+   "id": "tenmarouvas-kagamine-len-misery"
+  },
+  {
+   "about": "Adeliae to producent muzyczny współpracujący z syntezatorami głosu.",
+   "artist": "Adeliae, Hatsune Miku & Kasane Teto",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Singiel z duetem Miku i Teto, wydany 2 grudnia.",
+   "title": "Hey, Chappy.",
+   "url": "https://music.apple.com/jp/album/hey-chappy-single/6835750971?uo=4",
+   "id": "adeliae-hey-chappy"
+  },
+  {
    "about": "cosMo@暴走P to producent vocaloidowy znany z „Hatsune Miku no Shoushitsu”.",
    "artist": "Various artists (m.in. cosMo@暴走P)",
    "foundAt": "2026-12-03",
@@ -660,6 +1356,18 @@
    "title": "Itadaki Babel (Massive New Krew Remix) [Sizukusa Temari Version]",
    "url": "https://music.apple.com/jp/album/itadaki-babel-massive-new-krew-remix-sizukusa-temari/6837242239?uo=4",
    "id": "denonbu-massive-new-krew-itadaki-babel-remix"
+  },
+  {
+   "about": "Fren E. Lustario to VTuberka z agencji Nijisanji.",
+   "artist": "フレン・E・ルスタリオ (Fren E. Lustario)",
+   "foundAt": "2026-12-10",
+   "kind": "EP",
+   "pick": true,
+   "released": "2026-12-02",
+   "songAbout": "Pierwszy minialbum z 6 nowymi utworami, m.in. od TOKOTOKO, TeddyLoid i Takaakiego Natsushiro.",
+   "title": "FACETS",
+   "url": "https://vtuberlabo.com/?cat=4",
+   "id": "fren-e-lustario-facets"
   },
   {
    "about": "Hakui Koyori to VTuberka z hololive (holoX), „mózg” grupy o różowych włosach i energicznym wokalu.",
@@ -744,6 +1452,18 @@
    "title": "Compass",
    "url": "https://music.apple.com/jp/album/compass-single/6839522904?uo=4",
    "id": "nayutan-seijin-compass"
+  },
+  {
+   "about": "holoX to grupa 6. generacji hololive, której liderką jest La+ Darknesss.",
+   "artist": "秘密結社holoX (ラプラス・ダークネス, 鷹嶺ルイ, 博衣こより, 風真いろは)",
+   "foundAt": "2026-12-11",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-01",
+   "songAbout": "Cover „Shinsekai” BUMP OF CHICKEN nagrany na 5-lecie grupy.",
+   "title": "新世界 (cover)",
+   "url": "https://www.youtube.com/watch?v=Ha4ArnawPqw",
+   "id": "holox-shinsekai-cover"
   },
   {
    "about": "Japoński producent vocaloidowy/utaite sceny niszowej, wydaje projekty z syntezatorami głosu.",
@@ -948,6 +1668,18 @@
    "title": "キレキャリオン (あばらや Remix)",
    "url": "https://youtu.be/EUwU9aiMZU0",
    "id": "abaraya-kirecarion-remix"
+  },
+  {
+   "about": "d0tc0mmie to producent hyperpopu i digicore z kręgu Vocaloid.",
+   "artist": "Chenomio & d0tc0mmie",
+   "foundAt": "2026-12-09",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-11-28",
+   "songAbout": "Wersja kolaboracyjna z Chenomio utworu „Schrödinger's Me”, wydana w sklepach 28 listopada.",
+   "title": "Schrödinger's Me",
+   "url": "https://music.apple.com/jp/album/schrodingers-me-single/6837240903?uo=4",
+   "id": "chenomio-d0tc0mmie-schrodingers-me"
   },
   {
    "about": "Chinozo to japoński producent vocaloidowy znany z szybkich, neonowych utworów i współpracy z Hatsune Miku.",
@@ -1236,6 +1968,18 @@
    "title": "Luster Piece",
    "url": "https://music.apple.com/jp/album/luster-piece-single/6838666637?uo=4",
    "id": "suzuki-konomi-luster-piece"
+  },
+  {
+   "about": "Takane Lui to VTuberka z hololive (holoX), „prawa ręka” La+ Darknesss.",
+   "artist": "鷹嶺ルイ",
+   "foundAt": "2026-12-11",
+   "kind": "EP",
+   "pick": true,
+   "released": "2026-11-28",
+   "songAbout": "Czteroutworowa EP-ka z nowym „Soar”, wydana przed jej pierwszym solowym koncertem.",
+   "title": "The LEGENDARY",
+   "url": "https://rebellion.hololivepro.com/",
+   "id": "takane-lui-the-legendary"
   },
   {
    "about": "Yoshida Yasei to twórca muzyki vocaloidowej obecny na VocaDB.",
