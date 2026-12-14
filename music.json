@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T19:25:48Z",
+ "updated": "2026-12-14T05:42:33Z",
  "songs": [
+  {
+   "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
+   "artist": "理芽",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-13",
+   "songAbout": "Premiera zapowiedziana na 13 stycznia: singiel przed 3. albumem „NEW ROMANCER3” i major debiutem.",
+   "title": "水星",
+   "url": "https://kamitsubaki.jp/news/2026/12/11/12287/",
+   "id": "rim-suisei"
+  },
+  {
+   "about": "HoneyWorks to zespół producentów od piosenek o szkolnych miłościach; ハコニワリリィ (HaKoniwalily) to duet wokalny.",
+   "artist": "HoneyWorks feat. ハコニワリリィ",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-12",
+   "songAbout": "Premiera zapowiedziana na 12 stycznia: ending anime „Giant Ojou-sama”.",
+   "title": "ビグラブ",
+   "url": "https://www.lisani.jp/0000324223/",
+   "id": "honeyworks-hakoniwalily-big-love"
+  },
   {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
    "artist": "Key (VISUAL ARTS)",
@@ -12,6 +36,18 @@
    "title": "anemoi キャラクターソング『Echo』",
    "url": "https://musicbrainz.org/release-group/8f748187-f6d8-494e-8abb-290fc2353ddf",
    "id": "key-anemoi-echo"
+  },
+  {
+   "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
+   "artist": "Key (VISUAL ARTS)",
+   "foundAt": "2026-12-14",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-29",
+   "songAbout": "Premiera zapowiedziana na 29 grudnia: fortepianowe aranżacje muzyki z gry Summer Pockets.",
+   "title": "Summer Pockets Piano Arrange Album \"ILLUMINA\"",
+   "url": "https://musicbrainz.org/release-group/952ad34a-06a9-43a1-b383-d11322b32140",
+   "id": "key-summer-pockets-illumina"
   },
   {
    "about": "Ado to japońska wokalistka, głos „Usseewa” i piosenek z filmu One Piece Film: Red.",
@@ -192,6 +228,30 @@
    "title": "I Won't Chase You",
    "url": "https://music.apple.com/jp/album/i-wont-chase-you-single/6842313397?uo=4",
    "id": "luna-i-wont-chase-you"
+  },
+  {
+   "about": "豆カカオ (Mamekakao) to producent vocaloidowy.",
+   "artist": "豆カカオ feat. 初音ミク",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Nowy utwór z Hatsune Miku, wydany 12 grudnia.",
+   "title": "形而上のあい！！！",
+   "url": "https://vocadb.net/S/1080738",
+   "id": "mamekakao-keijijou-no-ai"
+  },
+  {
+   "about": "タケノコ少年 (Takenoko Shounen) to producent muzyki elektronicznej tworzący m.in. z Hatsune Miku.",
+   "artist": "タケノコ少年 feat. 初音ミク",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Nowy taneczny utwór z Miku o byciu divą.",
+   "title": "BURN to be DIVA",
+   "url": "https://vocadb.net/S/1080726",
+   "id": "takenoko-shounen-burn-to-be-diva"
   },
   {
    "about": "電音部 (Denonbu) to multimedialny projekt klubowy z postaciami-DJ-kami.",
@@ -422,6 +482,18 @@
    "id": "shirakami-fubuki-loop-the-room"
   },
   {
+   "about": "Wspólny projekt McDonald's Japan łączący m.in. BABYMETAL, PinocchioP z Hatsune Miku i Mikito P.",
+   "artist": "FRUITS ZIPPER × BABYMETAL × ピノキオピー × 初音ミク × みきとP × 清春",
+   "foundAt": "2026-12-14",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Mashup czterech hitów (w tym „Megitsune”, „神っぽいな” i „ロキ”) z dźwiękiem gotowych frytek, z nowym MV.",
+   "title": "ティロリミックス2026",
+   "url": "https://www.youtube.com/watch?v=OkpKkRuGopo",
+   "id": "tirori-mix-2026"
+  },
+  {
    "about": "Unlike Pluto to amerykański duet/producent electro i future bass, współpracujący ze sceną anime i gier.",
    "artist": "Unlike Pluto",
    "foundAt": "2026-12-12",
@@ -612,6 +684,18 @@
    "title": "Our Jersey Numders (Original Version)",
    "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
    "id": "jin-our-jersey-numders"
+  },
+  {
+   "about": "Panny to twórca sceny syntezatorów śpiewu; w utworze udziela się krąg Guitarheropianozero.",
+   "artist": "Panny feat. ANRI Requiem",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy utwór z głosem ANRI, wydany 9 grudnia.",
+   "title": "Silhouette",
+   "url": "https://vocadb.net/S/1080130",
+   "id": "panny-anri-silhouette"
   },
   {
    "about": "Producent elektroniczny/vocaloidowy, współpracuje z Hatsune Miku.",
@@ -936,6 +1020,18 @@
    "title": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
    "url": "https://music.apple.com/jp/album/live-is-smile-always-15-at-kuroko-kun-hall/6835322385?uo=4",
    "id": "lisa-live-is-smile-always-15-kuroko-kun-hall"
+  },
+  {
+   "about": "Twórca coverów na syntezatorach śpiewu z kręgu electrovoid.",
+   "artist": "monozecrahh feat. 足立レイ -DELTA-",
+   "foundAt": "2026-12-14",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Cover utworu z Deltarune zaśpiewany głosem Adachi Rei -DELTA-.",
+   "title": "Raise Up Your Bat (cover)",
+   "url": "https://youtu.be/YYZ1M9qm0dI",
+   "id": "monozecrahh-raise-up-your-bat"
   },
   {
    "about": "Riproducer to twórca z zachodniej sceny vocaloidowej / syntezatorów głosu.",
@@ -1572,6 +1668,18 @@
    "title": "Rain",
    "url": "https://music.apple.com/jp/album/rain-single/6835784862?uo=4",
    "id": "lu-na-rain"
+  },
+  {
+   "about": "ReGLOSS to idolowa jednostka VTuberek z hololive DEV_IS.",
+   "artist": "ReGLOSS",
+   "foundAt": "2026-12-14",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-11-30",
+   "songAbout": "Nowy, popowy utwór grupy, pokazany po raz pierwszy na koncercie AR „X-ReCHORD”.",
+   "title": "Gratitune",
+   "url": "https://www.youtube.com/watch?v=eHTKVE9VhyU",
+   "id": "regloss-gratitune"
   },
   {
    "about": "RiraN to koreański producent znany ze sceny gier rytmicznych.",

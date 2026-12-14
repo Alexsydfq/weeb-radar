@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:25:48Z",
+ "updated": "2026-12-14T05:42:33Z",
  "events": [
   {
    "id": "2026-12-shinkai-concert-paris",
@@ -18,6 +18,125 @@
     }
    ],
    "url": "https://bit.ly/ShinkaiParis2026"
+  },
+  {
+   "id": "2026-12-magnificon-winter-expo",
+   "artist": "Magnificon Winter EXPO 2026",
+   "title": "Zimowa edycja · Aiobahn +81, Impact Trio, MPI",
+   "kind": "konwent",
+   "tier": 3,
+   "dateStart": "2026-12-12",
+   "dateEnd": "2026-12-13",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Kraków",
+     "date": "2026-12-12",
+     "venue": "EXPO Kraków, ul. Galicyjska 9"
+    }
+   ],
+   "lineup": [
+    "Aiobahn +81",
+    "Impact Trio",
+    "MPI",
+    "Vivarush"
+   ],
+   "url": "https://www.magnificonexpo.com/goscie"
+  },
+  {
+   "id": "jp-2026-12-mikuec-2026",
+   "artist": "MIKUEC 2026",
+   "title": "Koncert Hatsune Miku i Vocaloidów na uczelni UEC, wstęp wolny (3 pokazy)",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-12",
+   "dateEnd": "2026-12-13",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Chōfu (Tokio)",
+     "date": "2026-12-12",
+     "venue": "Aflac Hall UEC"
+    },
+    {
+     "cc": "JP",
+     "city": "Chōfu (Tokio)",
+     "date": "2026-12-13",
+     "venue": "Aflac Hall UEC"
+    }
+   ],
+   "lineup": [
+    "Hatsune Miku",
+    "Kagamine Rin",
+    "Kagamine Len",
+    "MEIKO",
+    "KAITO",
+    "Megurine Luka",
+    "GUMI",
+    "Otomachi Una",
+    "IA",
+    "v flower",
+    "Tohoku Kiritan",
+    "Kai Yuki",
+    "Nurse Robot Type T"
+   ],
+   "url": "https://mikuec.com/2026/"
+  },
+  {
+   "id": "jp-2026-12-kamitsubaki-studio-solo-lives-rim-harusaruhi-koko",
+   "artist": "KAMITSUBAKI STUDIO solo lives: Rim / Harusaruhi / Koko",
+   "title": "Trzy dni one-manów w Kanadevia Hall",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-11",
+   "dateEnd": "2026-12-13",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-11",
+     "venue": "Kanadevia Hall (Rim „NEUROMANCE IV”)"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-12",
+     "venue": "Kanadevia Hall (Harusaruhi „UNITY - Our Resonance -”)"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-13",
+     "venue": "Kanadevia Hall (Koko „PATHFINDER”)"
+    }
+   ],
+   "url": "https://kai-you.net/article/96371"
+  },
+  {
+   "id": "jp-2026-12-kamitsubaki-wars-kanadevia",
+   "artist": "KAMITSUBAKI WARS 2026",
+   "title": "Trzy solowe lajwy: Rim, Harubiko, Koko",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-11",
+   "dateEnd": "2026-12-13",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-11",
+     "venue": "Kanadevia Hall"
+    }
+   ],
+   "lineup": [
+    "Rim",
+    "Harubiko",
+    "Koko"
+   ],
+   "url": "https://kamitsubaki.jp/news/2026/08/27/11915/"
   },
   {
    "id": "jp-2026-12-vocaloid-dj-bar39-mogra",
