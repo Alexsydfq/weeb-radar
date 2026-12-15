@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:42:33Z",
+ "updated": "2026-12-15T05:41:55Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -24,6 +24,18 @@
    "title": "ビグラブ",
    "url": "https://www.lisani.jp/0000324223/",
    "id": "honeyworks-hakoniwalily-big-love"
+  },
+  {
+   "about": "HoneyWorks to zespół producentów od piosenek o szkolnych miłościach, CHiCO to ich wokalistka.",
+   "artist": "CHiCO with HoneyWorks",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-09",
+   "songAbout": "Premiera zapowiedziana na 9 stycznia w streamingu: opening 2. sezonu „Shin Samurai Den YAIBA”, CD 3 lutego.",
+   "title": "CHASE!",
+   "url": "https://www.lisani.jp/0000324287/",
+   "id": "chico-honeyworks-chase"
   },
   {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
@@ -182,6 +194,30 @@
    "id": "murasaki-shelter-monogatari"
   },
   {
+   "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
+   "artist": "Capchii feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Nowy utwór z Hatsune Miku, wydany 14 grudnia.",
+   "title": "アルゴリズム",
+   "url": "https://vocadb.net/S/1081386",
+   "id": "capchii-algorithm"
+  },
+  {
+   "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
+   "artist": "Capchii feat. various",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Nowy kawałek na kilka syntezowanych głosów, wydany 14 grudnia.",
+   "title": "Astronote",
+   "url": "https://vocadb.net/S/1081388",
+   "id": "capchii-astronote"
+  },
+  {
    "about": "Kenshi Yonezu to japoński producent i wokalista, dawny twórca vocaloidowy (Hachi), autor „Lemon” i „KICK BACK”.",
    "artist": "Kenshi Yonezu",
    "foundAt": "2026-12-07",
@@ -192,6 +228,114 @@
    "title": "春が灯り",
    "url": "https://www.lisani.jp/0000323680/",
    "id": "kenshi-yonezu-haru-ga-akari"
+  },
+  {
+   "about": "Towa i La+ to VTuberki z hololive, obie znane z mocnych coverów.",
+   "artist": "常闇トワ × ラプラス・ダークネス",
+   "foundAt": "2026-12-15",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Duetowy cover utworu Kenshiego Yonezu z filmu Chainsaw Man: Reze.",
+   "title": "IRIS OUT (cover)",
+   "url": "https://www.youtube.com/watch?v=NreoDTnBZvY",
+   "id": "tokoyami-towa-laplus-iris-out"
+  },
+  {
+   "about": "Yuzuki Choco to VTuberka z hololive (2. generacja), demoniczna pielęgniarka.",
+   "artist": "癒月ちょこ",
+   "foundAt": "2026-12-15",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-14",
+   "songAbout": "Nowa autorska piosenka od Umetory, producenta vocaloidowego.",
+   "title": "Bite The Mind",
+   "url": "https://www.youtube.com/watch?v=eWHG5bSnot8",
+   "id": "yuzuki-choco-bite-the-mind"
+  },
+  {
+   "about": "Hakui Koyori to VTuberka z hololive (holoX).",
+   "artist": "博衣こより",
+   "foundAt": "2026-12-15",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Cover słynnej piosenki Tsukihi z serii Monogatari, część kolaboracji holoX.",
+   "title": "白金ディスコ (cover)",
+   "url": "https://www.youtube.com/watch?v=v12nZlRG0ig",
+   "id": "hakui-koyori-hakkin-disco"
+  },
+  {
+   "about": "higma to producent muzyki elektronicznej związany ze sceną vocaloidową.",
+   "artist": "higma feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Nowy utwór z Hatsune Miku.",
+   "title": "Supernova",
+   "url": "https://youtu.be/Z3UsOEIeLiw",
+   "id": "higma-supernova"
+  },
+  {
+   "about": "kz (livetune) to autor „Tell Your World”, a Haraguchi Sasuke to producent od „人マニア”.",
+   "artist": "kz, 原口沙輔 feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Wspólny utwór dwóch producentów z Hatsune Miku.",
+   "title": "Butterfly Melody",
+   "url": "https://youtu.be/Kko0Z_9qBwE",
+   "id": "kz-haraguchi-sasuke-butterfly-melody"
+  },
+  {
+   "about": "Ponchi♪ to producent vocaloidowy.",
+   "artist": "Ponchi♪ feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Nowa piosenka z Hatsune Miku o tęczy na finał.",
+   "title": "フィナーレに彩虹を",
+   "url": "https://vocadb.net/S/1081176",
+   "id": "ponchi-finale-ni-saikou-o"
+  },
+  {
+   "about": "さたぱんP to producent vocaloidowy.",
+   "artist": "さたぱんP feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Nowy utwór z Hatsune Miku.",
+   "title": "GOING UP_",
+   "url": "https://vocadb.net/S/1081333",
+   "id": "satapan-p-going-up"
+  },
+  {
+   "about": "r-906 to producent vocaloidowy i elektroniczny, 椎乃味醂 to twórca znany z gęstych, tekstowych utworów.",
+   "artist": "椎乃味醂, r-906 feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Kolaboracja obu producentów z Hatsune Miku.",
+   "title": "Ubiquitous",
+   "url": "https://youtu.be/gbDMQjfLyNs",
+   "id": "shiino-mirin-r-906-ubiquitous"
+  },
+  {
+   "about": "雄之助 (Yunosuke) to producent vocaloidowy o klubowym brzmieniu.",
+   "artist": "雄之助 feat. 初音ミク",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Nowy utwór z Hatsune Miku.",
+   "title": "背光反射",
+   "url": "https://youtu.be/NdtMEDwr9QU",
+   "id": "yunosuke-haikou-hansha"
   },
   {
    "about": "Adeliae to producent muzyczny współpracujący z syntezatorami głosu.",
@@ -252,6 +396,18 @@
    "title": "BURN to be DIVA",
    "url": "https://vocadb.net/S/1080726",
    "id": "takenoko-shounen-burn-to-be-diva"
+  },
+  {
+   "about": "Todoroki Hajime to VTuberka z hololive DEV_IS (ReGLOSS), znana z tańca.",
+   "artist": "轟はじめ",
+   "foundAt": "2026-12-15",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-12",
+   "songAbout": "Autorska, imprezowa piosenka o bonito, muzyka Odamayo, tekst samej Hajime.",
+   "title": "かつおぱーてぃ",
+   "url": "https://www.youtube.com/watch?v=nUZnaaIyZHI",
+   "id": "todoroki-hajime-katsuo-party"
   },
   {
    "about": "電音部 (Denonbu) to multimedialny projekt klubowy z postaciami-DJ-kami.",
@@ -1430,6 +1586,30 @@
    "id": "adeliae-hey-chappy"
   },
   {
+   "about": "Idolki z gry Gakuen iDOLM@STER (Gakumas) od Bandai Namco.",
+   "artist": "初星学園 & 雨夜燕",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Trzeci solowy singiel postaci Tsubame Amayi.",
+   "title": "クライアイ",
+   "url": "https://musicbrainz.org/release-group/dab60b66-70c6-4c44-a1f9-a5d4acfa24d9",
+   "id": "amaya-tsubame-kuraiai"
+  },
+  {
+   "about": "Idolki z gry Gakuen iDOLM@STER (Gakumas) od Bandai Namco.",
+   "artist": "初星学園 & 雨夜燕",
+   "foundAt": "2026-12-15",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Drugi solowy singiel postaci Tsubame Amayi.",
+   "title": "三分半の創世",
+   "url": "https://musicbrainz.org/release-group/390cb9c1-fbb3-4bd6-b44d-0b59b05fa7f1",
+   "id": "amaya-tsubame-sanbunhan-no-sousei"
+  },
+  {
    "about": "cosMo@暴走P to producent vocaloidowy znany z „Hatsune Miku no Shoushitsu”.",
    "artist": "Various artists (m.in. cosMo@暴走P)",
    "foundAt": "2026-12-03",
@@ -1572,6 +1752,18 @@
    "title": "Loss of Frog",
    "url": "https://music.apple.com/jp/album/loss-of-frog/6836071673?uo=4",
    "id": "idono-kawazu-loss-of-frog"
+  },
+  {
+   "about": "Kazama Iroha to samurajka z hololive holoX, ceniona za czysty wokal.",
+   "artist": "風真いろは",
+   "foundAt": "2026-12-15",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-01",
+   "songAbout": "Nowa autorska piosenka z MV.",
+   "title": "カイセイノウタ",
+   "url": "https://youtu.be/fjWpdmF5SoE",
+   "id": "kazama-iroha-kaisei-no-uta"
   },
   {
    "about": "MORE MORE JUMP! to idolkowa grupa z gry Project SEKAI.",

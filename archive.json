@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-14T05:42:33Z",
+ "updated": "2026-12-15T05:41:55Z",
  "events": [
+  {
+   "id": "2026-12-matsuri-26-japanese-music-experience-london",
+   "artist": "Matsuri '26 Japanese Music Experience",
+   "title": "Hitsujibungaku, Kyary Pamyu Pamyu, Otoboke Beaver",
+   "kind": "koncert",
+   "tier": 1,
+   "dateStart": "2026-12-14",
+   "dateEnd": "2026-12-14",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2026-12-14",
+     "venue": "Outernet Live"
+    }
+   ],
+   "lineup": [
+    "Hitsujibungaku",
+    "Kyary Pamyu Pamyu",
+    "Otoboke Beaver"
+   ],
+   "url": "https://tokyonoizu.com/japanese-band-tours"
+  },
   {
    "id": "2026-12-shinkai-concert-paris",
    "artist": "Les Films de Makoto Shinkai en Concert",
