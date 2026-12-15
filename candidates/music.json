@@ -1,96 +1,87 @@
 {
- "generated": "2026-12-14T06:26:53Z",
- "about": "Premiery 2026-11-30..2027-01-13 artystów z watch.json, których nie ma w music.json",
- "count": 24,
+ "generated": "2026-12-15T12:45:07Z",
+ "about": "Premiery 2026-12-01..2027-01-14 artystów z watch.json, których nie ma w music.json",
+ "count": 20,
  "items": [
   {
-   "watch": "Capchii",
-   "artist": "Capchii feat. various",
-   "title": "Astronote",
+   "watch": "VISUAL ARTS / Key",
+   "artist": "Key",
+   "title": "CLANNAD 16bit Arrangements",
+   "released": "2026-12-29",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/5beb2e04-f36f-4fa4-b284-bbdd6440682f",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Take It All - Single",
+   "released": "2026-12-15",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/take-it-all-single/6843312983?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Do You Still Love Me? - Single",
+   "released": "2026-12-15",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/do-you-still-love-me-single/6843313492?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Behind Your Eyes - Single",
+   "released": "2026-12-15",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/behind-your-eyes-single/6843314486?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "luna",
+   "title": "Keep It On the Low - Single",
+   "released": "2026-12-15",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/keep-it-on-the-low-single/6843315188?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "IDONO KAWAZU",
+   "artist": "IDONO KAWAZU feat. 初音ミク",
+   "title": "Mr.Grayman",
    "released": "2026-12-14",
    "kind": "singiel",
-   "url": "https://vocadb.net/S/1081388",
+   "url": "https://vocadb.net/S/1081631",
    "source": "vocadb"
   },
   {
-   "watch": "Capchii",
-   "artist": "Capchii feat. 初音ミク",
-   "title": "アルゴリズム",
+   "watch": "IDONO KAWAZU",
+   "artist": "IDONO KAWAZU feat. 初音ミク",
+   "title": "Ms.Rainbow",
    "released": "2026-12-14",
    "kind": "singiel",
-   "url": "https://vocadb.net/S/1081386",
+   "url": "https://vocadb.net/S/1081630",
    "source": "vocadb"
   },
   {
-   "watch": "r-906",
-   "artist": "椎乃味醂, r-906 feat. 初音ミク",
-   "title": "Ubiquitous",
-   "released": "2026-12-13",
+   "watch": "SAKURAmoti",
+   "artist": "Mealerrand, SAKURAmoti feat. 初音ミク",
+   "title": "僕らの宇宙汽行",
+   "released": "2026-12-14",
    "kind": "singiel",
-   "url": "https://youtu.be/gbDMQjfLyNs",
+   "url": "https://vocadb.net/S/1081681",
    "source": "vocadb"
   },
   {
-   "watch": "Sasuke Haraguchi",
-   "artist": "kz, 原口沙輔 feat. 初音ミク",
-   "title": "Butterfly Melody",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://youtu.be/Kko0Z_9qBwE",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Yunosuke",
-   "artist": "雄之助 feat. 初音ミク",
-   "title": "背光反射",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://youtu.be/NdtMEDwr9QU",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Ponchi♪",
-   "artist": "Ponchi♪ feat. 初音ミク",
-   "title": "フィナーレに彩虹を",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1081176",
-   "source": "vocadb"
-  },
-  {
-   "watch": "higma",
-   "artist": "higma feat. 初音ミク",
-   "title": "Supernova",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://youtu.be/Z3UsOEIeLiw",
-   "source": "vocadb"
-  },
-  {
-   "watch": "さたぱんP",
-   "artist": "さたぱんP feat. 初音ミク",
-   "title": "GOING UP_",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1081333",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MAMEKAKAO",
-   "artist": "豆カカオ feat. 初音ミク",
-   "title": "形而上のあい！！！",
+   "watch": "d0tc0mmie",
+   "artist": "Tonielle feat. Fukase (English), Oliver",
+   "title": "I Can't Wait",
    "released": "2026-12-12",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1080738",
-   "source": "vocadb"
-  },
-  {
-   "watch": "タケノコ少年",
-   "artist": "タケノコ少年 feat. 初音ミク",
-   "title": "BURN to be DIVA",
-   "released": "2026-12-12",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1080726",
+   "kind": "cover",
+   "url": "https://vocadb.net/S/1081774",
    "source": "vocadb"
   },
   {
@@ -103,6 +94,15 @@
    "source": "vocadb"
   },
   {
+   "watch": "Sobrem",
+   "artist": "Sobrem feat. 初音ミク",
+   "title": "私です (feat. 初音ミク) by Sobrem",
+   "released": "2026-12-11",
+   "kind": "singiel",
+   "url": "https://youtu.be/gB6kHW_OGsg",
+   "source": "vocadb"
+  },
+  {
    "watch": "煮ル果実",
    "artist": "煮ル果実",
    "title": "Centenarian - Single",
@@ -112,16 +112,7 @@
    "source": "itunes"
   },
   {
-   "watch": "Guitarheropianozero",
-   "artist": "Panny feat. ANRI Requiem",
-   "title": "Silhouette",
-   "released": "2026-12-09",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1080130",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Nayutalien",
+   "watch": "ナユタン星人",
    "artist": "ナユタン星人 feat. 初音ミク",
    "title": "ナユタン星人さん20周年お祝いメッセージ",
    "released": "2026-12-09",
@@ -148,15 +139,6 @@
    "source": "vocadb"
   },
   {
-   "watch": "electrovoid",
-   "artist": "monozecrahh feat. 足立レイ -DELTA-",
-   "title": "Raise Up Your Bat",
-   "released": "2026-12-05",
-   "kind": "cover",
-   "url": "https://youtu.be/YYZ1M9qm0dI",
-   "source": "vocadb"
-  },
-  {
    "watch": "いよわ",
    "artist": "いよわ",
    "title": "Peace - Single",
@@ -176,7 +158,7 @@
   },
   {
    "watch": "TRAP CHICK",
-   "artist": "TRAP CHICK feat. 初音ミク, 重音テトSV2",
+   "artist": "TRAP CHICK feat. 重音テトSV2, 初音ミク V6 (Original)",
    "title": "유령열차",
    "released": "2026-12-04",
    "kind": "singiel",
@@ -200,24 +182,6 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/mechanical-dance-single/6840595200?uo=4",
    "source": "itunes"
-  },
-  {
-   "watch": "初星学園 (Gakuen iDOLM@STER)",
-   "artist": "初星学園 & 雨夜燕",
-   "title": "雨夜 燕 2nd Single「三分半の創世」",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/390cb9c1-fbb3-4bd6-b44d-0b59b05fa7f1",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "初星学園 (Gakuen iDOLM@STER)",
-   "artist": "初星学園 & 雨夜燕",
-   "title": "雨夜 燕 3rd Single「クライアイ」",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/dab60b66-70c6-4c44-a1f9-a5d4acfa24d9",
-   "source": "musicbrainz"
   }
  ]
 }

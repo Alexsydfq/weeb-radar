@@ -20,7 +20,7 @@
  },
  "100 gecs": {
   "bandsintown": "https://www.bandsintown.com/a/15491130",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "d6d45dda-2377-4faa-947b-e071efa085c0",
   "songkick": "10074848",
   "vocadb": null
@@ -206,7 +206,7 @@
   "vocadb": null
  },
  "Anime Symphony": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "10404525-anime-symphony"
  },
  "AnythingBecomeMoe": {
@@ -286,7 +286,7 @@
   "vocadb": null
  },
  "BAND-MAID": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "51dca3ab-7618-4816-9353-ac417462bb51",
   "songkick": "8855314",
   "vocadb": null
@@ -344,7 +344,7 @@
   "vocadb": 131303
  },
  "COOL&CREATE": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "bdcab79b-b4f8-4040-9546-7aca2ee0378e",
   "songkick": null,
   "vocadb": null
@@ -360,7 +360,7 @@
   "vocadb": 154407
  },
  "Candlelight Anime": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Capchii": {
@@ -385,7 +385,7 @@
   "vocadb": null
  },
  "Cassie Wei": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "44fff26f-8536-4604-9750-fe2cc3326207",
   "names": [
    "Cassie Wei",
@@ -418,7 +418,7 @@
   "vocadb": 67910
  },
  "Cho Tokimeki Sendenbu": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": null,
   "songkick": "10343115-cho-tokimeki-sendenbu",
   "vocadb": null
@@ -546,13 +546,13 @@
   "vocadb": null
  },
  "Densetsu.EXE": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "9ede825d-9fa1-45e1-a1e7-bf95771c5710",
   "songkick": null,
   "vocadb": null
  },
  "Distant Worlds": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "2308532-distant-worlds"
  },
  "Doubutsu Biscuits": {
@@ -562,7 +562,7 @@
   "vocadb": null
  },
  "Dragon Quest Symphony": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "EMIRI": {
@@ -653,11 +653,11 @@
   "vocadb": 136284
  },
  "Final Fantasy VII Rebirth Orchestra": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Final Symphony": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Franz Ferdinand": {
@@ -684,15 +684,15 @@
   "vocadb": null
  },
  "Game Music Festival": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Genshin Impact Concert": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Getty": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "9385a591-8c13-4afc-b9b0-500e2d841a38",
   "names": [
    "Getty",
@@ -863,7 +863,7 @@
   "vocadb": null
  },
  "Hiroyuki Sawano": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "10312468-hiroyuki-sawano"
  },
  "HoYoFair": {
@@ -945,13 +945,13 @@
   "vocadb": 65229
  },
  "JID": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "d616b606-cf6a-4b6e-ab0f-e253b8db6610",
   "songkick": "660883-jid",
   "vocadb": null
  },
  "Jack Stauber": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "9f4c3bca-4d80-428f-9ed2-0de052d92ecc",
   "songkick": "7126204-jack-stauber",
   "vocadb": null
@@ -986,11 +986,11 @@
   "vocadb": 72204
  },
  "Joe Hisaishi": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "22021-joe-hisaishi"
  },
  "Jun Maeda": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -1051,7 +1051,7 @@
   "vocadb": null
  },
  "Kanaria": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "1c9e6e0e-b05a-447d-b1ad-ded2aa6d0b6b",
   "names": [
    "KANA-RiA",
@@ -1079,7 +1079,7 @@
   "vocadb": null
  },
  "Keiichi Okabe": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Kid Cudi": {
@@ -1099,7 +1099,7 @@
   "vocadb": 62115
  },
  "Kikuo": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "2feabd45-4cb0-4dd2-a647-24b37f9f3988",
   "names": [
    "Asian melancholic",
@@ -1119,7 +1119,7 @@
   "vocadb": 470
  },
  "Kingdom Hearts Orchestra": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "9444049-kingdom-hearts-orchestra"
  },
  "Kizuna AI": {
@@ -1185,7 +1185,7 @@
   "vocadb": null
  },
  "Lapis Aoki": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -1459,7 +1459,7 @@
   "vocadb": 85172
  },
  "Merli": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "95481159-620a-4685-9ce0-49a0c07a201e",
   "songkick": null,
   "vocadb": null
@@ -1483,7 +1483,7 @@
   "vocadb": null
  },
  "Mili": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "d2a92ee2-27ce-4e71-bfc5-12e34fe8ef56",
   "names": [
    "Mili",
@@ -1557,7 +1557,7 @@
   "vocadb": 143881
  },
  "Monster Hunter Orchestra": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Mori Calliope": {
@@ -1606,7 +1606,7 @@
   "vocadb": 64141
  },
  "NANAOAKARI": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": null,
   "songkick": "10371907-nanaoakari",
   "vocadb": null
@@ -1727,11 +1727,11 @@
   "vocadb": 120767
  },
  "NieR Orchestra": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "NieR:Orchestra Concert": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Nilfruits": {
@@ -1759,7 +1759,7 @@
   "vocadb": null
  },
  "Nobuo Uematsu": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "335642-nobuo-uematsu"
  },
  "ODDEEO": {
@@ -1884,7 +1884,7 @@
   "vocadb": null
  },
  "Persona Concert": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Pierce The Veil": {
@@ -1950,7 +1950,7 @@
   "vocadb": null
  },
  "Pokémon Symphonic Evolutions": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "PolyphonicBranch": {
@@ -2039,7 +2039,7 @@
   "vocadb": null
  },
  "RADWIMPS": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "6f500293-7396-4903-b4fd-118127d06f9e",
   "songkick": "540740",
   "vocadb": null
@@ -2092,7 +2092,7 @@
   "vocadb": null
  },
  "Riproducer": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "1203d8cd-fe94-4551-b297-c3e5b6bce8f8",
   "names": [
    "R.I.P",
@@ -2370,7 +2370,7 @@
   "vocadb": null
  },
  "Studio Ghibli in Concert": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "TAK": {
@@ -2404,7 +2404,7 @@
   "vocadb": null
  },
  "THØRNS": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "8e38cc05-883a-456c-ab47-73082a999370",
   "names": [
    "THORNS",
@@ -2480,7 +2480,7 @@
   "vocadb": 68655
  },
  "The Legend of Zelda: Symphony of the Goddesses": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "Toby Fox": {
@@ -2549,7 +2549,7 @@
   "vocadb": null
  },
  "Undertale Concert": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": null
  },
  "UniChØrd": {
@@ -2600,7 +2600,7 @@
   "vocadb": 57128
  },
  "Video Games Live": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "579843-video-games-live"
  },
  "VocaloKAT": {
@@ -2692,7 +2692,7 @@
   "vocadb": 58768
  },
  "Yoko Shimomura": {
-  "checked": "2026-11-14",
+  "checked": "2026-12-15",
   "songkick": "130382-yoko-shimomura"
  },
  "Yoko Takahashi": {
@@ -3038,7 +3038,7 @@
   "vocadb": null
  },
  "millennium parade": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "ae120209-21b3-42a9-ac08-4c7de22607eb",
   "songkick": "10144774",
   "vocadb": null
@@ -3083,6 +3083,16 @@
   ],
   "songkick": null,
   "vocadb": 72029
+ },
+ "nogi": {
+  "checked": "2026-12-15",
+  "mbid": "6299b57e-0080-4ad9-9530-632e086a7a6b",
+  "names": [
+   "Akei",
+   "nogi"
+  ],
+  "songkick": null,
+  "vocadb": 80429
  },
  "nora2r": {
   "checked": "2026-11-09",
@@ -3354,7 +3364,7 @@
   "vocadb": 159399
  },
  "youman": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "68e3694c-6100-4d71-9c98-d0281bf30a60",
   "names": [
    "You",
@@ -3531,7 +3541,7 @@
   "vocadb": 106047
  },
  "しぐれうい": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "7c612c92-fa8e-4851-b33f-dce3c797c933",
   "songkick": null,
   "vocadb": null
@@ -3570,7 +3580,7 @@
   "vocadb": null
  },
  "ななひら": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "a553b88d-5b09-450b-b745-731761946f3a",
   "songkick": null,
   "vocadb": null
@@ -3662,13 +3672,19 @@
   "vocadb": 2512
  },
  "るるどらいおん": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "7ea0f000-86e2-470b-80f7-5295a32ab176",
   "songkick": null,
   "vocadb": null
  },
+ "ろいどる！": {
+  "checked": "2026-12-15",
+  "mbid": null,
+  "songkick": null,
+  "vocadb": null
+ },
  "をとは": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "404670b2-bb19-4be8-862b-fe465a6e2a79",
   "songkick": null,
   "vocadb": null
@@ -3784,7 +3800,7 @@
   "vocadb": 21
  },
  "ナユタン星人": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "dacc1893-3dc2-4620-b588-40c5e69373bc",
   "names": [
    "Nayuta Seiji",
@@ -3800,7 +3816,7 @@
   "vocadb": 36280
  },
  "ハコニワリリィ": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "90402899-bbe4-41c5-8951-2d73030cd907",
   "songkick": null,
   "vocadb": null
@@ -3919,7 +3935,7 @@
   "vocadb": 134807
  },
  "メイプル(伊藤美来)": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "c16f8e30-0476-4d07-971d-f3b96adb1753",
   "names": [
    "メイプル"
@@ -4070,7 +4086,7 @@
   "vocadb": 159399
  },
  "吉田夜世": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "25428ac3-d4be-49e4-98fe-6a131218c153",
   "names": [
    "Yasson",
@@ -4356,7 +4372,7 @@
   "vocadb": null
  },
  "白上フブキ": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "5c4c9810-caf6-4828-8a5d-15264832f277",
   "songkick": null,
   "vocadb": null
@@ -4368,7 +4384,7 @@
   "vocadb": null
  },
  "百鬼あやめ": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "mbid": "57711cb0-e465-4238-92ff-d523bb00afae",
   "songkick": null,
   "vocadb": null
