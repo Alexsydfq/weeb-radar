@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:41:55Z",
+ "updated": "2026-12-16T05:42:33Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -2420,6 +2420,74 @@
    "id": "2026-12-airly-momoko-paris"
   },
   {
+   "about": "Kameralne aranżacje muzyki z anime, m.in. Digimon, Naruto, One Piece i Sailor Moon.",
+   "artist": "Anime Dreamlight Concert",
+   "dateEnd": "2027-02-26",
+   "dateStart": "2026-12-19",
+   "facts": [
+    {
+     "k": "Skład",
+     "v": "fortepian, skrzypce lub kwartet smyczkowy (zależnie od miasta)"
+    },
+    {
+     "k": "Terminy",
+     "v": "19.12.2026 – 26.02.2027, sześć miast w Niemczech"
+    }
+   ],
+   "foundAt": "2026-12-16",
+   "hits": [
+    "Naruto",
+    "One Piece",
+    "Sailor Moon",
+    "Digimon"
+   ],
+   "kind": "symfoniczny",
+   "note": "Kameralne koncerty z melodiami z anime (fortepian i smyczki) przy świecach i dekoracjach.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Norymberga",
+     "date": "2026-12-19",
+     "venue": "Meistersingerhalle"
+    },
+    {
+     "cc": "DE",
+     "city": "Stuttgart",
+     "date": "2026-12-20",
+     "venue": "Sängerhalle"
+    },
+    {
+     "cc": "DE",
+     "city": "Münster",
+     "date": "2027-02-06",
+     "venue": "Factory Hotel"
+    },
+    {
+     "cc": "DE",
+     "city": "Lipsk",
+     "date": "2027-02-13",
+     "venue": "Kupfersaal"
+    },
+    {
+     "cc": "DE",
+     "city": "Drezno",
+     "date": "2027-02-13",
+     "venue": "Alter Schlachthof"
+    },
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-02-26",
+     "venue": "Kulturpalast"
+    }
+   ],
+   "tickets": "https://dreamlight-labs.com",
+   "tier": 1,
+   "title": "Anime Dreamlight Concert – muzyka z anime w Niemczech",
+   "url": "https://www.animepassport.eu/",
+   "id": "2026-12-anime-dreamlight-concert-germany"
+  },
+  {
    "about": "German Film & Comic Con to cykl niemieckich konwentów popkultury (aktorzy z filmów i seriali, komiksy, cosplay, stoiska), organizowany przez We Love Conventions.",
    "artist": "German Film & Comic Con Dortmund 2026",
    "dateEnd": "2026-12-06",
@@ -2981,9 +3049,19 @@
   {
    "about": "Orkiestrowy koncert z muzyką Lorien Testard z gry Clair Obscur: Expedition 33 (turowy RPG inspirowany jRPG).",
    "artist": "Clair Obscur: Expedition 33 – A Painted Symphony",
-   "changeNote": "Nowe przystanki we Francji: Clermont-Ferrand, Bordeaux, Montpellier, Marsylia, Lyon, Tuluza, Rouen, Nantes",
-   "dateEnd": "2027-05-27",
+   "changeNote": "Ogłoszony finał trasy na Stade de France 29.07.2028 (bilety od 14.12).",
+   "dateEnd": "2028-07-29",
    "dateStart": "2027-01-28",
+   "facts": [
+    {
+     "k": "Finał",
+     "v": "29.07.2028 Stade de France, bilety od 14.12.2026"
+    },
+    {
+     "k": "W Polsce",
+     "v": "Kraków, 4.05.2027"
+    }
+   ],
    "foundAt": "2026-11-16",
    "hits": [
     "Lumière",
@@ -3101,11 +3179,17 @@
      "city": "Nantes",
      "date": "2027-05-27",
      "venue": "Zénith"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż (Saint-Denis)",
+     "date": "2028-07-29",
+     "venue": "Stade de France"
     }
    ],
    "tier": 2,
    "title": "Europejska część trasy 2027",
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-16",
    "url": "https://www.videogameschronicle.com/news/clair-obscurs-world-tour-adds-24-more-dates-for-2027-28-including-the-first-ever-video-game-concert-at-londons-o2/",
    "id": "2027-01-clair-obscur-a-painted-symphony-europe"
   },
@@ -3682,24 +3766,42 @@
   {
    "about": "Coda (Kazuso Oda) to wokalista znany z piosenki „BLOODY STREAM”, openingu JoJo's Bizarre Adventure. Występ w formule akustycznej z city popem i anisongami.",
    "artist": "Kazuso Oda a.k.a. Coda feat. NILO",
-   "dateEnd": "2027-02-23",
+   "changeNote": "Doszedł koncert w Wiedniu 28.02 (od 42,77 €).",
+   "dateEnd": "2027-02-28",
    "dateStart": "2027-02-23",
+   "facts": [
+    {
+     "k": "Wiedeń",
+     "v": "od 42,77 €, G5 Live Music Bar, Heiligenstädter Straße 31"
+    },
+    {
+     "k": "Monachium",
+     "v": "23.02, 19:00–22:00, Einstein Kultur"
+    }
+   ],
    "foundAt": "2026-12-06",
    "hits": [
     "Coda – BLOODY STREAM"
    ],
-   "kind": "koncert",
-   "note": "Część „Central Europe City Tour 2027”; innych miast trasy nie udało się potwierdzić. Godziny 19:00–22:00.",
+   "kind": "trasa",
+   "note": "Trasa „Central Europe City Tour 2027”: Monachium (19:00–22:00, z NILO) i Wiedeń (19:30, z austriackim zespołem).",
    "stops": [
     {
      "cc": "DE",
      "city": "Monachium",
      "date": "2027-02-23",
      "venue": "Einstein Kultur"
+    },
+    {
+     "cc": "AT",
+     "city": "Wiedeń",
+     "date": "2027-02-28",
+     "venue": "G5 Live Music Bar"
     }
    ],
    "tier": 2,
-   "title": "Akustyczny wieczór city popu i piosenek z anime w Monachium",
+   "title": "Kazuso Oda a.k.a. Coda – Central Europe City Tour 2027: Monachium i Wiedeń",
+   "updatedAt": "2026-12-16",
    "url": "https://www.tickettailor.com/events/officenilo/2500794",
    "id": "2027-02-coda-kazuso-oda-munich"
   },
@@ -4315,6 +4417,57 @@
    "id": "2027-03-jupiter-europe"
   },
   {
+   "about": "Duet visual kei / electrock (maya i gitarzysta Aiji), znany m.in. z openingów anime „Reborn!” i „Nurarihyon no Mago”.",
+   "artist": "LM.C",
+   "dateEnd": "2027-03-07",
+   "dateStart": "2027-03-03",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "sprzedaż od 18.12, 12:00 CET; pakiety VIP i VVIP"
+    }
+   ],
+   "foundAt": "2026-12-16",
+   "hits": [
+    "Boys & Girls",
+    "88",
+    "Oh My Juliet.",
+    "Ganglion"
+   ],
+   "kind": "trasa",
+   "note": "Ogłoszono europejską część jubileuszowej trasy; bilety od 18 grudnia.",
+   "stops": [
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2027-03-03",
+     "venue": "On The Rocks"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-03-04",
+     "venue": "The Underworld"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-03-06",
+     "venue": "Café de la Danse"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-03-07",
+     "venue": "Volta"
+    }
+   ],
+   "tier": 1,
+   "title": "20th Anniversary Tour „The Best Shows Ever!! WORLD” – Europa",
+   "url": "https://www.electricbloomwebzine.com/2026/12/lmc-world-tour-2027.html",
+   "id": "2027-03-lmc-europe"
+  },
+  {
    "about": "VkeiNight to seria imprez DJ-skich z muzyką visual kei, założona w Londynie w 2019 r.",
    "artist": "Lunatic Night Stockholm Vol.02",
    "dateEnd": "2027-03-06",
@@ -4452,8 +4605,9 @@
   {
    "about": "Cykl koncertów, w których orkiestra i wokaliści grają najpopularniejsze piosenki i motywy z anime.",
    "artist": "The Animesy",
+   "changeNote": "Doszedł termin w Wuppertalu 20.02 (od 22,85 €).",
    "dateEnd": "2027-03-10",
-   "dateStart": "2027-03-10",
+   "dateStart": "2027-02-20",
    "facts": [
     {
      "k": "Bilety",
@@ -4465,8 +4619,14 @@
     "Opening i ending z popularnych anime"
    ],
    "kind": "symfoniczny",
-   "note": "Koncert z przebojami anime w Filharmonii Berlińskiej; w Hiszpanii zapowiadane są też koncerty The Animesy, bez dat.",
+   "note": "Koncerty z przebojami anime w Wuppertalu i Berlinie; w Hiszpanii zapowiadane są też występy The Animesy, bez dat.",
    "stops": [
+    {
+     "cc": "DE",
+     "city": "Wuppertal",
+     "date": "2027-02-20",
+     "venue": "Historische Stadthalle"
+    },
     {
      "cc": "DE",
      "city": "Berlin",
@@ -4475,7 +4635,8 @@
     }
    ],
    "tier": 2,
-   "title": "Die besten Anime-Songs in Concert — Berlin",
+   "title": "Die besten Anime-Songs in Concert — Wuppertal i Berlin",
+   "updatedAt": "2026-12-16",
    "url": "https://www.berlin.de/en/tickets/concerts/the-animesy/2027-03-10-the-animesy-im-konzert-die-besten-anime-songs-30dc501b-dcef-4606-994a-5d26d4d87bf6/",
    "id": "2027-03-the-animesy-berlin"
   },
@@ -5181,6 +5342,49 @@
    "title": "Prema World Tour – Europa latem 2027 (Kolonia, Londyn, Paryż)",
    "url": "https://www.electricbloomwebzine.com/tours/fujii-kaze-prema-world-tour",
    "id": "2027-06-fujii-kaze-prema-europe"
+  },
+  {
+   "about": "Orkiestrowy program z muzyką m.in. z gier World of Warcraft, Undertale, The Elder Scrolls, Assassin's Creed i Ori.",
+   "artist": "Royal Philharmonic Orchestra",
+   "dateEnd": "2027-06-03",
+   "dateStart": "2027-06-03",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "od £24"
+    },
+    {
+     "k": "Dyrygent",
+     "v": "Andy Brick"
+    },
+    {
+     "k": "Godzina",
+     "v": "19:30"
+    }
+   ],
+   "foundAt": "2026-12-16",
+   "hits": [
+    "Undertale – motywy Toby'ego Foxa",
+    "World of Warcraft",
+    "The Elder Scrolls",
+    "Assassin's Creed",
+    "Ori"
+   ],
+   "kind": "symfoniczny",
+   "note": "Wieczór muzyki z gier pod batutą Andy'ego Bricka, start 19:30.",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-06-03",
+     "venue": "Royal Albert Hall"
+    }
+   ],
+   "tickets": "https://www.rpo.co.uk/tickets-memberships/event/2027/game-on",
+   "tier": 3,
+   "title": "Game ON! – muzyka z gier w Royal Albert Hall",
+   "url": "https://www.rpo.co.uk/tickets-memberships/event/2027/game-on",
+   "id": "2027-06-game-on-rpo-london"
   },
   {
    "about": "Glastonbury to największy brytyjski festiwal muzyczny. ATARASHII GAKKO! to japońska grupa idolsko-rockowa znana z energetycznych występów i viralowego hitu „Otonablue”.",

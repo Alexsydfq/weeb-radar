@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:41:55Z",
+ "updated": "2026-12-16T05:42:33Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -48,6 +48,18 @@
    "title": "anemoi キャラクターソング『Echo』",
    "url": "https://musicbrainz.org/release-group/8f748187-f6d8-494e-8abb-290fc2353ddf",
    "id": "key-anemoi-echo"
+  },
+  {
+   "about": "Key to studio visual novel znane z CLANNAD, Air i Summer Pockets, słynące z muzyki.",
+   "artist": "Key (VISUAL ARTS)",
+   "foundAt": "2026-12-16",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-29",
+   "songAbout": "Zapowiedziana premiera: aranżacje muzyki z CLANNAD w 16-bitowym brzmieniu.",
+   "title": "CLANNAD 16bit Arrangements",
+   "url": "https://musicbrainz.org/release-group/5beb2e04-f36f-4fa4-b284-bbdd6440682f",
+   "id": "key-clannad-16bit-arrangements"
   },
   {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
@@ -194,6 +206,18 @@
    "id": "murasaki-shelter-monogatari"
   },
   {
+   "about": "9Lana to wokalistka z nurtu utaite, określająca się jako „歌役者”.",
+   "artist": "9Lana",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Singiel z metalowym brzmieniem i growlem.",
+   "title": "GO ON DOLL",
+   "url": "https://9lana.lnk.to/GOONDOLL_paps",
+   "id": "9lana-go-on-doll"
+  },
+  {
    "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
    "artist": "Capchii feat. 初音ミク",
    "foundAt": "2026-12-15",
@@ -218,6 +242,30 @@
    "id": "capchii-astronote"
   },
   {
+   "about": "IDONO KAWAZU to producent vocaloidowy.",
+   "artist": "IDONO KAWAZU feat. 初音ミク",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Nowy utwór z wokalem Hatsune Miku.",
+   "title": "Mr.Grayman",
+   "url": "https://vocadb.net/S/1081631",
+   "id": "idono-kawazu-mr-grayman"
+  },
+  {
+   "about": "IDONO KAWAZU to producent vocaloidowy.",
+   "artist": "IDONO KAWAZU feat. 初音ミク",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Nowy utwór z Hatsune Miku, wydany razem z „Mr.Grayman”.",
+   "title": "Ms.Rainbow",
+   "url": "https://vocadb.net/S/1081630",
+   "id": "idono-kawazu-ms-rainbow"
+  },
+  {
    "about": "Kenshi Yonezu to japoński producent i wokalista, dawny twórca vocaloidowy (Hachi), autor „Lemon” i „KICK BACK”.",
    "artist": "Kenshi Yonezu",
    "foundAt": "2026-12-07",
@@ -228,6 +276,18 @@
    "title": "春が灯り",
    "url": "https://www.lisani.jp/0000323680/",
    "id": "kenshi-yonezu-haru-ga-akari"
+  },
+  {
+   "about": "SAKURAmoti to twórca sceny vocaloidowej, tu w duecie z Mealerrandem.",
+   "artist": "Mealerrand, SAKURAmoti feat. 初音ミク",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Nowa piosenka z Hatsune Miku.",
+   "title": "僕らの宇宙汽行",
+   "url": "https://vocadb.net/S/1081681",
+   "id": "mealerrand-sakuramoti-bokura-no-uchuu-kikou"
   },
   {
    "about": "Towa i La+ to VTuberki z hololive, obie znane z mocnych coverów.",
@@ -410,6 +470,18 @@
    "id": "todoroki-hajime-katsuo-party"
   },
   {
+   "about": "Tonielle to twórca anglojęzycznej sceny vocaloidowej.",
+   "artist": "Tonielle feat. Fukase (English), Oliver",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Utwór na angielskie voicebanki Fukase i Oliver.",
+   "title": "I Can't Wait",
+   "url": "https://vocadb.net/S/1081774",
+   "id": "tonielle-fukase-oliver-i-cant-wait"
+  },
+  {
    "about": "電音部 (Denonbu) to multimedialny projekt klubowy z postaciami-DJ-kami.",
    "artist": "真新宿GR学園 & 電音部",
    "foundAt": "2026-12-13",
@@ -456,6 +528,18 @@
    "title": "Starlight Rose",
    "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
    "id": "enako-starlight-rose"
+  },
+  {
+   "about": "Kairiki Bear to producent vocaloidowy znany z „ベノム” i „ダーリンダンス”.",
+   "artist": "かいりきベア feat. 初音ミク",
+   "foundAt": "2026-12-16",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowa piosenka z Hatsune Miku.",
+   "title": "メタモルヒロイン",
+   "url": "https://youtu.be/6ZfpoqjH8Pg",
+   "id": "kairiki-bear-metamorphose-heroine"
   },
   {
    "about": "Laplus Darknesss to VTuberka z hololive (holoX), znana też z „Onee-sama♡Love Call” z IOSYS.",
@@ -636,6 +720,18 @@
    "title": "ループザルーム (cover)",
    "url": "https://www.youtube.com/watch?v=8v-66M4498Y",
    "id": "shirakami-fubuki-loop-the-room"
+  },
+  {
+   "about": "Sobrem to koreański producent znany ze sceny gier rytmicznych i Vocaloid.",
+   "artist": "Sobrem feat. 初音ミク",
+   "foundAt": "2026-12-16",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Nowy utwór z Hatsune Miku.",
+   "title": "私です",
+   "url": "https://youtu.be/gB6kHW_OGsg",
+   "id": "sobrem-watashi-desu"
   },
   {
    "about": "Wspólny projekt McDonald's Japan łączący m.in. BABYMETAL, PinocchioP z Hatsune Miku i Mikito P.",
@@ -840,6 +936,18 @@
    "title": "Our Jersey Numders (Original Version)",
    "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
    "id": "jin-our-jersey-numders"
+  },
+  {
+   "about": "煮ル果実 (Nilfruits) to producent vocaloidowy znany z „トラフィック・ジャム”.",
+   "artist": "煮ル果実",
+   "foundAt": "2026-12-16",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Nowy singiel.",
+   "title": "Centenarian",
+   "url": "https://music.apple.com/jp/album/centenarian-single/6839117506?uo=4",
+   "id": "nilfruits-centenarian"
   },
   {
    "about": "Panny to twórca sceny syntezatorów śpiewu; w utworze udziela się krąg Guitarheropianozero.",
@@ -1142,6 +1250,18 @@
    "id": "cosmo-bousou-p-speedy-bra-no-gekishou"
   },
   {
+   "about": "Trio VTuberek z hololive.",
+   "artist": "白上フブキ × 儒烏風亭らでん × 綺々羅々ヴィヴィ",
+   "foundAt": "2026-12-16",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-05",
+   "songAbout": "Cover popowego hitu Perfume.",
+   "title": "Magic of Love (cover)",
+   "url": "https://www.youtube.com/watch?v=d0w4P8tfC1U",
+   "id": "fubuki-raden-vivi-magic-of-love"
+  },
+  {
    "about": "Jamie Paige to amerykańska producentka i wokalistka, znana z „Clover” i „Tempo”, bliska scenie vocaloidowej.",
    "artist": "Jamie Paige feat. 重音テトSV",
    "foundAt": "2026-12-07",
@@ -1200,6 +1320,18 @@
    "title": "masquerade",
    "url": "https://youtu.be/aXVpDIHUgvQ",
    "id": "riproducer-masquerade"
+  },
+  {
+   "about": "Roboco to VTuberka z hololive, Astel Leda z Holostars.",
+   "artist": "ロボ子さん × アステル・レダ",
+   "foundAt": "2026-12-16",
+   "kind": "cover",
+   "pick": true,
+   "released": "2026-12-05",
+   "songAbout": "Duet: ending filmu „Chainsaw Man: Reze-hen” (Kenshi Yonezu i Hikaru Utada).",
+   "title": "JANE DOE (cover)",
+   "url": "https://www.youtube.com/watch?v=mU4PQPGLifU",
+   "id": "robocosan-astel-leda-jane-doe"
   },
   {
    "about": "ryo to założyciel supercell i autor „Melt” oraz „World is Mine”.",
@@ -1658,6 +1790,18 @@
    "id": "hakui-koyori-chemical-spark"
   },
   {
+   "about": "Hakui Koyori to VTuberka z hololive (holoX).",
+   "artist": "博衣こより × IOSYS",
+   "foundAt": "2026-12-16",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Denpa o majonezie autorstwa まろん (IOSYS), z albumu „Chemical Spark”.",
+   "title": "絶対宣言⭐マヨフェスト",
+   "url": "https://x.com/IOSYS_OS/status/2128370661202837875",
+   "id": "hakui-koyori-zettai-sengen-mayo-fest"
+  },
+  {
    "about": "HANABIE. to żeński kwartet metalcore z Tokio, łączący breakdowny z estetyką Harajuku.",
    "artist": "花冷え。 (HANABIE.)",
    "foundAt": "2026-12-03",
@@ -1716,6 +1860,18 @@
    "title": "初恋リプライ (feat. 佐藤こはる (CV: 伊藤美来))",
    "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4-feat-%E4%BD%90%E8%97%A4%E3%81%93%E3%81%AF%E3%82%8B-cv-%E4%BC%8A%E8%97%A4%E7%BE%8E%E6%9D%A5-single/6835699725?uo=4",
    "id": "marumochi-honeyworks-hatsukoi-reply"
+  },
+  {
+   "about": "Ninomae Ina'nis to VTuberka z hololive English, śpiewa tu z nabi.",
+   "artist": "nabi × Ninomae Ina'nis",
+   "foundAt": "2026-12-16",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-02",
+   "songAbout": "Cover utworu cinnamons × evening cinema, lekki city pop.",
+   "title": "summer time (cover)",
+   "url": "https://www.youtube.com/watch?v=2-X42MjKv5M",
+   "id": "nabi-ina-summer-time"
   },
   {
    "about": "NayutalieN to producent vocaloidowy znany z „Alien Alien”.",
