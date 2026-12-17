@@ -1,34 +1,52 @@
 {
- "generated": "2026-12-16T23:28:45Z",
- "about": "Premiery 2026-12-02..2027-01-15 artystów z watch.json, których nie ma w music.json",
- "count": 19,
+ "generated": "2026-12-17T20:35:17Z",
+ "about": "Premiery 2026-12-03..2027-01-16 artystów z watch.json, których nie ma w music.json",
+ "count": 18,
  "items": [
+  {
+   "watch": "jon-YAKITORY",
+   "artist": "BEYOND BORDERs, jon-YAKITORY, MOLIY & 初音ミク",
+   "title": "All Mine (Vigro Deep Remix) - Single",
+   "released": "2026-12-18",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/all-mine-vigro-deep-remix-single/6846243929?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ado",
+   "artist": "スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado",
+   "title": "STRANGER THAN HEAVEN - Single",
+   "released": "2026-12-17",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/stranger-than-heaven-single/6844227281?uo=4",
+   "source": "itunes"
+  },
   {
    "watch": "兎田ぺこら",
    "artist": "兎田ぺこら",
-   "title": "PEKORISER - Single",
+   "title": "ぺこらいざー",
    "released": "2026-12-17",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/pekoriser-single/6845922308?uo=4",
-   "source": "itunes"
+   "url": "https://musicbrainz.org/release-group/00235d94-b6aa-486c-950d-464a64af706c",
+   "source": "musicbrainz"
   },
   {
-   "watch": "DYES IWASAKI",
-   "artist": "DYES IWASAKI",
-   "title": "Wake Up! - Single",
+   "watch": "nekozume",
+   "artist": "NEKOZUME feat. 重音テトSV, 雨衣",
+   "title": "ヘルプミー",
    "released": "2026-12-17",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/wake-up-single/6836755003?uo=4",
-   "source": "itunes"
+   "url": "https://youtu.be/9GVjAowZR9A",
+   "source": "vocadb"
   },
   {
-   "watch": "irucaice",
-   "artist": "irucaice",
-   "title": "HAPPY ICECREAM BOX (feat. AiSuu, Leur & Decentralized Autonomous Golem REML) - EP",
-   "released": "2026-12-16",
-   "kind": "EP",
-   "url": "https://music.apple.com/jp/album/happy-icecream-box-feat-aisuu-leur-decentralized-autonomous/6847910514?uo=4",
-   "source": "itunes"
+   "watch": "beatMARIO / COOL&CREATE",
+   "artist": "ビートまりお, ARM feat. 初音ミク",
+   "title": "林檎華憐歌",
+   "released": "2026-12-17",
+   "kind": "singiel",
+   "url": "https://youtu.be/JthH3vHANgg",
+   "source": "vocadb"
   },
   {
    "watch": "ryo (supercell)",
@@ -37,42 +55,6 @@
    "released": "2026-12-16",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/i-am-needed-here-single/6847090407?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "MARUMOCHI from HoneyWorks",
-   "artist": "MARUMOCHI from HoneyWorks",
-   "title": "Idol With Limitless Influence (feat. SusanoMia CV SakuraAyane) [Cover] - Single",
-   "released": "2026-12-16",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/idol-with-limitless-influence-feat-susanomia-cv/6847404600?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "picco",
-   "artist": "電音部, 池袋電音部, MY NEW GEAR, 中村さんそ, picco & TEMPLIME",
-   "title": "Hand Over (Picco Remix) - Single",
-   "released": "2026-12-16",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/hand-over-picco-remix-single/6844931456?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Ado",
-   "artist": "Ado",
-   "title": "La Gata Bajo La Lluvia",
-   "released": "2026-12-16",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/e40136cf-8be5-4fbd-8025-2d3e8ff7bfd8",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "luna",
-   "title": "Behind Your Eyes - Single",
-   "released": "2026-12-15",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/behind-your-eyes-single/6843314486?uo=4",
    "source": "itunes"
   },
   {
@@ -112,6 +94,15 @@
    "source": "itunes"
   },
   {
+   "watch": "Ado",
+   "artist": "Ado",
+   "title": "Bad Apple!!",
+   "released": "2026-12-12",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/c49945c4-d56f-435f-b364-039bccca4a19",
+   "source": "musicbrainz"
+  },
+  {
    "watch": "Nayutalien",
    "artist": "ナユタン星人 feat. 初音ミク",
    "title": "ナユタン星人さん20周年お祝いメッセージ",
@@ -148,6 +139,15 @@
    "source": "itunes"
   },
   {
+   "watch": "32ki",
+   "artist": "d0tc0mmie, nihosika, toneclusterr & 32ki",
+   "title": "Breakthrough!",
+   "released": "2026-12-04",
+   "kind": "album",
+   "url": "https://musicbrainz.org/release-group/ca4fd061-27b0-4997-b321-a5a8125df884",
+   "source": "musicbrainz"
+  },
+  {
    "watch": "TRAP CHICK",
    "artist": "TRAP CHICK feat. 重音テトSV2, 初音ミク V6 (Original)",
    "title": "유령열차",
@@ -164,15 +164,6 @@
    "kind": "singiel",
    "url": "https://youtu.be/W1_6fh1WvPw",
    "source": "vocadb"
-  },
-  {
-   "watch": "Chinozo",
-   "artist": "Chinozo",
-   "title": "Mechanical Dance - Single",
-   "released": "2026-12-02",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/mechanical-dance-single/6840595200?uo=4",
-   "source": "itunes"
   }
  ]
 }

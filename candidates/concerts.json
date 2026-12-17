@@ -1,8 +1,30 @@
 {
- "generated": "2026-12-16T23:28:47Z",
+ "generated": "2026-12-17T20:35:19Z",
  "about": "Koncerty w Europie (Songkick, VocaDB; kind=symfoniczny to orkiestrowe serie z gier/anime), których nie ma w events.json",
- "count": 3,
+ "count": 5,
  "items": [
+  {
+   "watch": "Dada",
+   "name": "Dada @ Biko",
+   "date": "2027-04-09",
+   "dateEnd": "2027-04-09",
+   "city": "Milan",
+   "cc": "IT",
+   "venue": "Biko",
+   "url": "https://www.songkick.com/concerts/43582365-dada-at-biko",
+   "source": "songkick"
+  },
+  {
+   "watch": "Dada",
+   "name": "Dada @ Casa Delle Arti",
+   "date": "2027-04-24",
+   "dateEnd": "2027-04-24",
+   "city": "Conversano",
+   "cc": "IT",
+   "venue": "Casa Delle Arti",
+   "url": "https://www.songkick.com/concerts/43582372-dada-at-casa-delle-arti",
+   "source": "songkick"
+  },
   {
    "watch": "LOVEBITES",
    "name": "Lovebites @ Yuca Club",
