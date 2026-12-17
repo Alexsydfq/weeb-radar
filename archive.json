@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-16T05:42:33Z",
+ "updated": "2026-12-17T05:42:08Z",
  "events": [
+  {
+   "id": "jp-2026-12-takane-lui-1st-live-rebellion",
+   "artist": "Takane Lui",
+   "title": "1. solowy koncert „REBELLION”",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-16",
+   "dateEnd": "2026-12-16",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-16",
+     "venue": "Kanadevia Hall"
+    }
+   ],
+   "url": "https://www.4gamer.net/games/760/G076029/20261005019/"
+  },
   {
    "id": "2026-12-matsuri-26-japanese-music-experience-london",
    "artist": "Matsuri '26 Japanese Music Experience",

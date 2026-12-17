@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:42:33Z",
+ "updated": "2026-12-17T05:42:08Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -206,6 +206,30 @@
    "id": "murasaki-shelter-monogatari"
   },
   {
+   "about": "Japoński producent i DJ, połowa duetu FAKE TYPE.",
+   "artist": "DYES IWASAKI",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowy singiel producenta.",
+   "title": "Wake Up!",
+   "url": "https://music.apple.com/jp/album/wake-up-single/6836755003?uo=4",
+   "id": "dyes-iwasaki-wake-up"
+  },
+  {
+   "about": "VTuberka z 3. generacji hololive, znana z zaraźliwego śmiechu i końcówki „peko”.",
+   "artist": "兎田ぺこら (Usada Pekora)",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowy solowy singiel Pekory.",
+   "title": "PEKORISER",
+   "url": "https://music.apple.com/jp/album/pekoriser-single/6845922308?uo=4",
+   "id": "usada-pekora-pekoriser"
+  },
+  {
    "about": "9Lana to wokalistka z nurtu utaite, określająca się jako „歌役者”.",
    "artist": "9Lana",
    "foundAt": "2026-12-16",
@@ -216,6 +240,78 @@
    "title": "GO ON DOLL",
    "url": "https://9lana.lnk.to/GOONDOLL_paps",
    "id": "9lana-go-on-doll"
+  },
+  {
+   "about": "Japońska wokalistka, znana m.in. z „うっせぇわ” i piosenek z filmu One Piece Film: Red.",
+   "artist": "Ado",
+   "foundAt": "2026-12-17",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Cover klasyka Rocío Dúrcal śpiewany po hiszpańsku, zapowiada album coverów z 23 grudnia.",
+   "title": "La Gata Bajo La Lluvia",
+   "url": "https://musicbrainz.org/release-group/e40136cf-8be5-4fbd-8025-2d3e8ff7bfd8",
+   "id": "ado-la-gata-bajo-la-lluvia"
+  },
+  {
+   "about": "picco to producent klubowej elektroniki, często współpracujący z projektem muzycznym 電音部.",
+   "artist": "電音部, 中村さんそ, picco & TEMPLIME",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Klubowy remiks utworu z projektu 電音部.",
+   "title": "Hand Over (Picco Remix)",
+   "url": "https://music.apple.com/jp/album/hand-over-picco-remix-single/6844931456?uo=4",
+   "id": "denonbu-hand-over-picco-remix"
+  },
+  {
+   "about": "Producent muzyki vocaloidowej i elektronicznej znany też jako いるかアイス.",
+   "artist": "irucaice",
+   "foundAt": "2026-12-17",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "EP z gościnnym udziałem m.in. AiSuu i Leur.",
+   "title": "HAPPY ICECREAM BOX",
+   "url": "https://music.apple.com/jp/album/happy-icecream-box-feat-aisuu-leur-decentralized-autonomous/6847910514?uo=4",
+   "id": "irucaice-happy-icecream-box"
+  },
+  {
+   "about": "Twórczyni z ekipy HoneyWorks, autorki piosenek o idolkach i szkolnych romansach.",
+   "artist": "MARUMOCHI from HoneyWorks",
+   "foundAt": "2026-12-17",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Nowa wersja utworu „影響力∞アイドル” z innym głosem postaci.",
+   "title": "影響力∞アイドル (feat. SusanoMia CV: 佐倉綾音) [Cover]",
+   "url": "https://music.apple.com/jp/album/idol-with-limitless-influence-feat-susanomia-cv/6847404600?uo=4",
+   "id": "marumochi-idol-with-limitless-influence-cover"
+  },
+  {
+   "about": "Seiyuu i wokalistka, znana m.in. jako Kasumi Nakasu z Love Live! Nijigasaki.",
+   "artist": "相良茉優 (Sagara Mayu)",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-16",
+   "songAbout": "Nowa piosenka, którą napisał i skomponował Kazuumi Kumagai z BURNOUT SYNDROMES.",
+   "title": "でぃすとぴあ＆ゆーとぴあ！",
+   "url": "https://www.lisani.jp/",
+   "id": "sagara-mayu-dystopia-and-utopia"
+  },
+  {
+   "about": "Producent z listy artystów publikujący jako *Luna.",
+   "artist": "luna",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-15",
+   "songAbout": "Nowy singiel.",
+   "title": "Behind Your Eyes",
+   "url": "https://music.apple.com/jp/album/behind-your-eyes-single/6843314486?uo=4",
+   "id": "luna-behind-your-eyes"
   },
   {
    "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
@@ -888,6 +984,18 @@
    "title": "staple stable (cover)",
    "url": "https://www.youtube.com/watch?v=hCJkkiGfHpk",
    "id": "takane-lui-staple-stable"
+  },
+  {
+   "about": "VTuber z NIJISANJI, „wirtualny host”; w marcu 2027 gra solowy koncert w Nippon Budokan.",
+   "artist": "不破湊 (Fuwa Minato)",
+   "foundAt": "2026-12-17",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-09",
+   "songAbout": "Czteroutworowy singiel, z którego wcześniej wyszło MV „鏡の前でキスをしろ。”.",
+   "title": "ECLIPSE",
+   "url": "https://www.gamespark.jp/release/prtimes/20260831/310725.html",
+   "id": "fuwa-minato-eclipse"
   },
   {
    "about": "Hoshimachi Suisei to VTuberka hololive i wokalistka znana z „Stellar Stellar” i „Template”.",
