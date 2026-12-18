@@ -1,51 +1,6 @@
 {
- "generated": "2026-12-17T20:35:19Z",
+ "generated": "2026-12-18T20:35:30Z",
  "about": "Lajwy w Japonii i Korei (Songkick, VocaDB), których nie ma w events.json",
- "count": 4,
- "items": [
-  {
-   "watch": null,
-   "name": "初音ミクシンフォニー 2027 横浜",
-   "date": "2027-03-13",
-   "dateEnd": null,
-   "city": "横浜国際平和会議場",
-   "cc": "JP",
-   "category": "Concert",
-   "url": "https://x.com/mikusymphony/status/2108885503928095114",
-   "source": "vocadb"
-  },
-  {
-   "watch": null,
-   "name": "初音ミクシンフォニー 2027 東京",
-   "date": "2027-04-10",
-   "dateEnd": null,
-   "city": "東京オペラシティ コンサートホール",
-   "cc": "JP",
-   "category": "Concert",
-   "url": "https://x.com/mikusymphony/status/2108885503928095114",
-   "source": "vocadb"
-  },
-  {
-   "watch": null,
-   "name": "セカイシンフォニー 2027 横浜",
-   "date": "2027-05-01",
-   "dateEnd": null,
-   "city": "横浜国際平和会議場",
-   "cc": "JP",
-   "category": "Concert",
-   "url": "https://pjsekai.sega.jp/sekaisymphony/index.html",
-   "source": "vocadb"
-  },
-  {
-   "watch": null,
-   "name": "セカイシンフォニー 2027 Osaka",
-   "date": "2027-07-17",
-   "dateEnd": null,
-   "city": "大阪府立国際会議場",
-   "cc": "JP",
-   "category": "Concert",
-   "url": "https://x.com/sekaisymphony",
-   "source": "vocadb"
-  }
- ]
+ "count": 0,
+ "items": []
 }
