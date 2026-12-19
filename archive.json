@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-17T05:42:08Z",
+ "updated": "2026-12-19T05:42:17Z",
  "events": [
+  {
+   "id": "2026-12-japan-sound-quest-valencia",
+   "artist": "Japan Sound Quest 2026",
+   "title": "Festiwal muzyki z gier: Nobuo Uematsu i Tiki Show",
+   "kind": "symfoniczny",
+   "tier": 2,
+   "dateStart": "2026-12-18",
+   "dateEnd": "2026-12-18",
+   "stops": [
+    {
+     "cc": "ES",
+     "city": "Walencja",
+     "date": "2026-12-18",
+     "venue": "Roig Arena"
+    }
+   ],
+   "lineup": [
+    "Nobuo Uematsu (Tiki)",
+    "Kumi Tanioka",
+    "Noriyuki Iwadare",
+    "Francesca Calero",
+    "Akane Croft"
+   ],
+   "url": "https://www.roigarena.com/en/event/japan-sound-quest-20261218/"
+  },
+  {
+   "id": "jp-2026-12-yuce-christmas-disco-mogra",
+   "artist": "YUC'e CHRISTMAS DISCO",
+   "title": "Świąteczna noc YUC'e w MOGRA Akihabara",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-17",
+   "dateEnd": "2026-12-17",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-17",
+     "venue": "MOGRA (Akihabara)"
+    }
+   ],
+   "lineup": [
+    "YUC'e (live)",
+    "Getty",
+    "P*Light",
+    "picco",
+    "DJ WILDPARTY",
+    "D-YAMA"
+   ],
+   "url": "https://club-mogra.jp/2026/12/17/11300/"
+  },
   {
    "id": "jp-2026-12-takane-lui-1st-live-rebellion",
    "artist": "Takane Lui",
@@ -1622,7 +1674,7 @@
    "kind": "rave",
    "tier": 3,
    "dateStart": "2026-10-10",
-   "dateEnd": "2026-11-06",
+   "dateEnd": "2026-12-18",
    "stops": [
     {
      "cc": "FI",
@@ -1635,20 +1687,21 @@
      "city": "Helsinki",
      "date": "2026-11-06",
      "venue": "Bar Kraken (W.E.E.B Lounge)"
+    },
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2026-12-18",
+     "venue": "Lepakkomies (Neonya!! Party)"
     }
    ],
    "lineup": [
+    "Hikikomonster [ES] (18.12)",
+    "Arzmengar (18.12)",
     "Hexexen (10.10)",
     "LARA KAAOS (10.10)",
     "DJ Degradation (10.10)",
-    "Aversal (10.10)",
-    "OSC HOOD (6.11)",
-    "DraGonis (6.11)",
-    "Emiru (6.11)",
-    "Sericanyan (6.11)",
-    "DJ Twist (6.11)",
-    "DJ Yukata (6.11)",
-    "DJ Kehveli (6.11)"
+    "Aversal (10.10)"
    ],
    "url": "https://neonya.party/"
   },

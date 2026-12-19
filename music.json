@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:42:08Z",
+ "updated": "2026-12-19T05:42:17Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -72,6 +72,18 @@
    "title": "Summer Pockets Piano Arrange Album \"ILLUMINA\"",
    "url": "https://musicbrainz.org/release-group/952ad34a-06a9-43a1-b383-d11322b32140",
    "id": "key-summer-pockets-illumina"
+  },
+  {
+   "about": "Toccoyaki to japoński producent elektroniczny związany ze sceną Vocaloid i klubową. 中村さんそ (Nakamura Sanso) to wokalistka i autorka tekstów ze sceny elektronicznej, znana m.in. ze współpracy z projektem 電音部.",
+   "artist": "Toccoyaki & 中村さんそ",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Zapowiedziany singiel (premiera 2026-12-25): taneczna współpraca elektroniczna.",
+   "title": "Just a Little Bit",
+   "url": "https://music.apple.com/jp/album/just-a-little-bit-single/6834341102?uo=4",
+   "id": "toccoyaki-nakamura-sanso-just-a-little-bit"
   },
   {
    "about": "Ado to japońska wokalistka, głos „Usseewa” i piosenek z filmu One Piece Film: Red.",
@@ -194,6 +206,102 @@
    "id": "tsunomaki-watame-respawn"
   },
   {
+   "about": "dada to producent Vocaloid piszący utwory dla Hatsune Miku i Kasane Teto.",
+   "artist": "dada",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Singiel z duetem Miku i Teto.",
+   "title": "Hbd (feat. HATSUNE MIKU & KASANE TETO)",
+   "url": "https://music.apple.com/jp/album/hbd-feat-hatsune-miku-kasane-teto-single/6847999498?uo=4",
+   "id": "dada-hbd-hatsune-miku-kasane-teto"
+  },
+  {
+   "about": "Kobaryo to japoński producent ze sceny gier rytmicznych i bass music, znany z utworów do gier muzycznych i remiksów.",
+   "artist": "Kobaryo",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Nowy singiel w energetycznym, elektronicznym stylu.",
+   "title": "Sin Utopia",
+   "url": "https://music.apple.com/jp/album/sin-utopia-single/6843355474?uo=4",
+   "id": "kobaryo-sin-utopia"
+  },
+  {
+   "about": "ryo to twórca supercell, producent Vocaloid znany z „Melt” i „World is Mine” oraz muzyki do anime Bakemonogatari.",
+   "artist": "RYO",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Nowy singiel wydany kilka dni po „I Am Needed Here”.",
+   "title": "Give Me All of You Tonight",
+   "url": "https://music.apple.com/jp/album/give-me-all-of-you-tonight-single/6848607968?uo=4",
+   "id": "ryo-give-me-all-of-you-tonight"
+  },
+  {
+   "about": "AnythingBecomeMoe to producent ze sceny Vocaloid i doujin, tworzący utwory w klimacie moe i denpa.",
+   "artist": "AnythingBecomeMoe",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowy singiel o koreańskim tytule, energetyczny kawałek w stylu denpa.",
+   "title": "귀귀・강강술래",
+   "url": "https://music.apple.com/jp/album/%EA%B7%80%EA%B7%80-%EA%B0%95%EA%B0%95%EC%88%A0%EB%9E%98-single/6843930918?uo=4",
+   "id": "anythingbecomemoe-gwigwi-ganggangsullae"
+  },
+  {
+   "about": "beatMARIO (ビートまりお) to producent Vocaloid i twórca z COOL&CREATE, znany z elektronicznych, tanecznych utworów dla Miku.",
+   "artist": "ビートまりお & 初音ミク",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Wydanie sklepowe utworu „林檎華憐歌” (premiera MV 17 grudnia), stworzone z ARM.",
+   "title": "Ringo Karenka (feat. Hatsune Miku)",
+   "url": "https://music.apple.com/jp/album/ringo-karenka-feat-hatsune-miku-single/6845891881?uo=4",
+   "id": "beatmario-miku-ringo-karenka"
+  },
+  {
+   "about": "Getty to producent muzyki elektronicznej ze sceny bass i gier rytmicznych.",
+   "artist": "Getty",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowy singiel wydany 18 grudnia (źródło: MusicBrainz).",
+   "title": "SPEEDBOY",
+   "url": "https://musicbrainz.org/release-group/0ff8f8df-0df4-4a8d-87b2-a6e1874027dd",
+   "id": "getty-speedboy"
+  },
+  {
+   "about": "jon-YAKITORY to japoński producent i DJ z kręgu hardcore/EDM, znany z kolaboracji z Hatsune Miku.",
+   "artist": "BEYOND BORDERs, jon-YAKITORY, MOLIY & 初音ミク",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Klubowy remiks kolaboracji z Hatsune Miku w stylu deep house.",
+   "title": "All Mine (Vigro Deep Remix)",
+   "url": "https://music.apple.com/jp/album/all-mine-vigro-deep-remix-single/6846243929?uo=4",
+   "id": "jon-yakitory-all-mine-vigro-deep-remix"
+  },
+  {
+   "about": "Mili to japoński zespół znany z mrocznego, orkiestrowo-elektronicznego brzmienia i anglojęzycznych piosenek, m.in. z Lord of the Mysteries i gier.",
+   "artist": "Mili",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowy singiel zespołu w charakterystycznym stylu Mili.",
+   "title": "Lilith",
+   "url": "https://music.apple.com/jp/album/lilith-single/6847460150?uo=4",
+   "id": "mili-lilith"
+  },
+  {
    "about": "紫 to japoński wykonawca, który śpiewa opening nowej odsłony serii „Monogatari”.",
    "artist": "紫",
    "foundAt": "2026-12-03",
@@ -206,6 +314,54 @@
    "id": "murasaki-shelter-monogatari"
   },
   {
+   "about": "JIN (Shizen no Teki-P) to producent Vocaloid, twórca Kagerou Project i „Kagerou Days”.",
+   "artist": "Ranger & JIN",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Singiel we współpracy z Ranger, w klimacie popowo-rapowym.",
+   "title": "Down With It",
+   "url": "https://music.apple.com/jp/album/down-with-it-single/6847536553?uo=4",
+   "id": "ranger-jin-down-with-it"
+  },
+  {
+   "about": "Ryu* to japoński producent trance i hardcore, związany ze sceną gier muzycznych oraz TANO*C.",
+   "artist": "Ryu*",
+   "foundAt": "2026-12-19",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowa EP-ka w klimacie trance i hardcore.",
+   "title": "Split second",
+   "url": "https://music.apple.com/jp/album/split-second-ep/6848047239?uo=4",
+   "id": "ryu-split-second"
+  },
+  {
+   "about": "Ado to japońska wokalistka, znana z \"Usseewa\" i \"Show\" oraz z openingów anime (m.in. ONE PIECE FILM RED).",
+   "artist": "Snoop Dogg, Tory Kelly, 藤原聡 & Ado",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Międzynarodowa kolaboracja Ado ze Snoop Doggiem, Tory Kelly i Satoshim Fujiwarą (Official HIGE DANdism).",
+   "title": "STRANGER THAN HEAVEN",
+   "url": "https://music.apple.com/jp/album/stranger-than-heaven-single/6844227281?uo=4",
+   "id": "ado-stranger-than-heaven"
+  },
+  {
+   "about": "beatMARIO (COOL&CREATE) to jeden z weteranów sceny vocaloidowej i J-core, znany z elektronicznych remiksów i kawałków Miku.",
+   "artist": "ビートまりお, ARM feat. 初音ミク",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Kolaboracja beatMARIO z ARM (IOSYS) i Hatsune Miku, energiczny klimat denpa/tanecznej elektroniki.",
+   "title": "林檎華憐歌",
+   "url": "https://youtu.be/JthH3vHANgg",
+   "id": "beatmario-ringo-karen-uta"
+  },
+  {
    "about": "Japoński producent i DJ, połowa duetu FAKE TYPE.",
    "artist": "DYES IWASAKI",
    "foundAt": "2026-12-17",
@@ -216,6 +372,54 @@
    "title": "Wake Up!",
    "url": "https://music.apple.com/jp/album/wake-up-single/6836755003?uo=4",
    "id": "dyes-iwasaki-wake-up"
+  },
+  {
+   "about": "JIN (Shizen no Teki-P) to producent Vocaloid, twórca Kagerou Project.",
+   "artist": "JIN",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowy singiel z gościnnym udziałem Young B.",
+   "title": "6mg (feat. Young B)",
+   "url": "https://music.apple.com/jp/album/6mg-feat-young-b-single/6845846700?uo=4",
+   "id": "jin-6mg-feat-young-b"
+  },
+  {
+   "about": "luna to artystka elektroniczna wydająca serię singli w klimacie pop i dance.",
+   "artist": "luna",
+   "foundAt": "2026-12-19",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Kolejny singiel z grudniowej serii premier luny.",
+   "title": "Close-Up",
+   "url": "https://music.apple.com/jp/album/close-up-single/6843940966?uo=4",
+   "id": "luna-close-up"
+  },
+  {
+   "about": "NEKOZUME to producent vocaloidowy z kręgu sceny Kasane Teto.",
+   "artist": "NEKOZUME feat. 重音テトSV, 雨衣",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowy kawałek vocaloidowy z Kasane Teto SV i wokalem Amai, premiera na YouTube.",
+   "title": "ヘルプミー",
+   "url": "https://youtu.be/9GVjAowZR9A",
+   "id": "nekozume-help-me"
+  },
+  {
+   "about": "TeddyLoid to producent i DJ elektroniczny, znany z remiksów i muzyki do anime (m.in. Kill la Kill, Panty & Stocking).",
+   "artist": "TeddyLoid feat. 佐倉綾音, 井上和 (乃木坂46)",
+   "foundAt": "2026-12-18",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-17",
+   "songAbout": "Motyw filmu Rakuen Tsuiho: Kokoro no Resonance, MV premiera 17.12; klimat elektroniczny z wokalem seiyuu Ayane Sakura.",
+   "title": "Beyond the Night",
+   "url": "https://www.lisani.jp/news/",
+   "id": "teddyloid-beyond-the-night"
   },
   {
    "about": "VTuberka z 3. generacji hololive, znana z zaraźliwego śmiechu i końcówki „peko”.",
@@ -288,6 +492,18 @@
    "title": "影響力∞アイドル (feat. SusanoMia CV: 佐倉綾音) [Cover]",
    "url": "https://music.apple.com/jp/album/idol-with-limitless-influence-feat-susanomia-cv/6847404600?uo=4",
    "id": "marumochi-idol-with-limitless-influence-cover"
+  },
+  {
+   "about": "Ryo to założyciel supercell, twórca \"World is Mine\" i \"Melt\" oraz openingów anime (Bakemonogatari).",
+   "artist": "Ryo",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Nowy singiel Ryo wydany solo, w serii premier z grudnia.",
+   "title": "I Am Needed Here",
+   "url": "https://music.apple.com/jp/album/i-am-needed-here-single/6847090407?uo=4",
+   "id": "ryo-i-am-needed-here"
   },
   {
    "about": "Seiyuu i wokalistka, znana m.in. jako Kasumi Nakasu z Love Live! Nijigasaki.",
@@ -446,6 +662,18 @@
    "id": "kz-haraguchi-sasuke-butterfly-melody"
   },
   {
+   "about": "オゾン to japońska nazwa O-Zone, mołdawskiego zespołu znanego z memicznego hitu z 2003.",
+   "artist": "オゾン",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-13",
+   "songAbout": "Taneczny remiks \"Dragostea din tei\" (Numa Numa), klimat klubowy.",
+   "title": "Dragostea din tei (Elva Remix)",
+   "url": "https://music.apple.com/jp/album/dragostea-din-tei-elva-remix-single/6848202808?uo=4",
+   "id": "ozone-dragostea-din-tei-elva-remix"
+  },
+  {
    "about": "Ponchi♪ to producent vocaloidowy.",
    "artist": "Ponchi♪ feat. 初音ミク",
    "foundAt": "2026-12-15",
@@ -504,6 +732,18 @@
    "title": "大発明！",
    "url": "https://vocadb.net/S/1080279",
    "id": "adeliae-daihatsumei"
+  },
+  {
+   "about": "Ado to japońska wokalistka, znana z \"Usseewa\" i \"Show\".",
+   "artist": "Ado",
+   "foundAt": "2026-12-18",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-12",
+   "songAbout": "Wydawnictwo z coverem kultowego \"Bad Apple!!\" (Touhou) w wykonaniu Ado.",
+   "title": "Bad Apple!!",
+   "url": "https://musicbrainz.org/release-group/c49945c4-d56f-435f-b364-039bccca4a19",
+   "id": "ado-bad-apple"
   },
   {
    "about": "Kazama Iroha to VTuberka z hololive (holoX), samurajka grupy.",
@@ -624,6 +864,18 @@
    "title": "Starlight Rose",
    "url": "https://music.apple.com/jp/album/starlight-rose-single/6844146329?uo=4",
    "id": "enako-starlight-rose"
+  },
+  {
+   "about": "halyosy to producent vocaloidowy i wokalista, znany z coverów i współpracy z KAMITSUBAKI; 33Guma to producent związany z Honkai: Star Rail.",
+   "artist": "halyosy & 33Guma feat. 花譜, GUMI",
+   "foundAt": "2026-12-18",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Piosenka na HoYoFair z motywem Onparos (Honkai: Star Rail), śpiewają Kafu i GUMI V7.",
+   "title": "オンパロス宇宙協奏曲",
+   "url": "https://www.youtube.com/watch?v=9iwM47qMZ_c",
+   "id": "halyosy-33guma-onparos-uchu-kyosokyoku"
   },
   {
    "about": "Kairiki Bear to producent vocaloidowy znany z „ベノム” i „ダーリンダンス”.",
@@ -1178,6 +1430,18 @@
    "id": "aiobahn-drunken-goddess-reflux"
   },
   {
+   "about": "DECO*27 to czołowy producent vocaloidowy, autor \"Ghost Rule\", \"Rabbit Hole\" i \"Monitoring\".",
+   "artist": "DECO*27 feat. 初音ミク",
+   "foundAt": "2026-12-18",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-08",
+   "songAbout": "Wideo z wyzwaniem harmonii do utworu \"Gesture\" z Hatsune Miku.",
+   "title": "ジェスチャ ハモリチャレンジ",
+   "url": "https://youtu.be/PoPf23EmzKM",
+   "id": "deco27-gesture-harmony-challenge"
+  },
+  {
    "about": "luna to artysta z listy obserwowanych, wydający serie singli z elektroniczną muzyką.",
    "artist": "luna",
    "foundAt": "2026-12-09",
@@ -1260,6 +1524,18 @@
    "title": "nostalgia",
    "url": "https://music.apple.com/jp/album/nostalgia-single/6835804776?uo=4",
    "id": "camellia-nostalgia"
+  },
+  {
+   "about": "DECO*27 to czołowy producent vocaloidowy, autor \"Ghost Rule\", \"Rabbit Hole\" i \"Monitoring\".",
+   "artist": "DECO*27 feat. 初音ミク",
+   "foundAt": "2026-12-18",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-06",
+   "songAbout": "Akustyczny aranż \"Gesture\" na gitarę w wersji z Hatsune Miku.",
+   "title": "ジェスチャ アコギでアレンジしてみた",
+   "url": "https://youtu.be/YOhfc2S5ZDQ",
+   "id": "deco27-gesture-acoustic-arrange"
   },
   {
    "about": "Eve to japoński wokalista i autor, znany z hitów „Kaikai Kitan” (opening Jujutsu Kaisen) i „Dramaturgy”.",

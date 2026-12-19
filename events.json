@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:42:08Z",
+ "updated": "2026-12-19T05:42:17Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -3596,6 +3596,28 @@
    "id": "2027-01-sound-of-epic-anime-munchen"
   },
   {
+   "about": "Producent łączący future house, EDM i J-pop z estetyką anime i retrofuturyzmem, inspirowany grą Jet Set Radio.",
+   "artist": "STARJUNK 95",
+   "dateEnd": "2027-01-16",
+   "dateStart": "2027-01-16",
+   "foundAt": "2026-12-18",
+   "kind": "koncert",
+   "note": "Data z eBilet („16 stycznia”); rok wywnioskowany z kontekstu strony.",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-01-16",
+     "venue": "Klub Oczki"
+    }
+   ],
+   "tickets": "https://www.ebilet.pl/muzyka/elektro-techno/starjunk-95",
+   "tier": 1,
+   "title": "Jedyny występ w Polsce — future house, J-pop, estetyka anime",
+   "url": "https://www.ebilet.pl/muzyka/elektro-techno/starjunk-95",
+   "id": "2027-01-starjunk-95-warszawa"
+  },
+  {
    "about": "Koncert z muzyką filmów Studio Ghibli i Joe Hisaishiego w wykonaniu Guillaume'a Massona i Marie Ishii.",
    "artist": "The Music of Studio Ghibli – In Miyazaki's Dream",
    "dateEnd": "2027-01-22",
@@ -3703,6 +3725,46 @@
    "updatedAt": "2026-12-06",
    "url": "https://essential-japan.com/news/umamusume-reveals-new-2027-london-concert-details-weeks-after-us-visa-issues-canceled-shows/",
    "id": "2027-01-umamusume-7th-event-world-tour-london"
+  },
+  {
+   "about": "Polska trasa koncertów, na których orkiestra symfoniczna gra aranżacje utworów z popularnych anime. Organizator: Zaxidfest.",
+   "artist": "Anime Symfonicznie 2027",
+   "dateEnd": "2027-02-18",
+   "dateStart": "2027-02-17",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "eBilet — chwilowo niedostępne, zapis na FanAlert"
+    },
+    {
+     "k": "Godziny",
+     "v": "Katowice 17:00, Gdańsk 20:00"
+    }
+   ],
+   "foundAt": "2026-12-18",
+   "hits": [
+    "Motywy z openingów i endingów popularnych anime"
+   ],
+   "kind": "symfoniczny",
+   "note": "Katowice 17.02 o 17:00, Gdańsk 18.02 o 20:00 (sala nie podana w źródle). Bilety w eBilet chwilowo niedostępne (FanAlert).",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Katowice",
+     "date": "2027-02-17",
+     "venue": "Miasto Ogrodów"
+    },
+    {
+     "cc": "PL",
+     "city": "Gdańsk",
+     "date": "2027-02-18"
+    }
+   ],
+   "tickets": "https://www.ebilet.pl/klasyka/muzyka-filmowa/anime-symfonicznie",
+   "tier": 2,
+   "title": "Przeboje z kultowych anime w wykonaniu orkiestry symfonicznej",
+   "url": "https://www.ebilet.pl/en/organizatorzy/zaxidfest-sp-z-oo",
+   "id": "2027-02-anime-symfonicznie-katowice-gdansk"
   },
   {
    "about": "Symfoniczny przegląd muzyki z anime (Ghibli, Naruto, Dragon Ball, One Piece, Evangelion, Fullmetal Alchemist, Demon Slayer) produkcji Overlook Events, z udziałem twórców oryginalnych ścieżek. Wokalnie największe nazwiska to KOKIA (Origin, The Ancient Magus' Bride) i Hiroki Takahashi, wykonawca pierwszego openingu Dragon Balla.",
