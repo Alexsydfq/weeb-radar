@@ -1,132 +1,33 @@
 {
- "generated": "2026-12-18T20:34:24Z",
- "about": "Premiery 2026-12-04..2027-01-17 artystów z watch.json, których nie ma w music.json",
- "count": 26,
+ "generated": "2026-12-19T19:57:31Z",
+ "about": "Premiery 2026-12-05..2027-01-18 artystów z watch.json, których nie ma w music.json",
+ "count": 6,
  "items": [
   {
-   "watch": "Toccoyaki",
-   "artist": "Toccoyaki & 中村さんそ",
-   "title": "Just a Little Bit - Single",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/just-a-little-bit-single/6834341102?uo=4",
-   "source": "itunes"
+   "watch": "DIVELA",
+   "artist": "鰤とろ feat. 脚田森蒼助",
+   "title": "ELECT",
+   "released": "2026-12-19",
+   "kind": "cover",
+   "url": "https://youtu.be/ibr7s6XtKXw",
+   "source": "vocadb"
   },
   {
-   "watch": "Kobaryo",
-   "artist": "Kobaryo",
-   "title": "Sin Utopia - Single",
+   "watch": "市瀬るぽ",
+   "artist": "市瀬るぽ feat. ナースロボ＿タイプＴ V7",
+   "title": "藍を描いて そっと、ちぎって。",
    "released": "2026-12-19",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/sin-utopia-single/6843355474?uo=4",
-   "source": "itunes"
+   "url": "https://youtu.be/okh8MTh3M70",
+   "source": "vocadb"
   },
   {
-   "watch": "ryo (supercell)",
-   "artist": "RYO",
-   "title": "Give Me All of You Tonight - Single",
-   "released": "2026-12-19",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/give-me-all-of-you-tonight-single/6848607968?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Dada",
-   "artist": "dada",
-   "title": "Hbd (feat. HATSUNE MIKU & KASANE TETO) - Single",
-   "released": "2026-12-19",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/hbd-feat-hatsune-miku-kasane-teto-single/6847999498?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Mili",
-   "artist": "Mili",
-   "title": "Lilith - Single",
+   "watch": "電音部",
+   "artist": "電音部 & ハヤシべトモノリ",
+   "title": "Enterkey - Single",
    "released": "2026-12-18",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/lilith-single/6847460150?uo=4",
-   "source": "itunes+musicbrainz"
-  },
-  {
-   "watch": "jon-YAKITORY",
-   "artist": "BEYOND BORDERs, jon-YAKITORY, MOLIY & 初音ミク",
-   "title": "All Mine (Vigro Deep Remix) - Single",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/all-mine-vigro-deep-remix-single/6846243929?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "AnythingBecomeMoe",
-   "artist": "AnythingBecomeMoe",
-   "title": "귀귀・강강술래 - Single",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%EA%B7%80%EA%B7%80-%EA%B0%95%EA%B0%95%EC%88%A0%EB%9E%98-single/6843930918?uo=4",
-   "source": "itunes+vocadb"
-  },
-  {
-   "watch": "ビートまりお",
-   "artist": "ビートまりお & 初音ミク",
-   "title": "Ringo Karenka (feat. Hatsune Miku) - Single",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/ringo-karenka-feat-hatsune-miku-single/6845891881?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Ryu*",
-   "artist": "Ryu",
-   "title": "Split second - EP",
-   "released": "2026-12-18",
-   "kind": "EP",
-   "url": "https://music.apple.com/jp/album/split-second-ep/6848047239?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Jin (Shizen no Teki-P)",
-   "artist": "Ranger & JIN",
-   "title": "Down With It - Single",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/down-with-it-single/6847536553?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Getty",
-   "artist": "Getty",
-   "title": "SPEEDBOY",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/0ff8f8df-0df4-4a8d-87b2-a6e1874027dd",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "Ado",
-   "artist": "スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado",
-   "title": "STRANGER THAN HEAVEN - Single",
-   "released": "2026-12-17",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/stranger-than-heaven-single/6844227281?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "luna",
-   "title": "Close-Up - Single",
-   "released": "2026-12-17",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/close-up-single/6843940966?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "Jin (Shizen no Teki-P)",
-   "artist": "JIN",
-   "title": "6mg (feat. Young B) - Single",
-   "released": "2026-12-17",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/6mg-feat-young-b-single/6845846700?uo=4",
+   "url": "https://music.apple.com/jp/album/enterkey-single/6845439605?uo=4",
    "source": "itunes"
   },
   {
@@ -139,33 +40,6 @@
    "source": "musicbrainz"
   },
   {
-   "watch": "nekozume",
-   "artist": "NEKOZUME feat. 重音テトSV, 雨衣",
-   "title": "ヘルプミー",
-   "released": "2026-12-17",
-   "kind": "singiel",
-   "url": "https://youtu.be/9GVjAowZR9A",
-   "source": "vocadb"
-  },
-  {
-   "watch": "beatMARIO / COOL&CREATE",
-   "artist": "ビートまりお, ARM feat. 初音ミク",
-   "title": "林檎華憐歌",
-   "released": "2026-12-17",
-   "kind": "singiel",
-   "url": "https://youtu.be/JthH3vHANgg",
-   "source": "vocadb"
-  },
-  {
-   "watch": "ryo (supercell)",
-   "artist": "RYO",
-   "title": "I Am Needed Here - Single",
-   "released": "2026-12-16",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/i-am-needed-here-single/6847090407?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "NAKISO",
    "artist": "なきそ feat. 初音ミク",
    "title": "Ubiquitous",
@@ -175,66 +49,12 @@
    "source": "vocadb"
   },
   {
-   "watch": "オゾン",
-   "artist": "オゾン",
-   "title": "Dragostea din tei (Elva Remix) - Single",
-   "released": "2026-12-13",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/dragostea-din-tei-elva-remix-single/6848202808?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "Nayutalien",
    "artist": "ナユタン星人 feat. 初音ミク",
    "title": "ナユタン星人さん20周年お祝いメッセージ",
    "released": "2026-12-09",
    "kind": "singiel",
    "url": "https://vocadb.net/S/1080837",
-   "source": "vocadb"
-  },
-  {
-   "watch": "DECO*27",
-   "artist": "DECO*27 feat. 初音ミク",
-   "title": "ジェスチャ ハモリチャレンジ",
-   "released": "2026-12-08",
-   "kind": "singiel",
-   "url": "https://youtu.be/PoPf23EmzKM",
-   "source": "vocadb"
-  },
-  {
-   "watch": "DECO*27",
-   "artist": "DECO*27 feat. 初音ミク",
-   "title": "ジェスチャ アコギでアレンジしてみた",
-   "released": "2026-12-06",
-   "kind": "singiel",
-   "url": "https://youtu.be/YOhfc2S5ZDQ",
-   "source": "vocadb"
-  },
-  {
-   "watch": "いよわ",
-   "artist": "いよわ",
-   "title": "Peace - Single",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/peace-single/6842268696?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "32ki",
-   "artist": "d0tc0mmie, nihosika, toneclusterr & 32ki",
-   "title": "Breakthrough!",
-   "released": "2026-12-04",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/ca4fd061-27b0-4997-b321-a5a8125df884",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "TRAP CHICK",
-   "artist": "TRAP CHICK feat. 重音テトSV2, 初音ミク V6 (Original)",
-   "title": "유령열차",
-   "released": "2026-12-04",
-   "kind": "singiel",
-   "url": "https://youtu.be/Vt-iCfowxfI",
    "source": "vocadb"
   }
  ]
