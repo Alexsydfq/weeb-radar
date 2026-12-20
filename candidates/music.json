@@ -1,60 +1,51 @@
 {
- "generated": "2026-12-19T19:57:31Z",
- "about": "Premiery 2026-12-05..2027-01-18 artystów z watch.json, których nie ma w music.json",
- "count": 6,
+ "generated": "2026-12-20T20:11:12Z",
+ "about": "Premiery 2026-12-06..2027-01-19 artystów z watch.json, których nie ma w music.json",
+ "count": 5,
  "items": [
   {
-   "watch": "DIVELA",
-   "artist": "鰤とろ feat. 脚田森蒼助",
-   "title": "ELECT",
-   "released": "2026-12-19",
-   "kind": "cover",
-   "url": "https://youtu.be/ibr7s6XtKXw",
-   "source": "vocadb"
-  },
-  {
-   "watch": "市瀬るぽ",
-   "artist": "市瀬るぽ feat. ナースロボ＿タイプＴ V7",
-   "title": "藍を描いて そっと、ちぎって。",
-   "released": "2026-12-19",
+   "watch": "MonochroMenace",
+   "artist": "MonochroMenace, VoCreatures feat. MENACE-R",
+   "title": "BOSS 'ROUND",
+   "released": "2026-12-20",
    "kind": "singiel",
-   "url": "https://youtu.be/okh8MTh3M70",
+   "url": "https://youtu.be/iBd9Kc3wgE0",
    "source": "vocadb"
   },
   {
-   "watch": "電音部",
-   "artist": "電音部 & ハヤシべトモノリ",
-   "title": "Enterkey - Single",
+   "watch": "Guitarheropianozero",
+   "artist": "Panny, Tom0o0o0, AUDIOLOGIE feat. OLIVER Altair",
+   "title": "Once Upon a December ~Full Moon Arrange~",
+   "released": "2026-12-20",
+   "kind": "singiel",
+   "url": "https://youtu.be/6FZUlzl7Mfo",
+   "source": "vocadb"
+  },
+  {
+   "watch": "RiraN",
+   "artist": "RiraN",
+   "title": "Last Judgement (feat. 音琴兎愛) - Single",
    "released": "2026-12-18",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/enterkey-single/6845439605?uo=4",
+   "url": "https://music.apple.com/jp/album/last-judgement-feat-%E9%9F%B3%E7%90%B4%E5%85%8E%E6%84%9B-single/6844199476?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "兎田ぺこら",
-   "artist": "兎田ぺこら",
-   "title": "ぺこらいざー",
-   "released": "2026-12-17",
+   "watch": "Kid Cudi",
+   "artist": "ILLENIUM & Kid Cudi",
+   "title": "Not Ordinary (Don Diablo extended remix)",
+   "released": "2026-12-18",
    "kind": "singiel",
-   "url": "https://musicbrainz.org/release-group/00235d94-b6aa-486c-950d-464a64af706c",
+   "url": "https://musicbrainz.org/release-group/2dbcd21c-d462-4d07-9b29-2c503895e6f6",
    "source": "musicbrainz"
   },
   {
-   "watch": "NAKISO",
-   "artist": "なきそ feat. 初音ミク",
-   "title": "Ubiquitous",
-   "released": "2026-12-15",
+   "watch": "Yunosuke",
+   "artist": "雄之助 feat. 初音ミク V4X (Solid)",
+   "title": "背光反射",
+   "released": "2026-12-13",
    "kind": "singiel",
-   "url": "https://vocadb.net/S/1082077",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Nayutalien",
-   "artist": "ナユタン星人 feat. 初音ミク",
-   "title": "ナユタン星人さん20周年お祝いメッセージ",
-   "released": "2026-12-09",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1080837",
+   "url": "https://youtu.be/f2ud7PxJKyg",
    "source": "vocadb"
   }
  ]
