@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-19T05:42:17Z",
+ "updated": "2026-12-20T05:42:18Z",
  "events": [
+  {
+   "id": "2026-12-airly-momoko-paris",
+   "artist": "AIRLY MOMOKO",
+   "title": "Występ w paryskim Comptoir d'Avalon",
+   "kind": "koncert",
+   "tier": 1,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-19",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2026-12-19",
+     "venue": "Comptoir d'Avalon"
+    }
+   ],
+   "url": "https://www.lasteve.fr/2026/01/agenda-des-concerts-jmusic-de-2026/"
+  },
+  {
+   "id": "2026-12-mofucon-ljubljana",
+   "artist": "Mofucon 2026",
+   "title": "Konwent w Lublanie z Mion na scenie głównej",
+   "kind": "konwent",
+   "tier": 1,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-19",
+   "stops": [
+    {
+     "cc": "SI",
+     "city": "Lublana",
+     "date": "2026-12-19"
+    }
+   ],
+   "lineup": [
+    "Mion"
+   ],
+   "url": "https://avo-magazine.com/en/2026/12/whats-on-japanese-music-in-europe-december-2026/"
+  },
+  {
+   "id": "kr-2026-12-night-hike-seoul",
+   "artist": "NIGHT HIKE TOURS 2026 in Seoul",
+   "title": "TAK, Aiobahn, 鬱P, 水槽, higma i inni",
+   "kind": "festiwal",
+   "region": "KR",
+   "tier": 3,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-19",
+   "stops": [
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2026-12-19",
+     "venue": "YES24 WANDERLOCH HALL"
+    }
+   ],
+   "lineup": [
+    "TAK",
+    "Aiobahn",
+    "水槽 (suisoh)",
+    "鬱P",
+    "higma",
+    "雄之助",
+    "和田たけあき",
+    "椎乃味醂",
+    "梓川",
+    "A4。",
+    "¿?(shimon)",
+    "たなか (Dios)",
+    "mondaystudio"
+   ],
+   "url": "https://kai-you.net/article/97057"
+  },
   {
    "id": "2026-12-japan-sound-quest-valencia",
    "artist": "Japan Sound Quest 2026",

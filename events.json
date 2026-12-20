@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:42:17Z",
+ "updated": "2026-12-20T05:42:18Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -5256,6 +5256,67 @@
    "title": "Koncerty w Niemczech: Heilbronn i Stuttgart",
    "url": "https://www.songkick.com/concerts/43435382-jeff-lynnes-elo-at-konzert-and-kongresszentrum-harmonie",
    "id": "2027-05-jeff-lynnes-elo-germany"
+  },
+  {
+   "about": "Japońska żeńska grupa power metalowa założona w 2016 r., znana z dynamicznych gitarowych popisów; od 2026 r. wydaje w Europie przez Napalm Records (album „Outstanding Power”).",
+   "artist": "LOVEBITES",
+   "dateEnd": "2027-05-28",
+   "dateStart": "2027-05-21",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "Kolonia od 31,50 € (Oeticket)"
+    },
+    {
+     "k": "Godziny",
+     "v": "Kolonia: drzwi 19:00"
+    },
+    {
+     "k": "Miejsce",
+     "v": "Yuca Club (poj. ok. 250 osób)"
+    }
+   ],
+   "foundAt": "2026-12-20",
+   "hits": [
+    "Holy War",
+    "Rising",
+    "Judgement Day",
+    "Glory to the World",
+    "Scream for Me"
+   ],
+   "kind": "trasa",
+   "lineup": [
+    "LOVEBITES"
+   ],
+   "note": "Dwa niemieckie koncerty w maju 2027 wykryte na Songkick; bilety w sprzedaży (Kolonia od ok. 31,50 €). Nie wiadomo jeszcze, czy to część dłuższej trasy – kolejne przystanki mogą dojść.",
+   "setlist": [
+    "Glory to the World",
+    "Unchained",
+    "Scream for Me",
+    "Soul Defender",
+    "Paranoia",
+    "Judgement Day",
+    "Break the Wall"
+   ],
+   "setlistFrom": "Eternal Phenomenon tour, Zepp DiverCity Tokio, 13.03.2025 (fragment setlisty)",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-05-21",
+     "venue": "Yuca Club"
+    },
+    {
+     "cc": "DE",
+     "city": "Monachium",
+     "date": "2027-05-28",
+     "venue": "Milla Live-Club"
+    }
+   ],
+   "tier": 3,
+   "title": "LOVEBITES – koncerty w Niemczech (Kolonia, Monachium)",
+   "url": "https://www.songkick.com/concerts/43576292-lovebites-at-yuca-club",
+   "id": "2027-05-lovebites-germany"
   },
   {
    "about": "Największy brytyjski konwent popkultury (anime, gry, komiksy, cosplay) w londyńskim ExCeL.",

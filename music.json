@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:42:17Z",
+ "updated": "2026-12-20T05:42:18Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -218,6 +218,30 @@
    "id": "dada-hbd-hatsune-miku-kasane-teto"
   },
   {
+   "about": "DIVELA – twórca z kręgu Vocaloid/UTAU publikujący na YouTube.",
+   "artist": "鰤とろ feat. 脚田森蒼助",
+   "foundAt": "2026-12-20",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Cover utworu \"ELECT\" w wersji z wokalem syntezowanym; premiera na YouTube.",
+   "title": "ELECT",
+   "url": "https://youtu.be/ibr7s6XtKXw",
+   "id": "divela-elect"
+  },
+  {
+   "about": "市瀬るぽ – producent vocaloidowy tworzący z głosami syntezowanymi.",
+   "artist": "市瀬るぽ feat. ナースロボ＿タイプＴ V7",
+   "foundAt": "2026-12-20",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Nowy singiel z wokalem Nurse Robot Type T V7; delikatny, melancholijny klimat.",
+   "title": "藍を描いて そっと、ちぎって。",
+   "url": "https://youtu.be/okh8MTh3M70",
+   "id": "ichise-rupo-ai-o-egaite-sotto-chigitte"
+  },
+  {
    "about": "Kobaryo to japoński producent ze sceny gier rytmicznych i bass music, znany z utworów do gier muzycznych i remiksów.",
    "artist": "Kobaryo",
    "foundAt": "2026-12-19",
@@ -264,6 +288,18 @@
    "title": "Ringo Karenka (feat. Hatsune Miku)",
    "url": "https://music.apple.com/jp/album/ringo-karenka-feat-hatsune-miku-single/6845891881?uo=4",
    "id": "beatmario-miku-ringo-karenka"
+  },
+  {
+   "about": "電音部 – japoński projekt muzyki klubowej z postaciami idolek, łączący DJ-ów i producentów EDM.",
+   "artist": "電音部 & ハヤシべトモノリ",
+   "foundAt": "2026-12-20",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Singiel klubowy/elektroniczny we współpracy z Tomonori Hayashibe.",
+   "title": "Enterkey - Single",
+   "url": "https://music.apple.com/jp/album/enterkey-single/6845439605?uo=4",
+   "id": "denonbu-enterkey"
   },
   {
    "about": "Getty to producent muzyki elektronicznej ze sceny bass i gier rytmicznych.",
@@ -422,6 +458,18 @@
    "id": "teddyloid-beyond-the-night"
   },
   {
+   "about": "Usada Pekora – VTuberka z hololive, znana z memicznego humoru i śpiewania.",
+   "artist": "兎田ぺこら",
+   "foundAt": "2026-12-20",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowy singiel Pekory; energiczny, wesoły utwór w jej stylu.",
+   "title": "ぺこらいざー",
+   "url": "https://musicbrainz.org/release-group/00235d94-b6aa-486c-950d-464a64af706c",
+   "id": "usada-pekora-pekoraiza"
+  },
+  {
    "about": "VTuberka z 3. generacji hololive, znana z zaraźliwego śmiechu i końcówki „peko”.",
    "artist": "兎田ぺこら (Usada Pekora)",
    "foundAt": "2026-12-17",
@@ -528,6 +576,18 @@
    "title": "Behind Your Eyes",
    "url": "https://music.apple.com/jp/album/behind-your-eyes-single/6843314486?uo=4",
    "id": "luna-behind-your-eyes"
+  },
+  {
+   "about": "NAKISO (なきそ) – producent vocaloidowy tworzący z Hatsune Miku.",
+   "artist": "なきそ feat. 初音ミク",
+   "foundAt": "2026-12-20",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-15",
+   "songAbout": "Nowy utwór z wokalem Hatsune Miku.",
+   "title": "Ubiquitous",
+   "url": "https://vocadb.net/S/1082077",
+   "id": "nakiso-ubiquitous"
   },
   {
    "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
@@ -1296,6 +1356,18 @@
    "title": "Our Jersey Numders (Original Version)",
    "url": "https://music.apple.com/jp/album/our-jersey-numders-original-version-single/6844458131?uo=4",
    "id": "jin-our-jersey-numders"
+  },
+  {
+   "about": "Nayutalien (ナユタン星人) – producent vocaloidowy znany z \"Mayoiuta\" i energetycznego pop-rocka z Miku.",
+   "artist": "ナユタン星人 feat. 初音ミク",
+   "foundAt": "2026-12-20",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-09",
+   "songAbout": "Utwór/wiadomość z okazji 20-lecia Hatsune Miku z wokalem Miku.",
+   "title": "ナユタン星人さん20周年お祝いメッセージ",
+   "url": "https://vocadb.net/S/1080837",
+   "id": "nayutalien-20th-anniversary-message"
   },
   {
    "about": "煮ル果実 (Nilfruits) to producent vocaloidowy znany z „トラフィック・ジャム”.",
