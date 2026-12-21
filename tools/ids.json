@@ -3001,6 +3001,15 @@
   "songkick": "198986-kors-k",
   "vocadb": 606
  },
+ "kz": {
+  "names": [
+   "Daison P",
+   "RE:NDZ",
+   "kz",
+   "ダイソンP"
+  ],
+  "vocadb": 89
+ },
  "lapix": {
   "checked": "2026-12-06",
   "mbid": "790514fd-422b-4d8e-b85e-ba1fb56e6c5b",
@@ -3239,6 +3248,15 @@
   "songkick": null,
   "vocadb": null
  },
+ "sugosugiii": {
+  "checked": "2026-12-21",
+  "mbid": "30977fbd-148e-4a95-8ab3-35f82f939de4",
+  "names": [
+   "sugosugiii"
+  ],
+  "songkick": null,
+  "vocadb": 203922
+ },
  "suisoh": {
   "checked": "2026-11-17",
   "mbid": null,
@@ -3398,6 +3416,15 @@
   "mbid": "cc68557d-46a9-4587-9c93-ebe25c9cd2bf",
   "songkick": "9730714-zabson",
   "vocadb": null
+ },
+ "あばらや": {
+  "names": [
+   "Abaraya",
+   "Avaraya",
+   "あばらや",
+   "아바라야"
+  ],
+  "vocadb": 105192
  },
  "あやぽんず*": {
   "checked": "2026-12-12",
