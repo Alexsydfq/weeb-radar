@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:42:18Z",
+ "updated": "2026-12-21T05:42:21Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -206,6 +206,30 @@
    "id": "tsunomaki-watame-respawn"
   },
   {
+   "about": "MonochroMenace – producent elektroniczny/vocaloidowy, tworzy bass- i glitchowe utwory z syntezowanym wokalem.",
+   "artist": "MonochroMenace, VoCreatures feat. MENACE-R",
+   "foundAt": "2026-12-21",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-20",
+   "songAbout": "Nowy singiel z wokalem MENACE-R, energetyczny elektroniczny klimat.",
+   "title": "BOSS 'ROUND",
+   "url": "https://youtu.be/iBd9Kc3wgE0",
+   "id": "monochromenace-voc-boss-round"
+  },
+  {
+   "about": "Guitarheropianozero – twórca aranżacji i coverów z kręgu vocaloidowego i gier muzycznych.",
+   "artist": "Panny, Tom0o0o0, AUDIOLOGIE feat. OLIVER Altair",
+   "foundAt": "2026-12-21",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-20",
+   "songAbout": "Zimowy aranż utworu z filmu Anastazja z wokalem OLIVERA, w stylu elektro/rock.",
+   "title": "Once Upon a December ~Full Moon Arrange~",
+   "url": "https://youtu.be/6FZUlzl7Mfo",
+   "id": "panny-once-upon-a-december-full-moon-arrange"
+  },
+  {
    "about": "dada to producent Vocaloid piszący utwory dla Hatsune Miku i Kasane Teto.",
    "artist": "dada",
    "foundAt": "2026-12-19",
@@ -360,6 +384,18 @@
    "title": "Down With It",
    "url": "https://music.apple.com/jp/album/down-with-it-single/6847536553?uo=4",
    "id": "ranger-jin-down-with-it"
+  },
+  {
+   "about": "RiraN – koreański producent z sceny gier rytmicznych (DJMAX/Inspion), znany z elektronicznych utworów z wokalistami.",
+   "artist": "RiraN",
+   "foundAt": "2026-12-21",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowy singiel z gościnnym wokalem 音琴兎愛, mocny klimat rytmiczno-elektroniczny.",
+   "title": "Last Judgement (feat. 音琴兎愛)",
+   "url": "https://music.apple.com/jp/album/last-judgement-feat-%E9%9F%B3%E7%90%B4%E5%85%8E%E6%84%9B-single/6844199476?uo=4",
+   "id": "riran-last-judgement-feat-otokoto-ai"
   },
   {
    "about": "Ryu* to japoński producent trance i hardcore, związany ze sceną gier muzycznych oraz TANO*C.",

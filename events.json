@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:42:18Z",
+ "updated": "2026-12-21T05:42:21Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -6512,6 +6512,63 @@
    "id": "2027-07-japan-expo-paris"
   },
   {
+   "about": "Mili to japoński zespół Cassie Wei i Yamato Kasai, znany z muzyki do Limbus Company, Library of Ruina, Deemo i Ender Lilies/Magnolia. Trasa „Flowers on Jupiter” świętuje 15-lecie zespołu.",
+   "artist": "Mili",
+   "dateEnd": "2027-08-31",
+   "dateStart": "2027-07-01",
+   "facts": [
+    {
+     "k": "Status",
+     "v": "Ogłoszone miasta, daty TBD (plakat: „host cities are subject to change”)"
+    },
+    {
+     "k": "Kolejność trasy",
+     "v": "Japonia III → Ameryka Płn. IV → Ameryka Płd. VI (do 25.06 Meksyk) → Europa → Azja IX–X"
+    },
+    {
+     "k": "Bilety",
+     "v": "Sprzedaż jeszcze nieogłoszona – codzienne sprawdzanie Warszawy"
+    }
+   ],
+   "foundAt": "2026-12-20",
+   "hits": [
+    "Mili – world.execute(me);",
+    "Mili – Rubik's Cube",
+    "Mili – Compass",
+    "Mili – String Theocracy",
+    "Mili – Through Patches of Violet"
+   ],
+   "kind": "trasa",
+   "note": "Daty europejskie nieogłoszone; w kalendarzu orientacyjnie lipiec–sierpień 2027 (między Meksykiem 25.06 a Azją we wrześniu). Awex chce kupić bilety na Warszawę.",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Londyn"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin"
+    },
+    {
+     "cc": "PL",
+     "city": "Warszawa"
+    },
+    {
+     "cc": "NO",
+     "city": "Oslo"
+    }
+   ],
+   "tier": 1,
+   "title": "Mili 15th Anniversary World Tour „Flowers on Jupiter” – Europa (Londyn, Kolonia, Berlin, Warszawa, Oslo)",
+   "updatedAt": "2026-12-20",
+   "url": "https://projectmili.com/concerts-events",
+   "id": "2027-07-mili-flowers-on-jupiter-europe"
+  },
+  {
    "about": "Największy słowacki festiwal wielogatunkowy (muzyka, teatr, literatura, debaty) na lotnisku w Trenczynie, znany z kameralnej atmosfery. W wyprzedanej edycji 2026 grali m.in. The Cure i Gorillaz.",
    "artist": "Pohoda 2027",
    "changeNote": "Nowi w line-upie: Open Reel Ensemble (Japonia), ZEP, Chalk",
@@ -8939,6 +8996,67 @@
    "updatedAt": "2026-12-06",
    "url": "https://www.4gamers.com.tw/news/detail/82756/hololive-super-expo-2027-and-8th-fes-brand-new-fanfare-announced",
    "id": "jp-2027-03-hololive-super-expo-8th-fes"
+  },
+  {
+   "about": "Azjatycka część trasy na 15-lecie Mili.",
+   "artist": "Mili",
+   "dateEnd": "2027-10-10",
+   "dateStart": "2027-03-13",
+   "foundAt": "2026-12-20",
+   "hits": [
+    "Mili – world.execute(me);",
+    "Mili – Rubik's Cube",
+    "Mili – Compass"
+   ],
+   "kind": "trasa",
+   "note": "Daty z oficjalnego plakatu; Tajpej TBD, hale jeszcze nieogłoszone.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Fukuoka",
+     "date": "2027-03-13"
+    },
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2027-03-14"
+    },
+    {
+     "cc": "TW",
+     "city": "Tajpej"
+    },
+    {
+     "cc": "SG",
+     "city": "Singapur",
+     "date": "2027-09-17"
+    },
+    {
+     "cc": "TH",
+     "city": "Bangkok",
+     "date": "2027-09-19"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2027-09-25"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2027-09-26"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-10-10"
+    }
+   ],
+   "tier": 1,
+   "title": "Mili 15th Anniversary World Tour „Flowers on Jupiter” – Azja (Fukuoka, Osaka, Tajpej, Singapur, Bangkok, Seul, Tokio)",
+   "updatedAt": "2026-12-20",
+   "url": "https://projectmili.com/concerts-events",
+   "id": "jp-2027-03-mili-flowers-on-jupiter-asia"
   },
   {
    "about": "Brytyjskie legendy elektroniki Underworld i berliński duet hardtechno Brutalismus 3000.",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:42:18Z",
+ "updated": "2026-12-21T05:42:21Z",
  "events": [
   {
    "id": "2026-12-airly-momoko-paris",
@@ -72,6 +72,91 @@
     "mondaystudio"
    ],
    "url": "https://kai-you.net/article/97057"
+  },
+  {
+   "id": "jp-2026-12-juke-vox-anison-index-mogra",
+   "artist": "Juke Vox Vol.37 + アニソンインデックス page.197",
+   "title": "Anisongowa sobota w MOGRA",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-20",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-19",
+     "venue": "MOGRA (Akihabara)"
+    }
+   ],
+   "url": "https://club-mogra.jp/2026/12/19/"
+  },
+  {
+   "id": "jp-2026-12-jump-festa-2027",
+   "artist": "Jump Festa 2027",
+   "title": "Targi mangi i anime Shueishy",
+   "kind": "konwent",
+   "region": "JP",
+   "tier": 1,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-20",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Chiba (Makuhari)",
+     "date": "2026-12-19",
+     "venue": "Makuhari Messe"
+    }
+   ],
+   "url": "https://dengekionline.com/article/202609/89342"
+  },
+  {
+   "id": "jp-2026-12-nijisanji-girls-idol-festival",
+   "artist": "NIJISANJI Girls Idol Festival",
+   "title": "Festiwal 16 VTuberek NIJISANJI w Intex Osaka",
+   "kind": "festiwal",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-20",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2026-12-19",
+     "venue": "Intex Osaka"
+    }
+   ],
+   "lineup": [
+    "Tsukino Mito",
+    "Yomemi Rena",
+    "Ratna Petit",
+    "Lize Helesta",
+    "Suzuhara Lulu",
+    "Amemiya Kokoro",
+    "Nanase Suzuna"
+   ],
+   "url": "https://www.nijisanji.jp/news/sw9ttrq3kaot"
+  },
+  {
+   "id": "my-2026-12-comic-fiesta",
+   "artist": "Comic Fiesta 2026",
+   "title": "Konwent anime w Kuala Lumpur",
+   "kind": "konwent",
+   "region": "MY",
+   "tier": 1,
+   "dateStart": "2026-12-19",
+   "dateEnd": "2026-12-20",
+   "stops": [
+    {
+     "cc": "MY",
+     "city": "Kuala Lumpur",
+     "date": "2026-12-19",
+     "venue": "Kuala Lumpur Convention Centre"
+    }
+   ],
+   "url": "https://anihk.com/en/events/comic-fiesta-2026"
   },
   {
    "id": "2026-12-japan-sound-quest-valencia",
