@@ -556,7 +556,7 @@
   "songkick": "2308532-distant-worlds"
  },
  "Doubutsu Biscuits": {
-  "checked": "2026-11-09",
+  "checked": "2026-12-22",
   "mbid": null,
   "songkick": null,
   "vocadb": null
@@ -3002,12 +3002,15 @@
   "vocadb": 606
  },
  "kz": {
+  "checked": "2026-12-22",
+  "mbid": "169bcab4-7821-4f1e-8052-c0a6736b65db",
   "names": [
    "Daison P",
    "RE:NDZ",
    "kz",
    "ダイソンP"
   ],
+  "songkick": "794619-kz",
   "vocadb": 89
  },
  "lapix": {
@@ -3418,12 +3421,15 @@
   "vocadb": null
  },
  "あばらや": {
+  "checked": "2026-12-22",
+  "mbid": "43ce4093-70dd-4350-a545-633d36fb929c",
   "names": [
    "Abaraya",
    "Avaraya",
    "あばらや",
    "아바라야"
   ],
+  "songkick": null,
   "vocadb": 105192
  },
  "あやぽんず*": {

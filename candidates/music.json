@@ -1,25 +1,34 @@
 {
- "generated": "2026-12-21T23:28:41Z",
- "about": "Premiery 2026-12-07..2027-01-20 artystów z watch.json, których nie ma w music.json",
- "count": 5,
+ "generated": "2026-12-22T21:42:29Z",
+ "about": "Premiery 2026-12-08..2027-01-21 artystów z watch.json, których nie ma w music.json",
+ "count": 8,
  "items": [
   {
-   "watch": "marina",
-   "artist": "Marina",
-   "title": "Cheering for You - Single",
-   "released": "2026-12-22",
+   "watch": "LiSA",
+   "artist": "LiSA",
+   "title": "誰我為 - Single",
+   "released": "2026-12-23",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/cheering-for-you-single/6846587067?uo=4",
+   "url": "https://music.apple.com/jp/album/%E8%AA%B0%E6%88%91%E7%82%BA-single/6844523920?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "*Luna",
-   "artist": "luna",
-   "title": "Somewhere in Between - Single",
-   "released": "2026-12-21",
+   "watch": "ryo (supercell)",
+   "artist": "RYO",
+   "title": "Idol Blues - Single",
+   "released": "2026-12-23",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/somewhere-in-between-single/6846577751?uo=4",
+   "url": "https://music.apple.com/jp/album/idol-blues-single/6849518047?uo=4",
    "source": "itunes"
+  },
+  {
+   "watch": "なみぐる",
+   "artist": "なみぐる, さよなか feat. 小夜",
+   "title": "うちゅうのかんづめ",
+   "released": "2026-12-20",
+   "kind": "cover",
+   "url": "https://youtu.be/vpZO-fDjXvI",
+   "source": "vocadb"
   },
   {
    "watch": "Vane Lily",
@@ -31,13 +40,31 @@
    "source": "vocadb"
   },
   {
-   "watch": "なみぐる",
-   "artist": "なみぐる feat.をとは somunia",
-   "title": "Chu, Ochusha. (feat. Wotoha & somunia) - Single",
-   "released": "2026-12-16",
+   "watch": "Atena",
+   "artist": "Atena & Bite Down",
+   "title": "IL Tempo Gigante",
+   "released": "2026-12-18",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/chu-ochusha-feat-wotoha-somunia-single/6844879646?uo=4",
-   "source": "itunes"
+   "url": "https://musicbrainz.org/release-group/93ea8781-5ebe-4f69-9fb5-d3bd412bbfaa",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "Kid Cudi",
+   "artist": "ILLENIUM & Kid Cudi",
+   "title": "Not Ordinary (Don Diablo extended remix)",
+   "released": "2026-12-18",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/2dbcd21c-d462-4d07-9b29-2c503895e6f6",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "Apashe",
+   "artist": "Apashe",
+   "title": "Play The Villain",
+   "released": "2026-12-18",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/b8e07454-d932-4807-9143-8c2b600b8b0c",
+   "source": "musicbrainz"
   },
   {
    "watch": "kz",
