@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:42:21Z",
+ "updated": "2026-12-22T05:41:53Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -4931,6 +4931,85 @@
    "id": "2027-04-hotei-guitarhythm-world-tour"
   },
   {
+   "about": "Japoński zespół hard rockowy, który w 2026 odbył pierwszą europejską trasę razem z Maki Oyamą.",
+   "artist": "Risky Melody",
+   "dateEnd": "2027-04-27",
+   "dateStart": "2027-04-13",
+   "foundAt": "2026-12-22",
+   "hits": [],
+   "kind": "trasa",
+   "lineup": [
+    "Risky Melody"
+   ],
+   "note": "Daty z zestawienia tokyonoizu (fanowska lista tras) — do potwierdzenia na stronach lokali/biletów.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-04-13",
+     "venue": "Garagen Club"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-04-14",
+     "venue": "Underworld"
+    },
+    {
+     "cc": "DE",
+     "city": "Hanower",
+     "date": "2027-04-16",
+     "venue": "KUZ Faust"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-04-17",
+     "venue": "Wild at Heart"
+    },
+    {
+     "cc": "CZ",
+     "city": "Praga",
+     "date": "2027-04-19",
+     "venue": "Cafe V lese"
+    },
+    {
+     "cc": "HU",
+     "city": "Budapeszt",
+     "date": "2027-04-21",
+     "venue": "Analog Music Hall"
+    },
+    {
+     "cc": "AT",
+     "city": "Graz",
+     "date": "2027-04-22",
+     "venue": "Explosiv"
+    },
+    {
+     "cc": "DE",
+     "city": "Passau",
+     "date": "2027-04-23",
+     "venue": "Zauberberg"
+    },
+    {
+     "cc": "IT",
+     "city": "Mediolan",
+     "date": "2027-04-25",
+     "venue": "Station Live Club"
+    },
+    {
+     "cc": "DE",
+     "city": "Rüsselsheim",
+     "date": "2027-04-27",
+     "venue": "Das Rind"
+    }
+   ],
+   "tier": 1,
+   "title": "Risky Melody – European Tour 2027",
+   "url": "https://tokyonoizu.com/japanese-band-tours",
+   "id": "2027-04-risky-melody-europe"
+  },
+  {
    "about": "Japońskie trio electropop (KOM_I, Kenmochi Hidefumi, Dir.F), znane z nowoczesnego j-popu i viralowych utworów w sieci.",
    "artist": "Wednesday Campanella",
    "dateEnd": "2027-04-17",
@@ -5131,6 +5210,67 @@
    "updatedAt": "2026-11-14",
    "url": "https://consolepulse.com/nintendo/zelda/news/zelda-40th-anniversary-concert-tour-2027-announced",
    "id": "2027-04-zelda-40th-anniversary-concert-london"
+  },
+  {
+   "about": "Japoński zespół visual kei założony w 2020 roku, łączący symfoniczny metal z wysokim wokalem Hisui i teatralną oprawą wizualną. Grał na DoKomi 2026.",
+   "artist": "ZERA",
+   "dateEnd": "2027-05-02",
+   "dateStart": "2027-04-21",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "Helsinki: sprzedaż publiczna od 9.12.2026 17:00 (Tiketti.fi)"
+    },
+    {
+     "k": "Godziny",
+     "v": "Helsinki: 19:00–22:00"
+    }
+   ],
+   "foundAt": "2026-12-22",
+   "hits": [],
+   "kind": "trasa",
+   "lineup": [
+    "ZERA"
+   ],
+   "note": "Trasa po Europie; lokale (poza Helsinkami) nie były podane w źródle. Sprzedaż biletów w Helsinkach ruszyła 9.12 na Tiketti.fi.",
+   "stops": [
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2027-04-21",
+     "venue": "Tiivistämö"
+    },
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-04-23"
+    },
+    {
+     "cc": "SK",
+     "city": "Bratysława",
+     "date": "2027-04-25"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-04-27"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-04-29"
+    },
+    {
+     "cc": "IT",
+     "city": "Neapol",
+     "date": "2027-05-01",
+     "venue": "Napoli Comicon (1–2 maja)"
+    }
+   ],
+   "tier": 1,
+   "title": "ZERA „NOCTURNE” EU Tour 2027",
+   "url": "https://www.myhelsinki.fi/events/zera-jap/",
+   "id": "2027-04-zera-nocturne-eu-tour"
   },
   {
    "about": "Cykl krótkich koncertów z motywami ze znanych anime.",
@@ -5401,6 +5541,126 @@
    "title": "Games X Anime Show – trasa po Polsce",
    "url": "https://www.ebilet.pl/en/muzyka/pozostale/wonder",
    "id": "2027-05-wonder-games-x-anime-show-polska"
+  },
+  {
+   "about": "Japońska grupa idolek z kręgu „yami-kawaii” (mroczny kawaii), działająca na scenie alternatywnych idoli w klimacie bliskim denpa.",
+   "artist": "ぜんぶ君のせいだ。 (ZKS)",
+   "dateEnd": "2027-07-19",
+   "dateStart": "2027-05-08",
+   "foundAt": "2026-12-22",
+   "hits": [],
+   "kind": "trasa",
+   "lineup": [
+    "ぜんぶ君のせいだ。",
+    "幽世脅嚇 (KAQRIYOTERROR) – część czerwiec–lipiec"
+   ],
+   "note": "Pierwsza fala dat ogłoszona w grudniu 2026. Część europejska w dwóch rozdziałach: maj–czerwiec (m.in. 3 koncerty w Polsce) i czerwiec–lipiec z gościem 幽世脅嚇 (KAQRIYOTERROR). Kilka dat bez ustalonego lokalu (Brno 21/22.5, Paryż 8/9.7).",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-05-08",
+     "venue": "Kulturhaus Insel Berlin"
+    },
+    {
+     "cc": "DK",
+     "city": "Kopenhaga",
+     "date": "2027-05-09",
+     "venue": "Basement"
+    },
+    {
+     "cc": "PL",
+     "city": "Poznań",
+     "date": "2027-05-12"
+    },
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-05-14",
+     "venue": "Klub VooDoo"
+    },
+    {
+     "cc": "PL",
+     "city": "Gdynia",
+     "date": "2027-05-16",
+     "venue": "Podwórko.art"
+    },
+    {
+     "cc": "AT",
+     "city": "Salzburg",
+     "date": "2027-05-18",
+     "venue": "MARK"
+    },
+    {
+     "cc": "AT",
+     "city": "Wiedeń",
+     "date": "2027-05-20",
+     "venue": "Kramladen"
+    },
+    {
+     "cc": "CZ",
+     "city": "Praga",
+     "date": "2027-05-23",
+     "venue": "Jamm Club"
+    },
+    {
+     "cc": "EE",
+     "city": "Tallinn",
+     "date": "2027-05-26",
+     "venue": "Fort Bar"
+    },
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2027-05-28",
+     "venue": "Hard Rock House"
+    },
+    {
+     "cc": "NO",
+     "city": "Oslo",
+     "date": "2027-06-05"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-06-11",
+     "venue": "LVLS"
+    },
+    {
+     "cc": "IE",
+     "city": "Dublin",
+     "date": "2027-06-20",
+     "venue": "Whelan's Upstairs"
+    },
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "date": "2027-06-26",
+     "venue": "Club P62"
+    },
+    {
+     "cc": "IT",
+     "city": "Mediolan",
+     "date": "2027-07-02",
+     "venue": "Legend Club"
+    },
+    {
+     "cc": "BE",
+     "city": "Bruksela",
+     "date": "2027-07-10",
+     "venue": "The Embassy Room"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-07-18",
+     "venue": "Blue Shell"
+    }
+   ],
+   "tier": 2,
+   "title": "ZKS WORLD TOUR 2027 ~ YamiKawaii World Domination (Europa)",
+   "url": "https://realsound.jp/2026/12/post-2601493.html",
+   "id": "2027-05-zks-world-tour-europe"
   },
   {
    "about": "Największy brytyjski festiwal rocka i metalu w Donington Park. HANABIE. to japoński zespół łączący metalcore z kawaii i J-popem, znany z nowoczesnej sceny idol-metal.",
@@ -9824,6 +10084,29 @@
    "title": "Targi twórców od ekipy AFA",
    "url": "https://animefestival.asia",
    "id": "sg-2027-07-creators-super-fest"
+  },
+  {
+   "about": "Największy konwent anime w Azji Południowo-Wschodniej, co roku z wieczornymi koncertami anisong, J-popu i Vocaloid Night. Edycja 2026 gościła m.in. Yuki Kajiurę i Hatsune Miku.",
+   "artist": "Anime Festival Asia Singapore 2027 (AFASG27)",
+   "dateEnd": "2027-11-28",
+   "dateStart": "2027-11-26",
+   "foundAt": "2026-12-22",
+   "hits": [],
+   "kind": "konwent",
+   "note": "Termin z agregatora wydarzeń (wg którego podaje go oficjalna strona AFA); line-up koncertów (I Love Anisong, AFA Vocaloid Night) jeszcze nieogłoszony.",
+   "region": "SG",
+   "stops": [
+    {
+     "cc": "SG",
+     "city": "Singapur",
+     "date": "2027-11-26",
+     "venue": "Suntec Singapore"
+    }
+   ],
+   "tier": 1,
+   "title": "AFA Singapore 2027 – Suntec",
+   "url": "https://www.cantonfair.net/event/25147-anime-festival-asia-singapore",
+   "id": "sg-2027-11-anime-festival-asia-singapore"
   },
   {
    "about": "Azjatyckie stadionowe koncerty japońskiego wokalisty i pianisty Fujii Kaze.",

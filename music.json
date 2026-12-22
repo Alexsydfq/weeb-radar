@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:42:21Z",
+ "updated": "2026-12-22T05:41:53Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -204,6 +204,30 @@
    "title": "リスポーン!!",
    "url": "https://mikiki.tokyo.jp/articles/-/46810",
    "id": "tsunomaki-watame-respawn"
+  },
+  {
+   "about": "Marina – wykonawczka z listy obserwowanych, wydająca single w sklepach cyfrowych.",
+   "artist": "Marina",
+   "foundAt": "2026-12-22",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-22",
+   "songAbout": "Nowy singiel wydany 22 grudnia.",
+   "title": "Cheering for You",
+   "url": "https://music.apple.com/jp/album/cheering-for-you-single/6846587067?uo=4",
+   "id": "marina-cheering-for-you"
+  },
+  {
+   "about": "luna to artysta elektroniczny wydający serię singli w klimacie pop i dance.",
+   "artist": "luna",
+   "foundAt": "2026-12-22",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-21",
+   "songAbout": "Kolejny singiel z grudniowej serii premier luny, wydany 21 grudnia.",
+   "title": "Somewhere in Between",
+   "url": "https://music.apple.com/jp/album/somewhere-in-between-single/6846577751?uo=4",
+   "id": "luna-somewhere-in-between"
   },
   {
    "about": "MonochroMenace – producent elektroniczny/vocaloidowy, tworzy bass- i glitchowe utwory z syntezowanym wokalem.",
@@ -576,6 +600,18 @@
    "title": "影響力∞アイドル (feat. SusanoMia CV: 佐倉綾音) [Cover]",
    "url": "https://music.apple.com/jp/album/idol-with-limitless-influence-feat-susanomia-cv/6847404600?uo=4",
    "id": "marumochi-idol-with-limitless-influence-cover"
+  },
+  {
+   "about": "なみぐる (Namigur) to producent z kręgu sceny Zundamon i Kasane Teto.",
+   "artist": "なみぐる feat. をとは, somunia",
+   "foundAt": "2026-12-22",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-16",
+   "songAbout": "Singiel z gościnnym udziałem wokalistek Wotoha i somunia, wydany 16 grudnia.",
+   "title": "Chu, Ochusha. (feat. Wotoha & somunia)",
+   "url": "https://music.apple.com/jp/album/chu-ochusha-feat-wotoha-somunia-single/6844879646?uo=4",
+   "id": "namigur-chu-ochusha"
   },
   {
    "about": "Ryo to założyciel supercell, twórca \"World is Mine\" i \"Melt\" oraz openingów anime (Bakemonogatari).",
