@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-22T05:41:53Z",
+ "updated": "2026-12-23T05:41:43Z",
  "events": [
+  {
+   "id": "jp-2026-12-hakui-koyori-1st-live-dream-spark",
+   "artist": "Hakui Koyori",
+   "title": "1. solowy koncert „Dream Spark”",
+   "kind": "koncert",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-22",
+   "dateEnd": "2026-12-22",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2026-12-22",
+     "venue": "Tokyo Garden Theater"
+    }
+   ],
+   "url": "https://www.4gamer.net/games/760/G076029/20261013014/"
+  },
   {
    "id": "2026-12-airly-momoko-paris",
    "artist": "AIRLY MOMOKO",

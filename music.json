@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:41:53Z",
+ "updated": "2026-12-23T05:41:43Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -194,6 +194,30 @@
    "id": "himehina-utamita-san"
   },
   {
+   "about": "Japońska wokalistka rockowa znana m.in. z openingów „Demon Slayer” („Gurenge”) i „Sword Art Online”.",
+   "artist": "LiSA",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Nowy singiel cyfrowy.",
+   "title": "誰我為",
+   "url": "https://music.apple.com/jp/album/%E8%AA%B0%E6%88%91%E7%82%BA-single/6844523920?uo=4",
+   "id": "lisa-darewaga"
+  },
+  {
+   "about": "VTuberka agencji Milipro; to jej debiutancki singiel.",
+   "artist": "眠雲ツクリ (Nemukumo Tsukuri)",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-23",
+   "songAbout": "Utwór i animowane MV od Kurousy-P (autora „Senbonzakura”), o rozdźwięku między tym, jak widzi się siebie, a jak widzą inni.",
+   "title": "雲上の花",
+   "url": "https://natalie.mu/music/news/704220",
+   "id": "nemukumo-tsukuri-unjou-no-hana"
+  },
+  {
    "about": "Tsunomaki Watame to śpiewająca VTuberka-owieczka z hololive, znana z zamiłowania do anisongów.",
    "artist": "角巻わため",
    "foundAt": "2026-12-11",
@@ -204,6 +228,18 @@
    "title": "リスポーン!!",
    "url": "https://mikiki.tokyo.jp/articles/-/46810",
    "id": "tsunomaki-watame-respawn"
+  },
+  {
+   "about": "VTuberka hololive, członkini grupy ReGLOSS.",
+   "artist": "一条莉々華 (Ichijou Ririka)",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-22",
+   "songAbout": "Nowa piosenka oryginalna z gry rytmicznej hololive Dreams.",
+   "title": "Bloom Again",
+   "url": "https://youtu.be/6QcMp9TUQ_Q",
+   "id": "ichijou-ririka-bloom-again"
   },
   {
    "about": "Marina – wykonawczka z listy obserwowanych, wydająca single w sklepach cyfrowych.",
@@ -242,6 +278,18 @@
    "id": "monochromenace-voc-boss-round"
   },
   {
+   "about": "Namiguru to producent muzyki na syntetyczne głosy.",
+   "artist": "なみぐる, さよなか feat. 小夜",
+   "foundAt": "2026-12-23",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-20",
+   "songAbout": "Cover z głosem syntetycznym 小夜.",
+   "title": "うちゅうのかんづめ",
+   "url": "https://youtu.be/vpZO-fDjXvI",
+   "id": "namiguru-uchuu-no-kanzume"
+  },
+  {
    "about": "Guitarheropianozero – twórca aranżacji i coverów z kręgu vocaloidowego i gier muzycznych.",
    "artist": "Panny, Tom0o0o0, AUDIOLOGIE feat. OLIVER Altair",
    "foundAt": "2026-12-21",
@@ -252,6 +300,18 @@
    "title": "Once Upon a December ~Full Moon Arrange~",
    "url": "https://youtu.be/6FZUlzl7Mfo",
    "id": "panny-once-upon-a-december-full-moon-arrange"
+  },
+  {
+   "about": "Twórca coverów na chińskie głosy syntetyczne; wpis w VocaDB powiązany z producentem Vane Lily.",
+   "artist": "Qiyiyin feat. 莲华 (袅袅)",
+   "foundAt": "2026-12-23",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-20",
+   "songAbout": "Cover z głosem 莲华.",
+   "title": "彼岸奶茶",
+   "url": "https://youtu.be/px6LG0cJ6xc",
+   "id": "qiyiyin-bian-naicha"
   },
   {
    "about": "dada to producent Vocaloid piszący utwory dla Hatsune Miku i Kasane Teto.",
@@ -326,6 +386,30 @@
    "id": "anythingbecomemoe-gwigwi-ganggangsullae"
   },
   {
+   "about": "Belgijski producent z Montrealu łączący bass music z orkiestrą.",
+   "artist": "Apashe",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Nowy singiel.",
+   "title": "Play The Villain",
+   "url": "https://musicbrainz.org/release-group/b8e07454-d932-4807-9143-8c2b600b8b0c",
+   "id": "apashe-play-the-villain"
+  },
+  {
+   "about": "Atena to norweski zespół grający ciężkie, metalcore'owe brzmienia.",
+   "artist": "Atena & Bite Down",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Wspólny singiel z Bite Down.",
+   "title": "IL Tempo Gigante",
+   "url": "https://musicbrainz.org/release-group/93ea8781-5ebe-4f69-9fb5-d3bd412bbfaa",
+   "id": "atena-bite-down-il-tempo-gigante"
+  },
+  {
    "about": "beatMARIO (ビートまりお) to producent Vocaloid i twórca z COOL&CREATE, znany z elektronicznych, tanecznych utworów dla Miku.",
    "artist": "ビートまりお & 初音ミク",
    "foundAt": "2026-12-19",
@@ -360,6 +444,18 @@
    "title": "SPEEDBOY",
    "url": "https://musicbrainz.org/release-group/0ff8f8df-0df4-4a8d-87b2-a6e1874027dd",
    "id": "getty-speedboy"
+  },
+  {
+   "about": "ILLENIUM to amerykański producent melodic bass, Kid Cudi to raper i wokalista znany z „Day 'n' Nite”.",
+   "artist": "ILLENIUM & Kid Cudi",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-18",
+   "songAbout": "Taneczny remix w wersji rozszerzonej od Don Diablo.",
+   "title": "Not Ordinary (Don Diablo Extended Remix)",
+   "url": "https://musicbrainz.org/release-group/2dbcd21c-d462-4d07-9b29-2c503895e6f6",
+   "id": "illenium-kid-cudi-not-ordinary-don-diablo"
   },
   {
    "about": "jon-YAKITORY to japoński producent i DJ z kręgu hardcore/EDM, znany z kolaboracji z Hatsune Miku.",
@@ -494,6 +590,18 @@
    "id": "luna-close-up"
   },
   {
+   "about": "Duet dwóch VTuberek hololive znany jako „Dabuchiizu”.",
+   "artist": "さくらみこ × 桃鈴ねね",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Radosny idolowy duet.",
+   "title": "ふたりはだぶちーず！",
+   "url": "https://holotame.com/sakura-miko-original-songs/",
+   "id": "miko-nene-futari-wa-dabuchiizu"
+  },
+  {
    "about": "NEKOZUME to producent vocaloidowy z kręgu sceny Kasane Teto.",
    "artist": "NEKOZUME feat. 重音テトSV, 雨衣",
    "foundAt": "2026-12-18",
@@ -504,6 +612,18 @@
    "title": "ヘルプミー",
    "url": "https://youtu.be/9GVjAowZR9A",
    "id": "nekozume-help-me"
+  },
+  {
+   "about": "VTuberka z pokolenia 0 hololive, znana z niskiego, ciepłego głosu.",
+   "artist": "ロボ子さん (Roboco)",
+   "foundAt": "2026-12-23",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Piosenka oryginalna wydana razem z utworami z gry hololive Dreams.",
+   "title": "微熱",
+   "url": "https://x.com/hololiveRECORDS",
+   "id": "roboco-binetsu"
   },
   {
    "about": "TeddyLoid to producent i DJ elektroniczny, znany z remiksów i muzyki do anime (m.in. Kill la Kill, Panty & Stocking).",
