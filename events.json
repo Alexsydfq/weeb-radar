@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:41:43Z",
+ "updated": "2026-12-24T05:42:12Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -3870,9 +3870,9 @@
   {
    "about": "Londyński projekt japońskiego wokalisty, gitarzysty i producenta Kaia: elektroniczny rock i metal śpiewany po japońsku. Album „Aeons” dotarł na 1. miejsce brytyjskiej listy Official Rock & Metal Albums.",
    "artist": "Esprit D'Air",
-   "changeNote": "Znane ceny i godziny koncertów",
+   "changeNote": "Doszły trzy daty: Norwich (8.02), Manchester (9.02), Glasgow (10.02)",
    "dateEnd": "2027-02-19",
-   "dateStart": "2027-02-12",
+   "dateStart": "2027-02-08",
    "facts": [
     {
      "k": "Bilety",
@@ -3897,6 +3897,24 @@
    "kind": "trasa",
    "note": "J-rock z Londynu, tylko Wielka Brytania.",
    "stops": [
+    {
+     "cc": "UK",
+     "city": "Norwich",
+     "date": "2027-02-08",
+     "venue": "The Waterfront"
+    },
+    {
+     "cc": "UK",
+     "city": "Manchester",
+     "date": "2027-02-09",
+     "venue": "Manchester Academy 3"
+    },
+    {
+     "cc": "UK",
+     "city": "Glasgow",
+     "date": "2027-02-10",
+     "venue": "Ivory Blacks"
+    },
     {
      "cc": "UK",
      "city": "Birmingham",
@@ -3943,7 +3961,7 @@
    "tickets": "https://www.espritdair.com/products/uk-tour-2027-tickets",
    "tier": 1,
    "title": "Aeons and Constellations Tour 2027",
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-24",
    "url": "https://tokyonoizu.com/japanese-band-tours",
    "id": "2027-02-esprit-dair-uk"
   },
@@ -4552,6 +4570,39 @@
    "id": "2027-03-lunatic-night-stockholm-02"
   },
   {
+   "about": "Klubowa seria imprez z muzyką z anime i J-popem; uczestnicy często przychodzą w cosplayu.",
+   "artist": "Otaku Party — Die Anime Party",
+   "dateEnd": "2027-03-13",
+   "dateStart": "2027-03-13",
+   "facts": [
+    {
+     "k": "Godziny",
+     "v": "start 21:00"
+    },
+    {
+     "k": "Miejsce",
+     "v": "Palais, Monachium"
+    }
+   ],
+   "foundAt": "2026-12-24",
+   "hits": [],
+   "kind": "rave",
+   "note": "Objazdowy niemiecki cykl imprez anime zawita do Monachium. Start o 21:00.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Monachium",
+     "date": "2027-03-13",
+     "venue": "Palais, Arnulfstr. 16-18"
+    }
+   ],
+   "tickets": "https://www.eventim.de/eventseries/otaku-party-die-anime-party-3808186/",
+   "tier": 3,
+   "title": "Impreza anime w monachijskim klubie Palais",
+   "url": "https://www.in-muenchen.de/events/otaku-party-palais-2027.html",
+   "id": "2027-03-otaku-party-die-anime-party-muenchen"
+  },
+  {
    "about": "Szwajcarski konwent anime i mangi, jeden z największych w Europie francuskojęzycznej.",
    "artist": "Polymanga 2027",
    "dateEnd": "2027-03-29",
@@ -4703,6 +4754,53 @@
    "id": "2027-03-the-animesy-berlin"
   },
   {
+   "about": "Zimowa edycja belgijskiego festiwalu muzyki elektronicznej, łącząca koncerty z narciarstwem w Alpach.",
+   "artist": "Tomorrowland Winter 2027",
+   "dateEnd": "2027-03-27",
+   "dateStart": "2027-03-20",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "20–27.03.2027"
+    },
+    {
+     "k": "Skala",
+     "v": "ponad 150 artystów"
+    }
+   ],
+   "foundAt": "2026-12-24",
+   "hits": [
+    "Steve Aoki – Pursuit of Happiness (remix)",
+    "Steve Aoki – Delirious (Boneless)",
+    "Steve Aoki – Just Hold On"
+   ],
+   "kind": "festiwal",
+   "lineup": [
+    "Charlotte de Witte",
+    "Lost Frequencies",
+    "Dimitri Vegas & Like Mike",
+    "Steve Aoki",
+    "Timmy Trumpet",
+    "Alok",
+    "Sara Landry",
+    "Afrojack",
+    "Miss Monique"
+   ],
+   "note": "Steve Aoki jest w pełnym line-upie; dzień jego występu nie został podany.",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Alpe d’Huez",
+     "date": "2027-03-20",
+     "venue": "ośrodek narciarski Alpe d’Huez"
+    }
+   ],
+   "tier": 3,
+   "title": "Zimowy Tomorrowland w Alpe d’Huez ze Steve’em Aokim w line-upie",
+   "url": "https://www.edmtunes.com/2026/11/13/tomorrowland-winter-2027-lineup/",
+   "id": "2027-03-tomorrowland-winter"
+  },
+  {
    "about": "Japoński producent i DJ z kręgu hyperpopu i muzyki elektronicznej, popularny w środowisku internetowym i anime. Pierwszy raz jedzie jako headliner po Europie.",
    "artist": "¥ØU$UK€ ¥UK1MAT$U",
    "dateEnd": "2027-03-27",
@@ -4846,7 +4944,8 @@
   {
    "about": "Japoński żeński zespół power-metalowy: szybkie, melodyjne granie z samurajską symboliką, z tej samej sceny co Lovebites, Aldious, Bridear i NEMOPHILA.",
    "artist": "HAGANE",
-   "dateEnd": "2027-04-16",
+   "changeNote": "Doszły daty: Haarlem (10.04) i Langen (17.04)",
+   "dateEnd": "2027-04-17",
    "dateStart": "2027-04-09",
    "facts": [
     {
@@ -4872,6 +4971,12 @@
      "venue": "Epic Fest"
     },
     {
+     "cc": "NL",
+     "city": "Haarlem",
+     "date": "2027-04-10",
+     "venue": "Patronaat"
+    },
+    {
      "cc": "DE",
      "city": "Berlin",
      "date": "2027-04-13",
@@ -4888,11 +4993,18 @@
      "city": "Kolonia",
      "date": "2027-04-16",
      "venue": "Club Volta"
+    },
+    {
+     "cc": "DE",
+     "city": "Langen",
+     "date": "2027-04-17",
+     "venue": "Neue Stadthalle"
     }
    ],
    "tickets": "https://www.eventim.de/artist/hagane/",
    "tier": 1,
    "title": "Through the Night — European Tour Part 1",
+   "updatedAt": "2026-12-24",
    "url": "https://tokyonoizu.com/japanese-band-tours",
    "id": "2027-04-hagane-europe"
   },
@@ -5861,6 +5973,69 @@
    "id": "2027-06-joe-hisaishi-rome-paris"
   },
   {
+   "about": "Projekt visual kei (哀と凛人の無所属), organizacją trasy zajmuje się Envol Prod.",
+   "artist": "哀と凛人の無所属 (Musyozoku)",
+   "dateEnd": "2027-06-19",
+   "dateStart": "2027-06-09",
+   "foundAt": "2026-12-24",
+   "kind": "trasa",
+   "note": "Ogłoszone 22.12.2026; szczegółów sprzedaży biletów jeszcze nie ma.",
+   "stops": [
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2027-06-09",
+     "venue": "On the Rocks"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-06-10",
+     "venue": "Downstairs at The Dome"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-06-12",
+     "venue": "Petit Bain"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-06-13",
+     "venue": "CBE"
+    },
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-06-15",
+     "venue": "Betty"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-06-16",
+     "venue": "Bi Nuu"
+    },
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-06-18",
+     "venue": "Proxima"
+    },
+    {
+     "cc": "HU",
+     "city": "Budapeszt",
+     "date": "2027-06-19",
+     "venue": "Analog Music Hall"
+    }
+   ],
+   "tier": 1,
+   "title": "Pierwsza trasa po Europie",
+   "url": "https://www.rokku-sokuho.com/musyozoku-announces-first-european-tour-for-2027/",
+   "id": "2027-06-musyozoku-europe"
+  },
+  {
    "about": "Koncert z serii NieR:Orchestra: pełna orkiestra i chór, wokalistki J'Nique Nicole i Emi Evans, wizualizacje na wielkim ekranie i narracja opowiadająca historię prequelu NieR:Automata (Pearl Harbor Descent Operation).",
    "artist": "NieR:Orchestra Concert 12026 [YoRHa]",
    "changeNote": "Doszedł Rotterdam: 12–13.03.2027, De Doelen",
@@ -6380,6 +6555,38 @@
    "title": "Duński festiwal z Atarashii Gakko! w line-upie",
    "url": "https://bongorama.com/2026/11/30/roskilde-festival-2027-new-names/",
    "id": "2027-06-roskilde-festival"
+  },
+  {
+   "about": "Royal Scottish National Orchestra wykonuje na żywo muzykę z gier wideo.",
+   "artist": "Video Games Music in Concert (RSNO)",
+   "dateEnd": "2027-06-05",
+   "dateStart": "2027-06-05",
+   "facts": [
+    {
+     "k": "Godzina",
+     "v": "19:30"
+    },
+    {
+     "k": "Dyrygent",
+     "v": "Oscar Senén"
+    }
+   ],
+   "foundAt": "2026-12-24",
+   "hits": [],
+   "kind": "symfoniczny",
+   "note": "Koncert z chórem pod batutą Oscara Senéna; programu jeszcze nie ogłoszono.",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Glasgow",
+     "date": "2027-06-05",
+     "venue": "Glasgow Royal Concert Hall"
+    }
+   ],
+   "tier": 2,
+   "title": "Szkocka orkiestra narodowa gra muzykę z gier",
+   "url": "https://bachtrack.com/22/291/view/440385",
+   "id": "2027-06-rsno-video-games-music-glasgow"
   },
   {
    "about": "Największy szwedzki festiwal rocka i metalu, co roku w Norje koło Sölvesborga. Największe nazwy edycji 2027 to Mötley Crüe, Alice Cooper i Queens of the Stone Age.",
@@ -7428,10 +7635,84 @@
    "id": "2027-09-mass-of-the-fermenting-dregs-europe"
   },
   {
+   "about": "Projekt gitarzysty Many, lidera MALICE MIZER: mroczny, symfoniczny visual kei metal w gotyckiej stylistyce.",
+   "artist": "Moi dix Mois",
+   "dateEnd": "2027-10-10",
+   "dateStart": "2027-09-30",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "sprzedaż od 18.01.2027, 12:00 czasu polskiego"
+    },
+    {
+     "k": "Ceny",
+     "v": "Amsterdam: 57,50 € plus opłaty klubowe"
+    }
+   ],
+   "foundAt": "2026-12-24",
+   "hits": [
+    "Dialogue Symphonie",
+    "Pageant",
+    "Lamentful Miss",
+    "Perish"
+   ],
+   "kind": "trasa",
+   "note": "Europejska część trasy na 25-lecie projektu Many; po niej Ameryki w listopadzie i grudniu.",
+   "stops": [
+    {
+     "cc": "FI",
+     "city": "Helsinki",
+     "date": "2027-09-30",
+     "venue": "Kulttuuritalo"
+    },
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-10-03",
+     "venue": "Palladium"
+    },
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-10-05",
+     "venue": "Fabrik"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-10-06",
+     "venue": "Live Music Hall"
+    },
+    {
+     "cc": "NL",
+     "city": "Amsterdam",
+     "date": "2027-10-08",
+     "venue": "Melkweg"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-10-09",
+     "venue": "Electric Brixton"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-10-10",
+     "venue": "Elysée Montmartre"
+    }
+   ],
+   "tier": 1,
+   "title": "25e anniversaire – THE WORLD TOUR 2027 (część europejska)",
+   "url": "https://www.envolprod.com/moi-dix-mois-world-tour-2027-25e-anniversaire",
+   "id": "2027-09-moi-dix-mois-25th-europe"
+  },
+  {
    "about": "Koncert z niemieckimi wykonaniami piosenek z anime; śpiewają Petra Scheeser (m.in. Detektyw Conan, One Piece, Pokémon) i Julia Scheeser z zespołem.",
    "artist": "Anime Songs in Concert – ASIC 2027",
-   "dateEnd": "2027-10-19",
-   "dateStart": "2027-10-17",
+   "changeNote": "Znamy komplet sześciu dat: doszły Lipsk, Drezno, Norymberga i Wiesbaden",
+   "dateEnd": "2027-10-21",
+   "dateStart": "2027-10-15",
    "foundAt": "2026-12-06",
    "hits": [
     "Detektyw Conan – openingi (wersje niemieckie)",
@@ -7439,24 +7720,49 @@
     "Pokémon – motyw przewodni (wersja niemiecka)"
    ],
    "kind": "trasa",
-   "note": "Trasa ma obejmować sześć miast; na razie potwierdzone są Hamburg i Kolonia (start 20:00).",
+   "note": "Sześć niemieckich miast, koncerty od 15 do 21 października 2027 (start 20:00).",
    "stops": [
+    {
+     "cc": "DE",
+     "city": "Lipsk",
+     "date": "2027-10-15",
+     "venue": "der ANKER"
+    },
+    {
+     "cc": "DE",
+     "city": "Drezno",
+     "date": "2027-10-16",
+     "venue": "Parkhotel Weißer Hirsch"
+    },
     {
      "cc": "DE",
      "city": "Hamburg",
      "date": "2027-10-17",
-     "venue": "FABRIK"
+     "venue": "Fabrik"
     },
     {
      "cc": "DE",
      "city": "Kolonia",
      "date": "2027-10-19",
      "venue": "Carlswerk Victoria"
+    },
+    {
+     "cc": "DE",
+     "city": "Norymberga",
+     "date": "2027-10-20",
+     "venue": "Hirsch"
+    },
+    {
+     "cc": "DE",
+     "city": "Wiesbaden",
+     "date": "2027-10-21",
+     "venue": "Schlachthof"
     }
    ],
    "tickets": "https://www.koeln.de/?p=195160",
    "tier": 1,
    "title": "Petra Scheeser z zespołem: niemiecka trasa z piosenkami z anime",
+   "updatedAt": "2026-12-24",
    "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/anime-songs-in-concert-asic-2027/",
    "id": "2027-10-anime-songs-in-concert-asic-2027"
   },

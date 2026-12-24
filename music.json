@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:41:43Z",
+ "updated": "2026-12-24T05:42:12Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -86,6 +86,18 @@
    "id": "toccoyaki-nakamura-sanso-just-a-little-bit"
   },
   {
+   "about": "夢限大みゅーたいぷ (Mugendai Mewtype) to wirtualny zespół dziewczyn z projektu BanG Dream!, mający też własne anime „BanG Dream! YUME∞MITA”.",
+   "artist": "夢限大みゅーたいぷ",
+   "foundAt": "2026-12-24",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-24",
+   "songAbout": "Zespołowy cover słynnego, pędzącego utworu vocaloidowego kemu.",
+   "title": "六兆年と一夜物語 (Cover)",
+   "url": "https://music.apple.com/jp/album/%E5%85%AD%E5%85%86%E5%B9%B4%E3%81%A8%E4%B8%80%E5%A4%9C%E7%89%A9%E8%AA%9E-cover-single/6842351127?uo=4",
+   "id": "mugendai-mutype-rokuchonen-to-ichiya-monogatari-cover"
+  },
+  {
    "about": "Ado to japońska wokalistka, głos „Usseewa” i piosenek z filmu One Piece Film: Red.",
    "artist": "Ado",
    "foundAt": "2026-12-09",
@@ -108,6 +120,18 @@
    "title": "健康ナビゲーション",
    "url": "https://kai-you.net/article/97383",
    "id": "akami-karubi-kenkou-navigation"
+  },
+  {
+   "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
+   "artist": "Capchii feat. KAITO",
+   "foundAt": "2026-12-24",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Nowy elektroniczny utwór z wokalem KAITO.",
+   "title": "MINE MINE",
+   "url": "https://youtu.be/P__zJdQY4Ic",
+   "id": "capchii-mine-mine"
   },
   {
    "about": "Hiiragi Magnetite to japoński producent vocaloidowy znany z mrocznych, szybkich utworów z Kafu i Hatsune Miku.",
@@ -242,6 +266,18 @@
    "id": "ichijou-ririka-bloom-again"
   },
   {
+   "about": "Kotoha to japońska wokalistka pop.",
+   "artist": "Kotoha",
+   "foundAt": "2026-12-24",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-22",
+   "songAbout": "EP-ka utrzymana w słodkim, popowym klimacie.",
+   "title": "恋するスイッチ♡",
+   "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%99%E3%82%8B%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81-ep/6847416863?uo=4",
+   "id": "kotoha-koisuru-switch"
+  },
+  {
    "about": "Marina – wykonawczka z listy obserwowanych, wydająca single w sklepach cyfrowych.",
    "artist": "Marina",
    "foundAt": "2026-12-22",
@@ -288,6 +324,18 @@
    "title": "うちゅうのかんづめ",
    "url": "https://youtu.be/vpZO-fDjXvI",
    "id": "namiguru-uchuu-no-kanzume"
+  },
+  {
+   "about": "尾丸ポルカ to VTuberka z 5. generacji hololive, występująca jako cyrkówka.",
+   "artist": "尾丸ポルカ (Omaru Polka)",
+   "foundAt": "2026-12-24",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-20",
+   "songAbout": "Zimowa piosenka napisana do gry rytmicznej hololive Dreams.",
+   "title": "Winter Magic",
+   "url": "https://youtu.be/HslJHTDEaJQ",
+   "id": "omaru-polka-winter-magic"
   },
   {
    "about": "Guitarheropianozero – twórca aranżacji i coverów z kręgu vocaloidowego i gier muzycznych.",
@@ -444,6 +492,18 @@
    "title": "SPEEDBOY",
    "url": "https://musicbrainz.org/release-group/0ff8f8df-0df4-4a8d-87b2-a6e1874027dd",
    "id": "getty-speedboy"
+  },
+  {
+   "about": "Hakos Baelz to VTuberka z hololive English, znana z mocnych wokali i tańca.",
+   "artist": "Hakos Baelz",
+   "foundAt": "2026-12-24",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-18",
+   "songAbout": "Hardstyle'owy utwór napisany do gry rytmicznej hololive Dreams, z tekstem o marzeniach.",
+   "title": "NEVERLAND",
+   "url": "https://www.youtube.com/watch?v=aSawOQ8BgoE",
+   "id": "hakos-baelz-neverland"
   },
   {
    "about": "ILLENIUM to amerykański producent melodic bass, Kid Cudi to raper i wokalista znany z „Day 'n' Nite”.",
@@ -756,6 +816,18 @@
    "title": "でぃすとぴあ＆ゆーとぴあ！",
    "url": "https://www.lisani.jp/",
    "id": "sagara-mayu-dystopia-and-utopia"
+  },
+  {
+   "about": "春猿火 to wirtualna raperka i wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
+   "artist": "春猿火 (Harusaruhi)",
+   "foundAt": "2026-12-24",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-15",
+   "songAbout": "Nowy solowy singiel wydany w grudniu, tuż po jej czwartym solowym koncercie.",
+   "title": "imperfect",
+   "url": "https://music.apple.com/jp/artist/%E6%98%A5%E7%8C%BF%E7%81%AB/1541102801",
+   "id": "harusaruhi-imperfect"
   },
   {
    "about": "Producent z listy artystów publikujący jako *Luna.",
