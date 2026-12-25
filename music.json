@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:42:12Z",
+ "updated": "2026-12-25T05:42:00Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -74,6 +74,42 @@
    "id": "key-summer-pockets-illumina"
   },
   {
+   "about": "Tokijski zespół znany m.in. z endingu „DOGLAND” do anime „Chainsaw Man”.",
+   "artist": "PEOPLE 1",
+   "foundAt": "2026-12-25",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowy singiel zespołu.",
+   "title": "感覚器官",
+   "url": "https://music.apple.com/jp/album/%E6%84%9F%E8%A6%9A%E5%99%A8%E5%AE%98-single/6842344803?uo=4",
+   "id": "people-1-kankaku-kikan"
+  },
+  {
+   "about": "Japoński zespół rockowy znany m.in. z muzyki do filmów „Your Name” i „Weathering With You”.",
+   "artist": "RADWIMPS",
+   "foundAt": "2026-12-25",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowy singiel zespołu, wydany w Boże Narodzenie.",
+   "title": "4Eva song",
+   "url": "https://music.apple.com/jp/album/4eva-song-single/6850032365?uo=4",
+   "id": "radwimps-4eva-song"
+  },
+  {
+   "about": "シトロP to producent ze sceny vocaloidowej.",
+   "artist": "シトロP",
+   "foundAt": "2026-12-25",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowy singiel z wokalem Kasane Teto.",
+   "title": "Digital Link (feat. KASANE TETO)",
+   "url": "https://music.apple.com/jp/album/digital-link-feat-kasane-teto-single/6847540848?uo=4",
+   "id": "shitoro-p-digital-link"
+  },
+  {
    "about": "Toccoyaki to japoński producent elektroniczny związany ze sceną Vocaloid i klubową. 中村さんそ (Nakamura Sanso) to wokalistka i autorka tekstów ze sceny elektronicznej, znana m.in. ze współpracy z projektem 電音部.",
    "artist": "Toccoyaki & 中村さんそ",
    "foundAt": "2026-12-19",
@@ -84,6 +120,18 @@
    "title": "Just a Little Bit",
    "url": "https://music.apple.com/jp/album/just-a-little-bit-single/6834341102?uo=4",
    "id": "toccoyaki-nakamura-sanso-just-a-little-bit"
+  },
+  {
+   "about": "大漠波新 to producent vocaloidowy znany z piosenki „のだ”.",
+   "artist": "大漠波新 feat. ゲキヤクV, カゼヒキV",
+   "foundAt": "2026-12-25",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-24",
+   "songAbout": "Świąteczna wersja utworu „かんせい”.",
+   "title": "かんせい (クリスマスVer.)",
+   "url": "https://youtu.be/T5Svwd4VO-o",
+   "id": "daibaku-hashin-kansei-christmas-ver"
   },
   {
    "about": "夢限大みゅーたいぷ (Mugendai Mewtype) to wirtualny zespół dziewczyn z projektu BanG Dream!, mający też własne anime „BanG Dream! YUME∞MITA”.",
@@ -120,6 +168,18 @@
    "title": "健康ナビゲーション",
    "url": "https://kai-you.net/article/97383",
    "id": "akami-karubi-kenkou-navigation"
+  },
+  {
+   "about": "電音部 (Denonbu) to projekt Bandai Namco łączący postacie i klubową muzykę elektroniczną.",
+   "artist": "Bellemule & 電音部",
+   "foundAt": "2026-12-25",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Nowa EP-ka nagrana z Bellemule.",
+   "title": "Runway",
+   "url": "https://music.apple.com/jp/album/runway-ep/6849849654?uo=4",
+   "id": "bellemule-denonbu-runway"
   },
   {
    "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
@@ -240,6 +300,18 @@
    "title": "雲上の花",
    "url": "https://natalie.mu/music/news/704220",
    "id": "nemukumo-tsukuri-unjou-no-hana"
+  },
+  {
+   "about": "すりぃ to producent vocaloidowy znany z „テレキャスタービーボーイ”.",
+   "artist": "すりぃ",
+   "foundAt": "2026-12-25",
+   "kind": "EP",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Nowa EP-ka producenta.",
+   "title": "ラキラキ",
+   "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%AD%E3%83%A9%E3%82%AD-ep/6840956998?uo=4",
+   "id": "surii-rakiraki"
   },
   {
    "about": "Tsunomaki Watame to śpiewająca VTuberka-owieczka z hololive, znana z zamiłowania do anisongów.",
@@ -420,6 +492,18 @@
    "title": "Give Me All of You Tonight",
    "url": "https://music.apple.com/jp/album/give-me-all-of-you-tonight-single/6848607968?uo=4",
    "id": "ryo-give-me-all-of-you-tonight"
+  },
+  {
+   "about": "Niszowy projekt muzyczny, o którym niewiele wiadomo.",
+   "artist": "WitcheswithGlitches",
+   "foundAt": "2026-12-25",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-19",
+   "songAbout": "Nowe wydawnictwo projektu.",
+   "title": "Our End",
+   "url": "https://music.apple.com/jp/album/our-end/6851793704?uo=4",
+   "id": "witcheswithglitches-our-end"
   },
   {
    "about": "AnythingBecomeMoe to producent ze sceny Vocaloid i doujin, tworzący utwory w klimacie moe i denpa.",
@@ -758,6 +842,18 @@
    "id": "denonbu-hand-over-picco-remix"
   },
   {
+   "about": "Ichijou Ririka to VTuberka z hololive ReGLOSS.",
+   "artist": "一条莉々華 (Ichijou Ririka)",
+   "foundAt": "2026-12-25",
+   "kind": "cover",
+   "pick": true,
+   "released": "2026-12-16",
+   "songAbout": "Cover openingu „Sword Art Online” (oryg. LiSA) w mocniejszej, rockowej wersji.",
+   "title": "crossing field (cover)",
+   "url": "https://www.youtube.com/watch?v=GI9CoV2liP0",
+   "id": "ichijou-ririka-crossing-field-cover"
+  },
+  {
    "about": "Producent muzyki vocaloidowej i elektronicznej znany też jako いるかアイス.",
    "artist": "irucaice",
    "foundAt": "2026-12-17",
@@ -830,6 +926,18 @@
    "id": "harusaruhi-imperfect"
   },
   {
+   "about": "La+ Darknesss to VTuberka z holoX (hololive).",
+   "artist": "ラプラス・ダークネス",
+   "foundAt": "2026-12-25",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-15",
+   "songAbout": "Cover utworu „オーバード” w wykonaniu La+.",
+   "title": "オーバード (cover)",
+   "url": "https://www.youtube.com/watch?v=LKvH937_lSs",
+   "id": "laplus-darknesss-overdo-cover"
+  },
+  {
    "about": "Producent z listy artystów publikujący jako *Luna.",
    "artist": "luna",
    "foundAt": "2026-12-17",
@@ -852,6 +960,18 @@
    "title": "Ubiquitous",
    "url": "https://vocadb.net/S/1082077",
    "id": "nakiso-ubiquitous"
+  },
+  {
+   "about": "角巻わため to VTuberka z hololive, znana z ciepłego wokalu.",
+   "artist": "角巻わため",
+   "foundAt": "2026-12-25",
+   "kind": "cover",
+   "pick": true,
+   "released": "2026-12-15",
+   "songAbout": "Cover ballady Ryoichiego Higuchiego.",
+   "title": "1/6の夢旅人2002 (cover)",
+   "url": "https://www.youtube.com/watch?v=Xvc4btNdHfY",
+   "id": "tsunomaki-watame-1-6-no-yumetabibito-2002"
   },
   {
    "about": "Capchii to producent elektroniczny ze sceny vocaloidowej.",
@@ -1308,6 +1428,18 @@
    "title": "ダンサーインザバニー",
    "url": "https://vocadb.net/S/1080123",
    "id": "miyamori-bungaku-dancer-in-the-bunny"
+  },
+  {
+   "about": "ナユタン星人 to producent vocaloidowy znany z „エイリアンエイリアン” i „ダンスロボットダンス”.",
+   "artist": "ナユタン星人",
+   "foundAt": "2026-12-25",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-11",
+   "songAbout": "Remix TeddyLoida jednego z najbardziej znanych utworów producenta.",
+   "title": "Dance Robot Dance (Teddyloid Remix)",
+   "url": "https://music.apple.com/jp/album/dance-robot-dance-teddyloid-remix-single/6839933584?uo=4",
+   "id": "nayutan-seijin-dance-robot-dance-teddyloid-remix"
   },
   {
    "about": "picco to japoński producent elektroniki i muzyki vocaloidowej.",
