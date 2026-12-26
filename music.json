@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:42:00Z",
+ "updated": "2026-12-26T05:41:54Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -74,6 +74,42 @@
    "id": "key-summer-pockets-illumina"
   },
   {
+   "about": "ATLUS Sound Team to kompozytorzy muzyki z gier Atlusa, m.in. serii Persona.",
+   "artist": "佐々木詩織 & アトラスサウンドチーム",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Utwór ze ścieżki dźwiękowej śpiewany przez Shiori Sasaki, w zimowym klimacie.",
+   "title": "Snowflakes (Revival)",
+   "url": "https://music.apple.com/jp/album/snowflakes-revival-soundtrack-single/6842847082?uo=4",
+   "id": "atlus-sound-team-snowflakes-revival"
+  },
+  {
+   "about": "市瀬るぽ to producent vocaloidowy.",
+   "artist": "書店太郎, 市瀬るぽ feat. 巡音ルカ, 鏡音リン",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowy utwór stworzony z 書店太郎, śpiewają Megurine Luka i Kagamine Rin.",
+   "title": "Scaret Chromatics",
+   "url": "https://youtu.be/idjiI1ux6Z4",
+   "id": "ichinose-rupo-scaret-chromatics"
+  },
+  {
+   "about": "いのうつはSA to producent tworzący na syntezatory głosu.",
+   "artist": "湯煎白雪, いのうつはSA feat. ついなちゃん AI, 小春六花 AI",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Wspólny utwór z 湯煎白雪, z głosami Tsuina-chan AI i Koharu Rikka AI.",
+   "title": "ちょっと息とめて",
+   "url": "https://youtu.be/27Ta6OXIcdA",
+   "id": "inoutsuha-sa-chotto-iki-tomete"
+  },
+  {
    "about": "Tokijski zespół znany m.in. z endingu „DOGLAND” do anime „Chainsaw Man”.",
    "artist": "PEOPLE 1",
    "foundAt": "2026-12-25",
@@ -84,6 +120,18 @@
    "title": "感覚器官",
    "url": "https://music.apple.com/jp/album/%E6%84%9F%E8%A6%9A%E5%99%A8%E5%AE%98-single/6842344803?uo=4",
    "id": "people-1-kankaku-kikan"
+  },
+  {
+   "about": "ぽて to producent vocaloidowy.",
+   "artist": "ぽて feat. 鏡音リン",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowa piosenka z Kagamine Rin o pizzowych tostach.",
+   "title": "わたしのピザトースト",
+   "url": "https://vocadb.net/S/1086741",
+   "id": "pote-watashi-no-pizza-toast"
   },
   {
    "about": "Japoński zespół rockowy znany m.in. z muzyki do filmów „Your Name” i „Weathering With You”.",
@@ -98,6 +146,18 @@
    "id": "radwimps-4eva-song"
   },
   {
+   "about": "Parang (파랑) to koreański producent ze sceny gier rytmicznych, znany m.in. z DJMAX.",
+   "artist": "Saku & Parang",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Remiks utworu „Pure” w energicznym, elektronicznym stylu Paranga.",
+   "title": "Pure (Parang Remix)",
+   "url": "https://music.apple.com/jp/album/pure-parang-remix-single/6848088434?uo=4",
+   "id": "saku-parang-pure-parang-remix"
+  },
+  {
    "about": "シトロP to producent ze sceny vocaloidowej.",
    "artist": "シトロP",
    "foundAt": "2026-12-25",
@@ -110,6 +170,18 @@
    "id": "shitoro-p-digital-link"
   },
   {
+   "about": "タケノコ少年 to producent vocaloidowy znany z dynamicznych, popowo-rockowych piosenek.",
+   "artist": "タケノコ少年 feat. 鏡音リン, 鏡音レン",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowa piosenka z Kagamine Rin i Lenem.",
+   "title": "イエローモンスター",
+   "url": "https://youtu.be/kWfv8HdmHQE",
+   "id": "takenoko-shounen-yellow-monster"
+  },
+  {
    "about": "Toccoyaki to japoński producent elektroniczny związany ze sceną Vocaloid i klubową. 中村さんそ (Nakamura Sanso) to wokalistka i autorka tekstów ze sceny elektronicznej, znana m.in. ze współpracy z projektem 電音部.",
    "artist": "Toccoyaki & 中村さんそ",
    "foundAt": "2026-12-19",
@@ -120,6 +192,18 @@
    "title": "Just a Little Bit",
    "url": "https://music.apple.com/jp/album/just-a-little-bit-single/6834341102?uo=4",
    "id": "toccoyaki-nakamura-sanso-just-a-little-bit"
+  },
+  {
+   "about": "WONDERFUL★OPPORTUNITY! (じーざすP) to ekipa znana z vocaloidowych numerów z Kagamine Rin i Lenem.",
+   "artist": "じーざすP, マイナスP, WONDERFUL★OPPORTUNITY! feat. 鏡音リン, 鏡音レン",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Duet Rin i Lena nagrany z マイナスP: psy kontra koty.",
+   "title": "DOG or CAT?",
+   "url": "https://youtu.be/aukoFVoMRDY",
+   "id": "wonderful-opportunity-dog-or-cat"
   },
   {
    "about": "大漠波新 to producent vocaloidowy znany z piosenki „のだ”.",
@@ -168,6 +252,18 @@
    "title": "健康ナビゲーション",
    "url": "https://kai-you.net/article/97383",
    "id": "akami-karubi-kenkou-navigation"
+  },
+  {
+   "about": "BABYMETAL to japoński zespół łączący metal z idol popem, znany z „Gimme Chocolate!!”.",
+   "artist": "BABYMETAL",
+   "foundAt": "2026-12-26",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Wydawnictwo z koncertowej serii „LEGEND” wokół albumu „METAL FORTH”.",
+   "title": "LEGEND - METAL FORTH",
+   "url": "https://musicbrainz.org/release-group/f91a4cc6-cb74-4734-adde-9d257ffb357a",
+   "id": "babymetal-legend-metal-forth"
   },
   {
    "about": "電音部 (Denonbu) to projekt Bandai Namco łączący postacie i klubową muzykę elektroniczną.",
@@ -278,6 +374,18 @@
    "id": "himehina-utamita-san"
   },
   {
+   "about": "Seiyuu i piosenkarka, znana m.in. jako Setsuna Yuki z Love Live! Nijigasaki.",
+   "artist": "楠木ともり (Tomori Kusunoki)",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-23",
+   "songAbout": "Nowa piosenka od anisongowej wokalistki, wydana 23 grudnia.",
+   "title": "silver lining",
+   "url": "https://www.lisani.jp/0000324935/",
+   "id": "kusunoki-tomori-silver-lining"
+  },
+  {
    "about": "Japońska wokalistka rockowa znana m.in. z openingów „Demon Slayer” („Gurenge”) i „Sword Art Online”.",
    "artist": "LiSA",
    "foundAt": "2026-12-23",
@@ -324,6 +432,18 @@
    "title": "リスポーン!!",
    "url": "https://mikiki.tokyo.jp/articles/-/46810",
    "id": "tsunomaki-watame-respawn"
+  },
+  {
+   "about": "角巻わため to śpiewająca VTuberka z 4. generacji hololive.",
+   "artist": "角巻わため",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Duet z bohaterką anime, dołączony do singla „リスポーン!!”.",
+   "title": "たいくつ♡ロマンティカ feat.ニア・リストン",
+   "url": "https://www.hmv.co.jp/news/article/260911145/",
+   "id": "tsunomaki-watame-taikutsu-romantica"
   },
   {
    "about": "VTuberka hololive, członkini grupy ReGLOSS.",
@@ -1032,6 +1152,18 @@
    "title": "春が灯り",
    "url": "https://www.lisani.jp/0000323680/",
    "id": "kenshi-yonezu-haru-ga-akari"
+  },
+  {
+   "about": "kz to producent znany jako livetune (np. „Tell Your World”).",
+   "artist": "ULTRA SMASH, D.Jewelry, Ishikawa Nao, kz",
+   "foundAt": "2026-12-26",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-14",
+   "songAbout": "Wspólny singiel: ULTRA SMASH, D.Jewelry, Ishikawa Nao i kz.",
+   "title": "貧乏当たり前",
+   "url": "https://music.apple.com/jp/album/%E8%B2%A7%E4%B9%8F%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D-single/6838213970?uo=4",
+   "id": "kz-binbou-atarimae"
   },
   {
    "about": "SAKURAmoti to twórca sceny vocaloidowej, tu w duecie z Mealerrandem.",

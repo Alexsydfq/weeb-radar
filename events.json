@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:42:00Z",
+ "updated": "2026-12-26T05:41:54Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -3261,92 +3261,186 @@
    "id": "2027-01-hiwasai-opole"
   },
   {
+   "about": "Animerage to młody włoski zespół grający muzykę z anime; JNight to mediolański cykl wieczorów z muzyką japońską.",
+   "artist": "Animerage",
+   "dateEnd": "2027-01-08",
+   "dateStart": "2027-01-08",
+   "facts": [
+    {
+     "k": "Miejsce",
+     "v": "Legend Club, viale Enrico Fermi 98, Mediolan"
+    },
+    {
+     "k": "Cykl",
+     "v": "JNight – japońska muzyka na żywo i DJ-sety"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [],
+   "kind": "koncert",
+   "lineup": [
+    "Animerage"
+   ],
+   "note": "Wieczór z cyklu JNight: program muzyczny z Attack on Titan w wykonaniu włoskiego zespołu Animerage.",
+   "setTimes": {},
+   "stops": [
+    {
+     "cc": "IT",
+     "city": "Mediolan",
+     "date": "2027-01-08",
+     "venue": "Legend Club"
+    }
+   ],
+   "tickets": "https://dice.fm/event/w8w6gv-jnight-attack-on-titan-music-show-by-animerage-8th-jan-legend-club-milano-tickets",
+   "tier": 2,
+   "title": "JNight: Attack on Titan Music Show",
+   "url": "https://dice.fm/event/w8w6gv-jnight-attack-on-titan-music-show-by-animerage-8th-jan-legend-club-milano-tickets",
+   "id": "2027-01-jnight-animerage-milano"
+  },
+  {
    "about": "Japoński zespół z pogranicza visual kei i ciężkiego rocka, który wraca do Europy z kolejną trasą po występach z poprzednich lat.",
    "artist": "Madmans Esprit",
+   "changeNote": "Kluby i godzina w Krakowie i Warszawie",
    "dateEnd": "2027-02-14",
    "dateStart": "2027-01-25",
    "facts": [
     {
      "k": "Bilety",
-     "v": "ogólna sprzedaż ruszyła 22.10.2026; VIP-upgrade ogłoszone później, sprzedaż od listopada"
+     "v": "ogólna sprzedaż od 22.10.2026; upgrade VIP osobno"
+    },
+    {
+     "k": "Polska",
+     "v": "Kraków (Hype Park) 5.02 i Warszawa (Progresja) 7.02, 19:30; organizuje Knock Out, bilety m.in. na eBilet"
     }
    ],
    "foundAt": "2026-10-25",
+   "hits": [
+    "Dandelion",
+    "Mismatch",
+    "Seoul",
+    "墜落",
+    "Bitter"
+   ],
    "kind": "trasa",
-   "note": "Dwanaście miast, w tym dwa polskie przystanki. Źródło nie podaje klubów ani supportów.",
+   "note": "Dwanaście miast, w tym dwa polskie: Kraków (Hype Park) i Warszawa (Progresja).",
+   "setlist": [
+    "Let's die now",
+    "The Blind Man and the Elephant",
+    "Please stop loving me",
+    "Mismatch",
+    "Tsuiraku",
+    "Dandelion",
+    "Hakkotsu no teien",
+    "Hass und Ignoranz",
+    "Suicidol",
+    "Keijou"
+   ],
+   "setlistFrom": "Tokio, Wild Side, 2.05.2026 (setlist.fm)",
    "stops": [
     {
      "cc": "FI",
      "city": "Helsinki",
-     "date": "2027-01-25"
+     "date": "2027-01-25",
+     "venue": ""
     },
     {
-     "cc": "UK",
+     "cc": "GB",
      "city": "Londyn",
-     "date": "2027-01-27"
+     "date": "2027-01-27",
+     "venue": "The Underworld"
     },
     {
-     "cc": "UK",
+     "cc": "GB",
      "city": "Manchester",
-     "date": "2027-01-28"
+     "date": "2027-01-28",
+     "venue": ""
     },
     {
      "cc": "FR",
      "city": "Paryż",
-     "date": "2027-01-30"
+     "date": "2027-01-30",
+     "venue": ""
     },
     {
      "cc": "NL",
      "city": "Utrecht",
-     "date": "2027-01-31"
+     "date": "2027-01-31",
+     "venue": ""
     },
     {
      "cc": "DE",
      "city": "Kolonia",
-     "date": "2027-02-02"
+     "date": "2027-02-02",
+     "venue": ""
     },
     {
      "cc": "DE",
      "city": "Hamburg",
-     "date": "2027-02-03"
+     "date": "2027-02-03",
+     "venue": ""
     },
     {
      "cc": "PL",
      "city": "Kraków",
-     "date": "2027-02-05"
+     "date": "2027-02-05",
+     "venue": "Hype Park"
     },
     {
      "cc": "PL",
      "city": "Warszawa",
-     "date": "2027-02-07"
+     "date": "2027-02-07",
+     "venue": "Progresja"
     },
     {
      "cc": "HU",
      "city": "Budapeszt",
-     "date": "2027-02-10"
+     "date": "2027-02-10",
+     "venue": ""
     },
     {
      "cc": "BG",
      "city": "Sofia",
-     "date": "2027-02-12"
+     "date": "2027-02-12",
+     "venue": ""
     },
     {
      "cc": "RO",
      "city": "Bukareszt",
-     "date": "2027-02-14"
+     "date": "2027-02-14",
+     "venue": ""
     }
    ],
    "tickets": "https://killingdazemgmt.com",
    "tier": 1,
    "title": "Europe Tour 2027 „SEVERANCE”",
+   "updatedAt": "2026-12-26",
    "url": "https://jrocknews.com/2026/10/madmans-esprit-returns-to-europe-for-2027-tour-severance.html",
    "id": "2027-01-madmans-esprit-severance-europe"
   },
   {
    "about": "Koncert z soundtrackiem Metaphor: ReFantazio – RPG od zespołu Persony (muzyka Shoji Meguro).",
    "artist": "Metaphor: ReFantazio Orchestra Concert",
+   "changeNote": "Godziny, dyrygent i ceny w Londynie",
    "dateEnd": "2027-01-24",
    "dateStart": "2027-01-22",
+   "facts": [
+    {
+     "k": "Kompozytor",
+     "v": "Shoji Meguro"
+    },
+    {
+     "k": "Europa",
+     "v": "Londyn 22.01, Paryż 24.01, oba o 19:00"
+    },
+    {
+     "k": "Wykonawcy",
+     "v": "Royal Symphony Orchestra of Euchronia, dyr. Yuki Takai"
+    },
+    {
+     "k": "Bilety (Londyn)",
+     "v": "od £52"
+    }
+   ],
    "foundAt": "2026-11-16",
    "hits": [
     "Warrior of Light",
@@ -3370,6 +3464,7 @@
    ],
    "tier": 2,
    "title": "Koncert orkiestrowy z muzyką z gry Atlus",
+   "updatedAt": "2026-12-26",
    "url": "https://www.eventimapollo.com/events/metaphor-refantazio-orchestra-concert",
    "id": "2027-01-metaphor-refantazio-orchestra-concert"
   },
@@ -4081,12 +4176,21 @@
   {
    "about": "Trasa koncertowa z muzyką z gier Square Enix (Final Fantasy, Kingdom Hearts, Chrono Trigger i inne) w wykonaniu orkiestry.",
    "artist": "The Music of Square Enix – Magic, Memories & Melodies",
+   "changeNote": "Godzina, ceny i dyrygent w Paryżu",
    "dateEnd": "2027-02-07",
    "dateStart": "2027-02-06",
    "facts": [
     {
      "k": "Sprzedaż biletów",
-     "v": "Paryż i Lyon od 4 grudnia, 10:00"
+     "v": "Paryż i Lyon od 4.12.2025"
+    },
+    {
+     "k": "Paryż",
+     "v": "6.02.2027, 20:00; bilety 56–110 €"
+    },
+    {
+     "k": "Dyrygent",
+     "v": "Arnie Roth"
     }
    ],
    "foundAt": "2026-10-15",
@@ -4114,6 +4218,7 @@
    ],
    "tier": 2,
    "title": "Orkiestrowa trasa Square Enix: Paryż i Lyon",
+   "updatedAt": "2026-12-26",
    "url": "https://finalweapon.net/2025/12/02/the-music-of-square-enix-magic-memories-and-melodies-tour-dates/",
    "id": "2027-02-music-of-square-enix-paris-lyon"
   },
@@ -4351,6 +4456,48 @@
    "title": "WORLD TOUR 2027 – europejskie występy",
    "url": "https://www.electricbloomwebzine.com/2026/11/anna-tsuchiya-world-tour-2027-europe-asia.html",
    "id": "2027-03-anna-tsuchiya-world-tour-europe"
+  },
+  {
+   "about": "Program obejmuje cztery dekady muzyki z serii Castlevania, m.in. z Rondo of Blood i Symphony of the Night, oraz premierowo z Belmont's Curse.",
+   "artist": "Castlevania 40th Anniversary – An Orchestral Concert",
+   "dateEnd": "2027-03-14",
+   "dateStart": "2027-03-14",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "14.03.2027, 19:00, Eventim Apollo"
+    },
+    {
+     "k": "Bilety",
+     "v": "od 20,25 GBP; sprzedaż od 1.10.2026"
+    },
+    {
+     "k": "Skład",
+     "v": "25-osobowa power rock orchestra, gameplay na ekranie"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "Castlevania – Vampire Killer",
+    "Castlevania III – Beginning",
+    "Castlevania: Rondo of Blood – Divine Bloodlines",
+    "Castlevania: Symphony of the Night – Dracula's Castle"
+   ],
+   "kind": "symfoniczny",
+   "note": "Licencjonowany przez Konami koncert 25-osobowej orkiestry rockowej z nagraniami z gier. Jedyny europejski przystanek.",
+   "stops": [
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-03-14",
+     "venue": "Eventim Apollo"
+    }
+   ],
+   "tickets": "https://www.ents24.com/london-events/eventim-apollo/castlevania-40th-anniversary/7540188",
+   "tier": 2,
+   "title": "Oficjalny koncert na 40-lecie Castlevanii w Londynie",
+   "url": "https://www.gamespress.com/CASTLEVANIA-40TH-ANNIVERSARY-AN-ORCHESTRAL-CONCERT-AN-OFFICIAL-KONAMI-",
+   "id": "2027-03-castlevania-40th-anniversary-orchestra-london"
   },
   {
    "about": "Legenda mrocznego, industrialnego visual kei z Tokio, znana z albumów „Coll:set”, „MIRROR” i „REDEEMER” oraz z europejskich tras w latach 2000. Zespół rozwiązał się w 2011 r., wrócił w 2025 r., a w maju 2026 wydał „RAPTURE”, pierwszy singiel od 16 lat.",
@@ -4718,9 +4865,9 @@
   {
    "about": "Cykl koncertów, w których orkiestra i wokaliści grają najpopularniejsze piosenki i motywy z anime.",
    "artist": "The Animesy",
-   "changeNote": "Doszedł termin w Wuppertalu 20.02 (od 22,85 €).",
+   "changeNote": "Doszedł termin w Hamburgu 23.01",
    "dateEnd": "2027-03-10",
-   "dateStart": "2027-02-20",
+   "dateStart": "2027-01-23",
    "facts": [
     {
      "k": "Bilety",
@@ -4732,8 +4879,14 @@
     "Opening i ending z popularnych anime"
    ],
    "kind": "symfoniczny",
-   "note": "Koncerty z przebojami anime w Wuppertalu i Berlinie; w Hiszpanii zapowiadane są też występy The Animesy, bez dat.",
+   "note": "Koncerty z przebojami anime w Hamburgu, Wuppertalu i Berlinie; w Hiszpanii zapowiadane są też występy The Animesy, bez dat.",
    "stops": [
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-01-23",
+     "venue": "Laeiszhalle, Großer Saal"
+    },
     {
      "cc": "DE",
      "city": "Wuppertal",
@@ -4748,8 +4901,8 @@
     }
    ],
    "tier": 2,
-   "title": "Die besten Anime-Songs in Concert — Wuppertal i Berlin",
-   "updatedAt": "2026-12-16",
+   "title": "Die besten Anime-Songs in Concert — Hamburg, Wuppertal i Berlin",
+   "updatedAt": "2026-12-26",
    "url": "https://www.berlin.de/en/tickets/concerts/the-animesy/2027-03-10-the-animesy-im-konzert-die-besten-anime-songs-30dc501b-dcef-4606-994a-5d26d4d87bf6/",
    "id": "2027-03-the-animesy-berlin"
   },
@@ -5043,6 +5196,39 @@
    "id": "2027-04-hotei-guitarhythm-world-tour"
   },
   {
+   "about": "Neonya!! to fiński kolektyw DJ-ski i organizator imprez klubowych, założony w 2019 r.; gra J-core, happy hardcore, hardtek, gabber i J-trance.",
+   "artist": "Neonya!!",
+   "dateEnd": "2027-04-03",
+   "dateStart": "2027-04-03",
+   "facts": [
+    {
+     "k": "Miejsce",
+     "v": "Vegas Night Club, Turku, 3.04.2027"
+    },
+    {
+     "k": "Muzyka ekipy",
+     "v": "J-core, hardtek, happy hardcore, gabber, J-trance"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [],
+   "kind": "rave",
+   "lineup": [],
+   "note": "Pierwsza wizyta Neonya!! Party w Turku. DJ-ów i biletów jeszcze nie podano.",
+   "stops": [
+    {
+     "cc": "FI",
+     "city": "Turku",
+     "date": "2027-04-03",
+     "venue": "Vegas Night Club"
+    }
+   ],
+   "tier": 3,
+   "title": "Pierwsza impreza J-core ekipy Neonya!! w Turku",
+   "url": "https://neonya.party/",
+   "id": "2027-04-neonya-turku"
+  },
+  {
    "about": "Japoński zespół hard rockowy, który w 2026 odbył pierwszą europejską trasę razem z Maki Oyamą.",
    "artist": "Risky Melody",
    "dateEnd": "2027-04-27",
@@ -5199,17 +5385,21 @@
   {
    "about": "Orkiestrowa trasa z okazji 40-lecia serii The Legend of Zelda, z muzyką z gier Nintendo w wykonaniu lokalnych orkiestr.",
    "artist": "The Legend of Zelda 40th Anniversary Concert",
-   "changeNote": "Nowe daty: Rzym, Amsterdam, Frankfurt, Paryż i dodatkowy koncert w Londynie (6.04); Hiszpania ma być ogłoszona",
+   "changeNote": "Ruszyła sprzedaż na Paryż (1.12); godziny trzech koncertów",
    "dateEnd": "2027-11-14",
    "dateStart": "2027-04-03",
    "facts": [
     {
      "k": "Sprzedaż",
-     "v": "od 30.09.2026 12:00 BST (UK); Rzym, Amsterdam, Frankfurt, dodatkowe dni od 13.11.2026 12:00; Paryż później"
+     "v": "UK od 30.09.2026; Rzym, Amsterdam, Frankfurt od 13.11.2026; Paryż od 1.12.2026"
+    },
+    {
+     "k": "Paryż (Orchestre Colonne)",
+     "v": "13.11 o 20:00; 14.11 o 15:00 i 19:00"
     },
     {
      "k": "Kolejne kraje",
-     "v": "Hiszpania – daty wkrótce; ceny niepodane w źródle"
+     "v": "Hiszpania – daty wkrótce"
     }
    ],
    "foundAt": "2026-10-15",
@@ -5223,7 +5413,7 @@
    "lineup": [
     "London Symphony Orchestra"
    ],
-   "note": "Europejskie daty: Londyn 3–4.04, Sztokholm 18–19.06, Edynburg 17.09, Glasgow 18.09.2027. Francja, Niemcy, Włochy i Hiszpania zapowiedziane bez dat i miejsc. Bilety w UK od 30.09.2026.",
+   "note": "Europejskie daty m.in. Londyn (kwiecień), Rzym, Sztokholm, Amsterdam, Frankfurt, Edynburg, Glasgow i Paryż (13–14.11, trzy koncerty).",
    "stops": [
     {
      "cc": "UK",
@@ -5319,7 +5509,7 @@
    "tickets": "https://zelda.gameconcerts.com/",
    "tier": 2,
    "title": "Trasa z okazji 40-lecia Zeldy: Londyn, Sztokholm, Edynburg, Glasgow",
-   "updatedAt": "2026-11-14",
+   "updatedAt": "2026-12-26",
    "url": "https://consolepulse.com/nintendo/zelda/news/zelda-40th-anniversary-concert-tour-2027-announced",
    "id": "2027-04-zelda-40th-anniversary-concert-london"
   },
@@ -5476,10 +5666,21 @@
    "id": "2027-05-echoes-of-japan-grafenrheinfeld"
   },
   {
-   "about": "Brytyjski zespół symfonicznego rocka Jeffa Lynne'a, kultowy z lat 70. i 80.; piosenki znane z licznych filmów i seriali.",
-   "artist": "Jeff Lynne's ELO",
+   "about": "Electric Light Orchestra Experience to brytyjski zespół grający repertuar ELO, prowadzony przez Phila Batesa, byłego wokalistę i gitarzystę ELO Part II.",
+   "artist": "Electric Light Orchestra Experience feat. Phil Bates",
+   "changeNote": "Korekta: zespół tribute, nie Jeff Lynne's ELO; doszły daty w Essen, Monachium, Magdeburgu i Berlinie",
    "dateEnd": "2027-05-15",
-   "dateStart": "2027-05-05",
+   "dateStart": "2027-05-04",
+   "facts": [
+    {
+     "k": "Wykonawca",
+     "v": "zespół tribute (nie Jeff Lynne's ELO)"
+    },
+    {
+     "k": "Bilety",
+     "v": "Heilbronn od 48,90 €, Stuttgart od 42,90 €, początek 20:00"
+    }
+   ],
    "foundAt": "2026-10-09",
    "hits": [
     "Mr. Blue Sky",
@@ -5489,8 +5690,14 @@
     "Telephone Line"
    ],
    "kind": "trasa",
-   "note": "Daty z Songkick; źródło nie podaje cen biletów ani godzin. Możliwe kolejne przystanki.",
+   "note": "Korekta: to nie jest Jeff Lynne's ELO, lecz brytyjski zespół tribute Phila Batesa (dawniej w ELO Part II), double headline z Cutting Crew.",
    "stops": [
+    {
+     "cc": "DE",
+     "city": "Essen",
+     "date": "2027-05-04",
+     "venue": ""
+    },
     {
      "cc": "DE",
      "city": "Heilbronn",
@@ -5499,14 +5706,33 @@
     },
     {
      "cc": "DE",
+     "city": "Monachium",
+     "date": "2027-05-06",
+     "venue": "Muffathalle"
+    },
+    {
+     "cc": "DE",
+     "city": "Magdeburg",
+     "date": "2027-05-07",
+     "venue": ""
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-05-12",
+     "venue": ""
+    },
+    {
+     "cc": "DE",
      "city": "Stuttgart",
      "date": "2027-05-15",
-     "venue": "Theaterhaus – T1"
+     "venue": "Theaterhaus T1"
     }
    ],
-   "tier": 3,
-   "title": "Koncerty w Niemczech: Heilbronn i Stuttgart",
-   "url": "https://www.songkick.com/concerts/43435382-jeff-lynnes-elo-at-konzert-and-kongresszentrum-harmonie",
+   "tier": 1,
+   "title": "Trasa tribute z Cutting Crew — Niemcy",
+   "updatedAt": "2026-12-26",
+   "url": "https://www.regioactive.de/electric-light-orchestra-experience/tour-termine-tickets",
    "id": "2027-05-jeff-lynnes-elo-germany"
   },
   {
@@ -5591,6 +5817,54 @@
    "title": "MCM London Comic Con — edycja majowa",
    "url": "https://www.mcmcomiccon.com/london/en-us.html",
    "id": "2027-05-mcm-comic-con-london"
+  },
+  {
+   "about": "Studencki festiwal Politechniki Rzeszowskiej. Żabson to polski raper.",
+   "artist": "Rzeszowskie Juwenalia 2027",
+   "dateEnd": "2027-05-08",
+   "dateStart": "2027-05-07",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "7–8.05.2027"
+    },
+    {
+     "k": "Żabson",
+     "v": "8.05, Scena Brend"
+    },
+    {
+     "k": "Bilety",
+     "v": "karnety i bilety jednodniowe na eBilet; zniżki studenckie i uczniowskie"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "Żabson – Puerto Bounce",
+    "Żabson – Sexoholik"
+   ],
+   "kind": "festiwal",
+   "lineup": [
+    "Żabson",
+    "Malik Montana",
+    "Kult",
+    "Lady Pank",
+    "Per Dżinn i Żupan"
+   ],
+   "note": "Żabson gra w sobotę 8 maja na Scenie Brend.",
+   "setTimes": {},
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Rzeszów",
+     "date": "2027-05-07",
+     "venue": "Miasteczko Akademickie Politechniki Rzeszowskiej"
+    }
+   ],
+   "tickets": "https://www.ebilet.pl/muzyka/festiwale/rzeszowskie-juwenalia",
+   "tier": 3,
+   "title": "Rzeszowskie Juwenalia 2027 – Żabson",
+   "url": "https://www.ebilet.pl/now/rzeszowskie-juwenalia-2027-zabson-kolejnym-artysta-w-line-upie/",
+   "id": "2027-05-rzeszowskie-juwenalia"
   },
   {
    "about": "Wokalistka Carolin Mruała (Wønder) z zespołem wykonuje utwory z gier i anime w widowiskowym show.",
@@ -5777,8 +6051,27 @@
   {
    "about": "Największy brytyjski festiwal rocka i metalu w Donington Park. HANABIE. to japoński zespół łączący metalcore z kawaii i J-popem, znany z nowoczesnej sceny idol-metal.",
    "artist": "Download Festival 2027",
+   "changeNote": "Ceny biletów i start sprzedaży",
    "dateEnd": "2027-06-13",
    "dateStart": "2027-06-09",
+   "facts": [
+    {
+     "k": "Termin festiwalu",
+     "v": "9–13 czerwca 2027"
+    },
+    {
+     "k": "Headlinerzy",
+     "v": "blink-182, Bring Me The Horizon, Evanescence"
+    },
+    {
+     "k": "Bilety weekendowe",
+     "v": "bez campingu £315 (dziecko £174,50); 3 noce campingu £355, 5 nocy £375"
+    },
+    {
+     "k": "Sprzedaż",
+     "v": "ogólna od 15.11.2026; bilety jednodniowe zwykle w marcu–kwietniu"
+    }
+   ],
    "foundAt": "2026-11-14",
    "hits": [
     "HANABIE. – Hanabie.",
@@ -5801,6 +6094,7 @@
    ],
    "tier": 3,
    "title": "Download Festival (Donington Park) – gra m.in. HANABIE. i Pierce The Veil",
+   "updatedAt": "2026-12-26",
    "url": "https://www.songkick.com/festivals/1948-download/id/43275076-download-festival-2027",
    "id": "2027-06-download-festival-hanabie-pierce-the-veil"
   },
@@ -5927,9 +6221,10 @@
   },
   {
    "about": "Joe Hisaishi to kompozytor muzyki do większości filmów Hayao Miyazakiego i studia Ghibli. Gra z Orchestra dell'Accademia Nazionale di Santa Cecilia i Orchestre de Paris.",
-   "artist": "Joe Hisaishi – Rzym i Paryż 2027",
-   "dateEnd": "2027-06-10",
-   "dateStart": "2027-06-03",
+   "artist": "Joe Hisaishi – Europa 2027",
+   "changeNote": "Doszły terminy: Reykjavík 2.04 i Luksemburg 17.06",
+   "dateEnd": "2027-06-17",
+   "dateStart": "2027-04-02",
    "facts": [
     {
      "k": "Rzym – godziny",
@@ -5955,6 +6250,12 @@
    "note": "Program w Rzymie to utwory koncertowe (m.in. suita z filmu „Chłopiec i czapla”), nie przegląd piosenek z filmów Ghibli.",
    "stops": [
     {
+     "cc": "IS",
+     "city": "Reykjavík",
+     "date": "2027-04-02",
+     "venue": "Harpa, Eldborg"
+    },
+    {
      "cc": "IT",
      "city": "Rzym",
      "date": "2027-06-03",
@@ -5965,10 +6266,17 @@
      "city": "Paryż",
      "date": "2027-06-09",
      "venue": "Philharmonie de Paris (9–10.06)"
+    },
+    {
+     "cc": "LU",
+     "city": "Luksemburg",
+     "date": "2027-06-17",
+     "venue": "Philharmonie Luxembourg"
     }
    ],
    "tier": 2,
    "title": "Hisaishi dyryguje własnymi utworami",
+   "updatedAt": "2026-12-26",
    "url": "https://santacecilia.it/en/concerto/joe-hisaishi/",
    "id": "2027-06-joe-hisaishi-rome-paris"
   },
@@ -6038,13 +6346,17 @@
   {
    "about": "Koncert z serii NieR:Orchestra: pełna orkiestra i chór, wokalistki J'Nique Nicole i Emi Evans, wizualizacje na wielkim ekranie i narracja opowiadająca historię prequelu NieR:Automata (Pearl Harbor Descent Operation).",
    "artist": "NieR:Orchestra Concert 12026 [YoRHa]",
-   "changeNote": "Doszedł Rotterdam: 12–13.03.2027, De Doelen",
+   "changeNote": "Rotterdam: mają być obecni Yoko Taro i Keiichi Okabe; start 20:00",
    "dateEnd": "2027-06-12",
    "dateStart": "2027-03-12",
    "facts": [
     {
      "k": "Bilety",
      "v": "Ticketmaster UK; dodatki: Lounge Pass 30 GBP, VIP 111,75 GBP (tylko 12.06)"
+    },
+    {
+     "k": "Rotterdam",
+     "v": "12 i 13.03.2027, 20:00; zapowiedziani Yoko Taro i Keiichi Okabe"
     }
    ],
    "foundAt": "2026-10-15",
@@ -6089,7 +6401,7 @@
    ],
    "tier": 3,
    "title": "NieR:Orchestra Concert 12026 [YoRHa] — Rotterdam i Londyn",
-   "updatedAt": "2026-10-23",
+   "updatedAt": "2026-12-26",
    "url": "https://www.ents24.com/london-events/eventim-apollo/nierorchestra-concert-12026-yorha/7536294",
    "id": "2027-06-nier-orchestra-concert-12026-yorha-london"
   },
@@ -6433,8 +6745,27 @@
   {
    "about": "Największy niemiecki festiwal rockowy; HANABIE. to japońska kapela łącząca metalcore z kawaii.",
    "artist": "Rock am Ring 2027",
+   "changeNote": "Podział na dni: HANABIE. w niedzielę 6.06; cena karnetu",
    "dateEnd": "2027-06-06",
    "dateStart": "2027-06-04",
+   "facts": [
+    {
+     "k": "Termin festiwalu",
+     "v": "4–6 czerwca 2027"
+    },
+    {
+     "k": "HANABIE.",
+     "v": "niedziela 6.06.2027"
+    },
+    {
+     "k": "Headlinerzy",
+     "v": "blink-182, Bring Me The Horizon, Die Toten Hosen"
+    },
+    {
+     "k": "Bilety",
+     "v": "tylko karnety weekendowe; 269 € (stan na 21.10.2026), sprzedane wtedy blisko 90% puli"
+    }
+   ],
    "foundAt": "2026-11-16",
    "hits": [
     "HANABIE. – Tsubasa wo Kudasai",
@@ -6442,19 +6773,26 @@
    ],
    "kind": "festiwal",
    "lineup": [
-    "Turnstile",
-    "Die Toten Hosen",
-    "Faith No More",
-    "Parkway Drive",
-    "Bring Me The Horizon",
-    "Evanescence",
-    "Falling In Reverse",
+    "Hanabie",
     "blink-182",
-    "Billy Talent",
+    "Die Toten Hosen",
+    "Bring Me The Horizon",
+    "Faith No More",
+    "Turnstile",
+    "Evanescence",
     "The Prodigy",
-    "Hanabie"
+    "Parkway Drive",
+    "Falling In Reverse",
+    "Billy Talent",
+    "Amon Amarth",
+    "Arch Enemy",
+    "Bad Religion",
+    "Lorna Shore",
+    "Jinjer",
+    "Pendulum",
+    "Poppy"
    ],
-   "note": "HANABIE. w line-upie; dzień występu nie potwierdzony. Bliźniacza edycja Rock im Park.",
+   "note": "HANABIE. gra w niedzielę 6.06. Bliźniacza edycja Rock im Park.",
    "stops": [
     {
      "cc": "DE",
@@ -6464,14 +6802,34 @@
    ],
    "tier": 3,
    "title": "Rock am Ring, Nürburgring – z HANABIE.",
+   "updatedAt": "2026-12-26",
    "url": "https://www.rock-am-ring.com/en/line-up",
    "id": "2027-06-rock-am-ring"
   },
   {
    "about": "Wielki niemiecki festiwal rockowo-metalowy; HANABIE. to japońska kapela łącząca metalcore z kawaii.",
    "artist": "Rock im Park 2027",
+   "changeNote": "HANABIE. w sobotę 5.06; bilety jednodniowe wyprzedane",
    "dateEnd": "2027-06-06",
    "dateStart": "2027-06-04",
+   "facts": [
+    {
+     "k": "Termin festiwalu",
+     "v": "4–6 czerwca 2027"
+    },
+    {
+     "k": "HANABIE.",
+     "v": "sobota 5.06.2027"
+    },
+    {
+     "k": "Miejsce",
+     "v": "Zeppelinfeld, Norymberga"
+    },
+    {
+     "k": "Bilety",
+     "v": "karnet z campingiem 358 € (wrzesień 2026); bilety jednodniowe wyprzedane (21.10.2026)"
+    }
+   ],
    "foundAt": "2026-11-16",
    "hits": [
     "HANABIE. – Tsubasa wo Kudasai",
@@ -6479,19 +6837,26 @@
    ],
    "kind": "festiwal",
    "lineup": [
-    "Turnstile",
-    "Die Toten Hosen",
-    "Faith No More",
-    "Parkway Drive",
-    "Bring Me The Horizon",
-    "Evanescence",
-    "Falling In Reverse",
+    "Hanabie",
     "blink-182",
-    "Billy Talent",
+    "Die Toten Hosen",
+    "Bring Me The Horizon",
+    "Faith No More",
+    "Turnstile",
+    "Evanescence",
     "The Prodigy",
-    "Hanabie"
+    "Parkway Drive",
+    "Falling In Reverse",
+    "Billy Talent",
+    "Amon Amarth",
+    "Arch Enemy",
+    "Bad Religion",
+    "Lorna Shore",
+    "Jinjer",
+    "Pendulum",
+    "Poppy"
    ],
-   "note": "HANABIE. (japoński hardcore / kawaii metal) w line-upie; dzień występu nie potwierdzony. Ten sam skład gra w Rock am Ring.",
+   "note": "HANABIE. gra w sobotę 5.06. Ten sam skład co Rock am Ring; bilety jednodniowe wyprzedane.",
    "stops": [
     {
      "cc": "DE",
@@ -6501,6 +6866,7 @@
    ],
    "tier": 3,
    "title": "Rock im Park, Norymberga – z HANABIE.",
+   "updatedAt": "2026-12-26",
    "url": "https://www.rock-im-park.com/en/line-up",
    "id": "2027-06-rock-im-park"
   },
@@ -6559,8 +6925,9 @@
   {
    "about": "Royal Scottish National Orchestra wykonuje na żywo muzykę z gier wideo.",
    "artist": "Video Games Music in Concert (RSNO)",
+   "changeNote": "Doszedł koncert w Edynburgu 4.06",
    "dateEnd": "2027-06-05",
-   "dateStart": "2027-06-05",
+   "dateStart": "2027-06-04",
    "facts": [
     {
      "k": "Godzina",
@@ -6578,6 +6945,12 @@
    "stops": [
     {
      "cc": "UK",
+     "city": "Edynburg",
+     "date": "2027-06-04",
+     "venue": "Usher Hall"
+    },
+    {
+     "cc": "UK",
      "city": "Glasgow",
      "date": "2027-06-05",
      "venue": "Glasgow Royal Concert Hall"
@@ -6585,6 +6958,7 @@
    ],
    "tier": 2,
    "title": "Szkocka orkiestra narodowa gra muzykę z gier",
+   "updatedAt": "2026-12-26",
    "url": "https://bachtrack.com/22/291/view/440385",
    "id": "2027-06-rsno-video-games-music-glasgow"
   },
@@ -6758,9 +7132,9 @@
    "id": "2027-07-anime-messe-babelsberg"
   },
   {
-   "about": "Nowy w Polsce konwent popkulturowy brytyjskiej firmy Monopoly Events (Comic Con Liverpool, Manchester, Scotland): spotkania z aktorami, autografy, sesje zdjęciowe i cosplay. Gwiazd muzycznych jeszcze nie ogłoszono.",
+   "about": "Nowy w Polsce konwent popkulturowy brytyjskiej firmy Monopoly Events (Comic Con Liverpool, Manchester, Scotland): spotkania z aktorami, autografy, sesje zdjęciowe i cosplay.",
    "artist": "Comic Con Poland 2027",
-   "changeNote": "Zmiana terminu na 17–18.07.2027",
+   "changeNote": "Ruszyła sprzedaż biletów; ogłoszony gość: Mark Sheppard",
    "dateEnd": "2027-07-18",
    "dateStart": "2027-07-17",
    "facts": [
@@ -6771,11 +7145,22 @@
     {
      "k": "Organizator",
      "v": "Monopoly Events (UK)"
+    },
+    {
+     "k": "Bilety",
+     "v": "sprzedaż ruszyła (stan 18.12.2026)"
+    },
+    {
+     "k": "Goście",
+     "v": "na razie aktor Mark Sheppard; gości muzycznych brak"
     }
    ],
    "foundAt": "2026-10-15",
    "kind": "konwent",
-   "note": "Pierwsza edycja. Termin i miejsce ogłoszone 13 i 15.10.2026; gości (aktorzy, cosplay, ewentualnie muzyka) jeszcze nie ma.",
+   "lineup": [
+    "Mark Sheppard (aktor)"
+   ],
+   "note": "Pierwsza edycja. Ruszyła sprzedaż biletów; pierwszym gościem jest aktor Mark Sheppard, gości muzycznych nie ogłoszono.",
    "stops": [
     {
      "cc": "PL",
@@ -6784,9 +7169,10 @@
      "venue": "EXPO Kraków"
     }
    ],
+   "tickets": "https://www.ebilet.pl/now/wystartowala-sprzedaz-biletow-na-comic-con-poland-2027/",
    "tier": 2,
    "title": "Nowy konwent popkulturowy od organizatorów Comic Con Liverpool, w EXPO Kraków",
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-26",
    "url": "https://blogokomiksach.pl/comic-con-poland-2027-expo-krakow/",
    "id": "2027-07-comic-con-poland"
   },
@@ -6870,6 +7256,54 @@
    "title": "Holenderski festiwal w Beuningen: Atarashii Gakko!, Queens of the Stone Age, The Chemical Brothers",
    "url": "https://festivalfans.nl/festival-dtrh-maakt-line-up-2027-bekend/",
    "id": "2027-07-down-the-rabbit-hole"
+  },
+  {
+   "about": "Druga odsłona koncertów muzyki z gier organizowanych przez Bühnen Bern.",
+   "artist": "Epic Game Moments in Concert – Level 2",
+   "dateEnd": "2027-07-04",
+   "dateStart": "2027-07-02",
+   "facts": [
+    {
+     "k": "Terminy",
+     "v": "2.07 19:30, 3.07 19:30, 4.07 16:00"
+    },
+    {
+     "k": "W programie",
+     "v": "NieR: Automata, Civilization VII, Assassin's Creed, League of Legends"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "NieR: Automata – City Ruins",
+    "NieR: Automata – Weight of the World",
+    "Civilization VII – Main Theme"
+   ],
+   "kind": "symfoniczny",
+   "note": "Berneński Symphonieorchester i chór grają muzykę z gier, w tym z NieR: Automata i Civilization VII. Program może się zmienić.",
+   "stops": [
+    {
+     "cc": "CH",
+     "city": "Berno",
+     "date": "2027-07-02",
+     "venue": "Stadttheater Bern"
+    },
+    {
+     "cc": "CH",
+     "city": "Berno",
+     "date": "2027-07-03",
+     "venue": "Stadttheater Bern"
+    },
+    {
+     "cc": "CH",
+     "city": "Berno",
+     "date": "2027-07-04",
+     "venue": "Stadttheater Bern"
+    }
+   ],
+   "tier": 3,
+   "title": "Muzyka z gier (m.in. NieR: Automata) z orkiestrą w Bernie",
+   "url": "https://www.guidle.com/de/veranstaltungen/klassisch/bern/epic-game-moments-in-concert-level-2-buehnen-bern_AEP9cb2",
+   "id": "2027-07-epic-game-moments-in-concert-bern"
   },
   {
    "about": "Oficjalny koncert filmowy anime Sousou no Frieren: orkiestra gra na żywo ścieżkę dźwiękową Evana Calla do scen wyświetlanych na wielkim ekranie. Evan Call ma być obecny osobiście.",
@@ -7038,7 +7472,7 @@
   {
    "about": "Największy słowacki festiwal wielogatunkowy (muzyka, teatr, literatura, debaty) na lotnisku w Trenczynie, znany z kameralnej atmosfery. W wyprzedanej edycji 2026 grali m.in. The Cure i Gorillaz.",
    "artist": "Pohoda 2027",
-   "changeNote": "Nowi w line-upie: Open Reel Ensemble (Japonia), ZEP, Chalk",
+   "changeNote": "Nowi w line-upie: Roni Size & Reprazent, Meky 75",
    "dateEnd": "2027-07-10",
    "dateStart": "2027-07-07",
    "facts": [
@@ -7085,6 +7519,8 @@
     "Joey Valence & Brae",
     "Jalen Ngonda",
     "Ona Mafalda",
+    "Roni Size & Reprazent",
+    "Meky 75 (koncert pamięci Miro Žbirki)",
     "Adéla (ADÉLA Day, 7.07)",
     "Peggy Gou (ADÉLA Day)",
     "Honey Dijon (ADÉLA Day)"
@@ -7101,7 +7537,7 @@
    "tickets": "https://shop.pohodafestival.sk/en/tickets-2027",
    "tier": 3,
    "title": "Festiwal na lotnisku w Trenczynie — Massive Attack, The Chemical Brothers, extra day z Adélą",
-   "updatedAt": "2026-12-10",
+   "updatedAt": "2026-12-26",
    "url": "https://www.pohodafestival.sk/en/news",
    "id": "2027-07-pohoda"
   },
@@ -7199,6 +7635,7 @@
   {
    "about": "Amerykański DJ i producent EDM, założyciel wytwórni Dim Mak, znany z energetycznych setów festiwalowych i współprac, m.in. z BTS.",
    "artist": "Steve Aoki",
+   "changeNote": "Część biletów wyprzedana (m.in. sobota i VIP)",
    "dateEnd": "2027-07-18",
    "dateStart": "2027-07-16",
    "facts": [
@@ -7208,7 +7645,11 @@
     },
     {
      "k": "Bilety",
-     "v": "przez stronę festiwalu Parookaville; cen źródło nie podaje"
+     "v": "sprzedaż od 21.07.2026; część kategorii wyprzedana (m.in. zwykła sobota, Deluxe Village, VIP)"
+    },
+    {
+     "k": "Nowość",
+     "v": "bilet Young Visa dla osób 18–25 lat"
     }
    ],
    "foundAt": "2026-10-13",
@@ -7220,7 +7661,10 @@
    ],
    "kind": "festiwal",
    "lineup": [
-    "Steve Aoki"
+    "Steve Aoki",
+    "Lost Frequencies",
+    "Don Diablo",
+    "BUNT."
    ],
    "note": "Steve Aoki figuruje w line-upie Parookaville 2027 wg festivalhopper.de; dnia, sceny, godziny i cen nie podano.",
    "stops": [
@@ -7233,6 +7677,7 @@
    ],
    "tier": 3,
    "title": "Parookaville 2027 – występ na festiwalu",
+   "updatedAt": "2026-12-26",
    "url": "https://www.festivalhopper.de/bands/karten/steve-aoki.php",
    "id": "2027-07-steve-aoki-parookaville"
   },
@@ -7371,6 +7816,71 @@
    "updatedAt": "2026-12-08",
    "url": "https://en.wikipedia.org/wiki/Together,_Together",
    "id": "2027-08-lcd-soundsystem-rome-harry-styles"
+  },
+  {
+   "about": "Anbu Monastir i Animetrix to niemieccy wykonawcy rapu o anime, głównie o bohaterach Naruto i Demon Slayer.",
+   "artist": "Anbumetrix (Anbu Monastir & Animetrix)",
+   "dateEnd": "2027-09-15",
+   "dateStart": "2027-09-07",
+   "facts": [
+    {
+     "k": "Trasa",
+     "v": "9 miast, 7–15.09.2027"
+    },
+    {
+     "k": "Berlin",
+     "v": "14.09, Bi Nuu, godz. 20:00, bilety od 48,35 €"
+    },
+    {
+     "k": "Monachium",
+     "v": "12.09, wejście 19:00, start 20:00"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "Mein Freund Kurama",
+    "Ich werde der Hokage sein",
+    "Tanjiro Kamado",
+    "Shikamaru – Schattenfessel"
+   ],
+   "kind": "trasa",
+   "lineup": [
+    "Anbu Monastir",
+    "Animetrix",
+    "Momoku"
+   ],
+   "note": "Pierwsza wspólna trasa niemieckiego duetu anime rapu, łącznie dziewięć miast; potwierdzone na razie cztery terminy. Support: Momoku.",
+   "setTimes": {},
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Hanower",
+     "date": "2027-09-07",
+     "venue": ""
+    },
+    {
+     "cc": "DE",
+     "city": "Monachium",
+     "date": "2027-09-12",
+     "venue": "Feierwerk Hansa 39"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-09-14",
+     "venue": "Bi Nuu"
+    },
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-09-15",
+     "venue": "Gruenspan"
+    }
+   ],
+   "tier": 2,
+   "title": "Hidden Leaf Anime Rap Tour 2027",
+   "url": "https://www.berlin.de/en/tickets/concerts/anbu-monastir-animetrix-1ce78daa-6e86-4f4e-8b8a-b321946dff4e/",
+   "id": "2027-09-anbumetrix-hidden-leaf-tour"
   },
   {
    "about": "Polski cykl koncertów, na których orkiestra gra muzykę z anime.",
@@ -7788,6 +8298,72 @@
    "id": "2027-10-lucca-comics-and-games"
   },
   {
+   "about": "Austriacki konwent anime i popkultury w hali Multiversum w Schwechat pod Wiedniem, z koncertami i afterparty; w 2026 r. grali tam m.in. SPYAIR.",
+   "artist": "YuniCon 2027",
+   "dateEnd": "2027-10-31",
+   "dateStart": "2027-10-29",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "29–31.10.2027, Multiversum Schwechat"
+    },
+    {
+     "k": "Goście muzyczni",
+     "v": "jeszcze nie ogłoszeni"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [],
+   "kind": "konwent",
+   "lineup": [],
+   "note": "Ogłoszony termin kolejnej edycji. Gości muzycznych jeszcze nie ogłoszono.",
+   "stops": [
+    {
+     "cc": "AT",
+     "city": "Schwechat (Wiedeń)",
+     "date": "2027-10-29",
+     "venue": "Multiversum Schwechat"
+    }
+   ],
+   "tier": 3,
+   "title": "Austriacki konwent anime w Multiversum Schwechat",
+   "url": "https://www.rostercon.com/en/event-convention/yunicon-2027",
+   "id": "2027-10-yunicon"
+  },
+  {
+   "about": "German Film & Comic Con to cykl niemieckich konwentów popkultury: aktorzy z filmów i seriali, komiksy, cosplay i stoiska.",
+   "artist": "German Film & Comic Con Dortmund 2027",
+   "dateEnd": "2027-12-05",
+   "dateStart": "2027-12-04",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "4–5.12.2027, Messe Dortmund"
+    },
+    {
+     "k": "Goście muzyczni",
+     "v": "nie ogłoszeni"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [],
+   "kind": "konwent",
+   "lineup": [],
+   "note": "Ogłoszony termin edycji zimowej 2027. Gości muzycznych nie ogłoszono.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Dortmund",
+     "date": "2027-12-04",
+     "venue": "Messe Dortmund"
+    }
+   ],
+   "tier": 3,
+   "title": "Zimowa edycja konwentu popkultury w Messe Dortmund",
+   "url": "https://www.rostercon.com/en/event-convention/german-film-comic-con-winter-edition-dortmund-2027",
+   "id": "2027-12-german-film-comic-con-dortmund"
+  },
+  {
    "about": "Polski konwent mangi i anime, jubileuszowa 10. edycja.",
    "artist": "Remcon 2028",
    "dateEnd": "2028-02-27",
@@ -7820,6 +8396,55 @@
    "title": "10. edycja",
    "url": "https://konwenty-poludniowe.pl/konwenty-informacje/zaskakujaca-decyzja-organizatorow-remcon-2027-sie-nie-odbedzie",
    "id": "2028-02-remcon"
+  },
+  {
+   "about": "Wokalistka śpiewająca utwory z Neon Genesis Evangelion, m.in. „A Cruel Angel's Thesis”.",
+   "artist": "Yoko Takahashi",
+   "dateEnd": "2027-04-17",
+   "dateStart": "2027-01-16",
+   "facts": [
+    {
+     "k": "Trasa",
+     "v": "pierwsza solowa trasa azjatycka, 10.2026–04.2027"
+    },
+    {
+     "k": "Bilety",
+     "v": "osobno w każdym mieście"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "高橋洋子 – 残酷な天使のテーゼ",
+    "高橋洋子 – 魂のルフラン",
+    "高橋洋子 – Fly Me to the Moon"
+   ],
+   "kind": "trasa",
+   "note": "Sprzedaż biletów ogłaszana osobno dla każdego miasta; cen tych koncertów i informacji o streamie brak. Wcześniejsze przystanki (Tajpej, Singapur) już się odbyły.",
+   "region": "HK",
+   "stops": [
+    {
+     "cc": "HK",
+     "city": "Hongkong",
+     "date": "2027-01-16",
+     "venue": "TIDES"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2027-02-27",
+     "venue": "Welch-Ryang Auditorium, Ewha Womans University"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-04-17",
+     "venue": "Shinagawa Prince Hotel Stellar Ball"
+    }
+   ],
+   "tier": 3,
+   "title": "EVANGELION Live Tour „Nocturne” – Hongkong, Seul, Tokio",
+   "url": "https://essential-japan.com/news/yoko-takahashi-announces-new-international-evangelion-live-concert-tour/",
+   "id": "hk-2027-01-yoko-takahashi-evangelion-nocturne"
   },
   {
    "about": "Coroczna seria koncertów, w której orkiestra gra aranżacje utworów Hatsune Miku i innych vocaloidów, a Miku pojawia się jako wirtualna śpiewaczka. Tegoroczna odsłona nosi podtytuł „Melodies on the Keys”.",
@@ -9106,6 +9731,120 @@
    "id": "jp-2027-01-hololive-records-music-stage-2027"
   },
   {
+   "about": "Japońska singer-songwriterka znana z openingu anime „Domestic na Kanojo” (カワキヲアメク).",
+   "artist": "美波 (Minami)",
+   "dateEnd": "2027-03-28",
+   "dateStart": "2027-01-23",
+   "facts": [
+    {
+     "k": "Japonia",
+     "v": "23–24.01 wyprzedane; 11.02 sprzedaż do 7.02.2027"
+    },
+    {
+     "k": "Tajpej",
+     "v": "4200 / 3600 / 2800 / 2000 TWD, od 12.12.2026, Ticket Plus"
+    },
+    {
+     "k": "Seul",
+     "v": "2 koncerty, bilety przez YES24"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "美波 – カワキヲアメク",
+    "美波 – ライラック",
+    "美波 – main actor"
+   ],
+   "kind": "trasa",
+   "note": "Nagoja i Osaka wyprzedane, na Tokio trwa sprzedaż (eplus, stan 12.2026). Zapowiedziano też Singapur, Bangkok i Manilę bez dat; o streamie brak informacji.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Nagoja",
+     "date": "2027-01-23",
+     "venue": "Niterra Village Hall"
+    },
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2027-01-24",
+     "venue": "NHK Osaka Hall"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-02-11",
+     "venue": "SGC Hall Ariake"
+    },
+    {
+     "cc": "TW",
+     "city": "Tajpej",
+     "date": "2027-03-20",
+     "venue": "Taipei Music Center"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2027-03-27",
+     "venue": "YES24 Live Hall"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2027-03-28",
+     "venue": "YES24 Live Hall"
+    }
+   ],
+   "tickets": "https://eplus.jp/sf/detail/2500220001",
+   "tier": 3,
+   "title": "„Timesick Traveler 2027” – Japonia, Tajpej, Seul",
+   "url": "https://eplus.jp/sf/detail/2500220001",
+   "id": "jp-2027-01-minami-timesick-traveler"
+  },
+  {
+   "about": "Klub anisong/otaku w Akihabarze.",
+   "artist": "あにめないと！！",
+   "dateEnd": "2027-01-08",
+   "dateStart": "2027-01-08",
+   "facts": [
+    {
+     "k": "Godziny",
+     "v": "23:00–5:00"
+    },
+    {
+     "k": "Ceny",
+     "v": "2500 ¥ + drink 700 ¥; zniżka 500 ¥ dla 20–23 lat lub grup 3+"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "kind": "rave",
+   "lineup": [
+    "かんなぎのみこと",
+    "がんばば",
+    "WAN",
+    "DJ ZERO",
+    "まこ",
+    "ギー汰",
+    "SHOHEI INDUSTRIES",
+    "Eiry"
+   ],
+   "note": "Noc anisong od 23:00 do 5:00, wstęp od 20 lat; o streamie brak informacji.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2027-01-08",
+     "venue": "MOGRA"
+    }
+   ],
+   "tier": 2,
+   "title": "あにめないと！！ – nocna impreza anisong w MOGRA",
+   "url": "https://club-mogra.jp/2027/01/08/10933/",
+   "id": "jp-2027-01-mogra-animenight"
+  },
+  {
    "about": "Imprezy anisongowe w akihabarskim klubie MOGRA.",
    "artist": "ANISON IS JUSTICE + あわあに！",
    "dateEnd": "2027-01-10",
@@ -9127,6 +9866,170 @@
    "title": "Anisongowa niedziela w MOGRA",
    "url": "https://club-mogra.jp/2027/01/10/",
    "id": "jp-2027-01-mogra-anison-is-justice"
+  },
+  {
+   "about": "Klub anisong/otaku w Akihabarze.",
+   "artist": "アニソンレイド",
+   "dateEnd": "2027-01-31",
+   "dateStart": "2027-01-31",
+   "facts": [
+    {
+     "k": "Godziny",
+     "v": "15:00–21:00"
+    },
+    {
+     "k": "Ceny",
+     "v": "3000 ¥ na miejscu + drink 700 ¥"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "kind": "rave",
+   "lineup": [
+    "eKiog",
+    "折原伊澤",
+    "しぶき",
+    "サブレ",
+    "たけし",
+    "美緒",
+    "りょー",
+    "GAMAGAMA",
+    "あつし",
+    "NKG",
+    "おるま",
+    "WANI-NOKO",
+    "カナD"
+   ],
+   "note": "Jubileuszowa edycja imprezy anisong; wstęp od 20 lat z dokumentem. Rozpiska godzinowa później; o streamie brak informacji.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2027-01-31",
+     "venue": "MOGRA"
+    }
+   ],
+   "tier": 2,
+   "title": "アニソンレイド REC.024 – 5th Anniversary w MOGRA",
+   "url": "https://club-mogra.jp/2027/01/31/10947/",
+   "id": "jp-2027-01-mogra-anison-raid-rec024"
+  },
+  {
+   "about": "Klub anisong/otaku w Akihabarze.",
+   "artist": "ソシャゲマシマシフェス",
+   "dateEnd": "2027-01-30",
+   "dateStart": "2027-01-30",
+   "facts": [
+    {
+     "k": "Godziny",
+     "v": "14:00–20:00"
+    },
+    {
+     "k": "Ceny",
+     "v": "2800 ¥ w przedsprzedaży, 3300 ¥ na miejscu (+ drink 700 ¥)"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "kind": "rave",
+   "lineup": [
+    "DÉ DÉ MOUSE",
+    "DJ Caesar",
+    "MC Kiril",
+    "Sumisu",
+    "安心院あかつき",
+    "俵屋",
+    "Mi~poyo",
+    "Michiko",
+    "Akubo"
+   ],
+   "note": "Dzienna impreza DJ-ska z muzyką z gier mobilnych; bilety w przedsprzedaży na LivePocket lub przy wejściu. O streamie brak informacji.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2027-01-30",
+     "venue": "MOGRA"
+    }
+   ],
+   "tier": 2,
+   "title": "ソシャゲマシマシフェス VOL.2 – muzyka z gier gacha w MOGRA",
+   "url": "https://club-mogra.jp/2027/01/30/10944/",
+   "id": "jp-2027-01-mogra-soshage-mashimashi-fes"
+  },
+  {
+   "about": "Zespół z uniwersum BanG Dream!, którego członkinie występują jako wirtualne idolki i grają na żywo.",
+   "artist": "夢限大みゅーたいぷ (Mugendai Mewtype)",
+   "dateEnd": "2027-03-26",
+   "dateStart": "2027-01-31",
+   "facts": [
+    {
+     "k": "Loteria z serialem",
+     "v": "do 14.12.2026 (singiel „これはぼくたちの生存のあらすじ”)"
+    },
+    {
+     "k": "Loteria eplus",
+     "v": "20.11–7.12.2026"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "夢限大みゅーたいぷ – これはぼくたちの生存のあらすじ",
+    "夢限大みゅーたいぷ – コハク",
+    "夢限大みゅーたいぷ – 真夜中遊園地"
+   ],
+   "kind": "trasa",
+   "note": "Trasa po salach Zepp; przedsprzedaże loteryjne (eplus i serial z 5. singla) zamknięte w grudniu 2026. Stream i ceny nieznane.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Fukuoka",
+     "date": "2027-01-31",
+     "venue": "Zepp Fukuoka"
+    },
+    {
+     "cc": "JP",
+     "city": "Sendai",
+     "date": "2027-02-07",
+     "venue": "Sendai PIT"
+    },
+    {
+     "cc": "JP",
+     "city": "Sapporo",
+     "date": "2027-02-20",
+     "venue": "Zepp Sapporo"
+    },
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2027-03-04",
+     "venue": "Zepp Osaka Bayside"
+    },
+    {
+     "cc": "JP",
+     "city": "Osaka",
+     "date": "2027-03-05",
+     "venue": "Zepp Osaka Bayside"
+    },
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-03-25",
+     "venue": "Zepp DiverCity"
+    },
+    {
+     "cc": "JP",
+     "city": "Nagoja",
+     "date": "2027-03-26",
+     "venue": "Zepp Nagoya"
+    }
+   ],
+   "tickets": "https://eplus.jp/ymmt-tour2027/",
+   "tier": 3,
+   "title": "LIVE TOUR 2027 „YMMTric COUNTER POINT”",
+   "url": "https://anime.eiga.com/event/175023/",
+   "id": "jp-2027-01-mugendai-mewtype-counter-point"
   },
   {
    "about": "Jednostka męskich VTuberów z agencji NIJISANJI.",
@@ -9315,8 +10218,19 @@
   {
    "about": "SNOW MIKU to zimowa odmiana Hatsune Miku, promująca Sapporo i Hokkaidō; coroczny live to koncert z udziałem producentów vocaloidowych i orkiestry/zespołu na żywo.",
    "artist": "SNOW MIKU LIVE! 2027",
+   "changeNote": "Ceny, godziny i impreza DJ 6.02",
    "dateEnd": "2027-02-07",
    "dateStart": "2027-02-05",
+   "facts": [
+    {
+     "k": "Ceny",
+     "v": "9000 ¥ stojące, 9500 ¥ siedzące (Lawson Ticket); 3900 ¥ ulgowy <18 lat"
+    },
+    {
+     "k": "Digital Stars",
+     "v": "6.02.2027, Sync North; m.in. Kairiki Bear (gitara)"
+    }
+   ],
    "foundAt": "2026-10-23",
    "hits": [
     "Snow Miku – Yukiyama",
@@ -9325,7 +10239,7 @@
     "Snow Miku – Maiden's Snow"
    ],
    "kind": "koncert",
-   "note": "Doroczny wirtualny koncert Hatsune Miku w motywie zimowym podczas Sapporo Snow Festival. Terminy 5–7.02.2027 wg kalendarza VocaDB; szczegóły sprzedaży i stream nieznane (strona oficjalna snowmiku.com).",
+   "note": "Doroczny wirtualny koncert Hatsune Miku w Zepp Sapporo podczas Śnieżnego Festiwalu, 2 show dziennie (13:00 i 17:00); 6.02 osobna impreza DJ „Digital Stars”. O streamie brak informacji.",
    "region": "JP",
    "stops": [
     {
@@ -9337,6 +10251,7 @@
    ],
    "tier": 3,
    "title": "Yuki Miku Live w Zepp Sapporo",
+   "updatedAt": "2026-12-26",
    "url": "https://snowmiku.com/2027/event-live.html",
    "id": "jp-2027-02-snow-miku-live-2027"
   },
@@ -9566,8 +10481,27 @@
   {
    "about": "Azjatycka część trasy na 15-lecie Mili.",
    "artist": "Mili",
+   "changeNote": "Ceny i terminy sprzedaży",
    "dateEnd": "2027-10-10",
    "dateStart": "2027-03-13",
+   "facts": [
+    {
+     "k": "Ceny",
+     "v": "9800 ¥ stojące, 10 800 ¥ 2F (+ drink)"
+    },
+    {
+     "k": "Przedsprzedaż FC",
+     "v": "22–28.12.2026, kto pierwszy (Lawson Ticket)"
+    },
+    {
+     "k": "Loterie",
+     "v": "12–17.01 i 25–31.01.2027; strona dla zagranicznych od 12.01"
+    },
+    {
+     "k": "Sprzedaż ogólna",
+     "v": "od 13.02.2027"
+    }
+   ],
    "foundAt": "2026-12-20",
    "hits": [
     "Mili – world.execute(me);",
@@ -9575,7 +10509,7 @@
     "Mili – Compass"
    ],
    "kind": "trasa",
-   "note": "Daty z oficjalnego plakatu; Tajpej TBD, hale jeszcze nieogłoszone.",
+   "note": "Ogłoszone daty i ceny; hale znane na razie tylko dla Japonii, Tajpej bez daty. O streamie brak informacji.",
    "region": "JP",
    "stops": [
     {
@@ -9618,9 +10552,10 @@
      "date": "2027-10-10"
     }
    ],
+   "tickets": "https://l-tike.com/st1/mili2027tour-os",
    "tier": 1,
    "title": "Mili 15th Anniversary World Tour „Flowers on Jupiter” – Azja (Fukuoka, Osaka, Tajpej, Singapur, Bangkok, Seul, Tokio)",
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-26",
    "url": "https://projectmili.com/concerts-events",
    "id": "jp-2027-03-mili-flowers-on-jupiter-asia"
   },
@@ -9711,6 +10646,94 @@
    "id": "jp-2027-05-chronoir-2nd-live-twin-kings-gambit"
   },
   {
+   "about": "Męskie trio VTuberów NIJISANJI (Kagami Hayato, Fuwa Minato, Kaida Haru). Koncert otwiera ich powrót po przerwie.",
+   "artist": "ROF-MAO (NIJISANJI)",
+   "dateEnd": "2027-05-16",
+   "dateStart": "2027-05-16",
+   "facts": [
+    {
+     "k": "Loteria z serialem",
+     "v": "17–31.03.2027 (EP „RUN IT BACK”)"
+    },
+    {
+     "k": "Loteria FC",
+     "v": "5–14.04.2027"
+    },
+    {
+     "k": "Loteria eplus",
+     "v": "19–25.04.2027"
+    },
+    {
+     "k": "Godziny",
+     "v": "drzwi 16:30, start 18:00"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "ROF-MAO – /SLASH",
+    "ROF-MAO – New Street, New world",
+    "ROF-MAO – Hands Up"
+   ],
+   "kind": "koncert",
+   "note": "Bilety wyłącznie przez loterie eplus (serial z EP „RUN IT BACK”, fanklub, eplus). O streamie i cenach źródło nie podaje.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Saitama",
+     "date": "2027-05-16",
+     "venue": "GMO Arena Saitama"
+    }
+   ],
+   "tickets": "https://eplus.jp/rof-mao_3rdlive/fc/",
+   "tier": 2,
+   "title": "ROF-MAO 3rd LIVE „TRI Λll IN” – GMO Arena Saitama",
+   "url": "https://realsound.jp/2026/12/post-2617558.html",
+   "id": "jp-2027-05-nijisanji-rof-mao-tri-all-in"
+  },
+  {
+   "about": "Duet Tsumikiego (producent Vocaloid) i wokalistki Miki.",
+   "artist": "NOMELON NOLEMON",
+   "dateEnd": "2027-05-16",
+   "dateStart": "2027-05-16",
+   "facts": [
+    {
+     "k": "Ceny",
+     "v": "8800 ¥, miejsca siedzące"
+    },
+    {
+     "k": "Loteria",
+     "v": "przedsprzedaż oficjalna 3–23.11.2026 (zamknięta)"
+    },
+    {
+     "k": "Godziny",
+     "v": "drzwi 17:00, start 18:00"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "NOMELON NOLEMON – INAZMA",
+    "NOMELON NOLEMON – SUGAR",
+    "NOMELON NOLEMON – ユラリユレル"
+   ],
+   "kind": "koncert",
+   "note": "Największy dotąd solowy koncert duetu; bilety przez Lawson Ticket (e-bilety). O streamie nie ma informacji.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio",
+     "date": "2027-05-16",
+     "venue": "SGC Hall Ariake"
+    }
+   ],
+   "tickets": "https://l-tike.com/nmnl/",
+   "tier": 3,
+   "title": "ONE MAN LIVE „DOCUMENTARIUM 2027” – SGC Hall Ariake",
+   "url": "https://www.sonymusic.co.jp/PR/NOMELONNOLEMON/info/588231",
+   "id": "jp-2027-05-nomelon-nolemon-documentarium"
+  },
+  {
    "about": "Orkiestrowe koncerty z muzyką z gry rytmicznej Project SEKAI z Hatsune Miku.",
    "artist": "Project SEKAI – Sekai Symphony 2027",
    "dateEnd": "2027-07-17",
@@ -9742,6 +10765,50 @@
    "title": "Orkiestrowe koncerty: Jokohama i Osaka",
    "url": "https://www.gamer.ne.jp/news/202611250014/",
    "id": "jp-2027-05-sekai-symphony"
+  },
+  {
+   "about": "Koncert seiyuu z mobilnej gry o idolkach Hatsuboshi Gakuen; zapowiedziano 15 wykonawczyń.",
+   "artist": "学園アイドルマスター (Gakuen iDOLM@STER)",
+   "dateEnd": "2027-06-13",
+   "dateStart": "2027-06-12",
+   "facts": [
+    {
+     "k": "Loteria",
+     "v": "od 21.12.2026, abonenci Asobi Store Premium"
+    },
+    {
+     "k": "Obsada",
+     "v": "15 seiyuu, m.in. Asami Kazuki (Kaya Rinha)"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "初星学園 – 初",
+    "花海咲季 – Fighting My Way",
+    "藤田ことね – 世界一可愛い私",
+    "月村手毬 – Luna say maybe"
+   ],
+   "kind": "koncert",
+   "note": "Zgłoszenia na bilety dla abonentów Asobi Store Premium ruszyły 21.12.2026. Stream i ceny jeszcze nieznane.",
+   "region": "JP",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Jokohama",
+     "date": "2027-06-12",
+     "venue": "K-Arena Yokohama"
+    },
+    {
+     "cc": "JP",
+     "city": "Jokohama",
+     "date": "2027-06-13",
+     "venue": "K-Arena Yokohama"
+    }
+   ],
+   "tier": 3,
+   "title": "3rd LIVE „The 3rd Period BeComing;” – K-Arena Yokohama",
+   "url": "https://news.denfaminicogamer.jp/news/261221y",
+   "id": "jp-2027-06-gakuen-idolmaster-3rd-live"
   },
   {
    "about": "Wirtualny duet idolski (Tanaka Hime i Suzuki Hina).",
@@ -10072,12 +11139,21 @@
   {
    "about": "Koncert, na którym orkiestra gra na żywo aranżacje utworów VTuberek z agencji hololive.",
    "artist": "hololive Concert „Our New Symphony” in Seoul",
+   "changeNote": "Start sprzedaży, ceny i godziny",
    "dateEnd": "2027-01-24",
    "dateStart": "2027-01-23",
    "facts": [
     {
-     "k": "Bilety",
-     "v": "rezerwacje od grudnia 2026"
+     "k": "Ceny",
+     "v": "90 000 – 148 000 KRW, cztery kategorie"
+    },
+    {
+     "k": "Godziny",
+     "v": "23.01 17:00, 24.01 14:00; ok. 150 min"
+    },
+    {
+     "k": "Wiek",
+     "v": "od 8 lat"
     }
    ],
    "foundAt": "2026-12-06",
@@ -10087,7 +11163,7 @@
     "hololive IDOL PROJECT – Capture the Moment"
    ],
    "kind": "koncert",
-   "note": "Ogłoszone 4.12.2026; rezerwacje biletów ruszają w grudniu 2026. Stream i ceny nieznane.",
+   "note": "Bilety w sprzedaży od 18.12.2026 (wyłącznie Melon Ticket). O streamie brak informacji.",
    "region": "KR",
    "stops": [
     {
@@ -10105,6 +11181,7 @@
    ],
    "tier": 3,
    "title": "Orkiestrowe aranżacje piosenek hololive w KBS Hall",
+   "updatedAt": "2026-12-26",
    "url": "https://hololive.hololivepro.com/en/news/20261204-02-27/",
    "id": "kr-2027-01-hololive-our-new-symphony-seoul"
   },
@@ -10333,16 +11410,21 @@
   {
    "about": "Stadionowy koncert duetu YOASOBI, autorów m.in. piosenek do anime.",
    "artist": "YOASOBI",
-   "dateEnd": "2027-02-20",
-   "dateStart": "2027-02-20",
+   "changeNote": "Dodano Tajpej, Hongkong i koreański finał w Goyang",
+   "dateEnd": "2027-04-17",
+   "dateStart": "2027-01-09",
    "facts": [
     {
-     "k": "Ceny",
-     "v": "108–498 SGD"
+     "k": "Singapur",
+     "v": "108–498 SGD, start 19:00"
     },
     {
-     "k": "Sprzedaż",
-     "v": "ogólna od 19.08.2026"
+     "k": "Goyang",
+     "v": "SR 187 000 / R 154 000 / S 143 000 KRW, Melon Ticket, sprzedaż od 30.11.2026; 19:30"
+    },
+    {
+     "k": "Tajpej",
+     "v": "1800–6880 TWD, loteria imienna (Ticket Plus)"
     }
    ],
    "foundAt": "2026-12-06",
@@ -10352,19 +11434,50 @@
     "YOASOBI – 群青",
     "YOASOBI – 勇者"
    ],
-   "kind": "koncert",
-   "note": "Jedyny przystanek trasy w Azji Południowo-Wschodniej; start od 19:00.",
+   "kind": "trasa",
+   "note": "Azjatycka część trasy; finał 17.04 w Korei to pierwszy stadionowy koncert duetu w tym kraju. Hongkong oznaczony jako wyprzedany.",
    "region": "SG",
    "stops": [
+    {
+     "cc": "TW",
+     "city": "Tajpej",
+     "date": "2027-01-09",
+     "venue": "Taipei Dome"
+    },
+    {
+     "cc": "TW",
+     "city": "Tajpej",
+     "date": "2027-01-10",
+     "venue": "Taipei Dome"
+    },
+    {
+     "cc": "HK",
+     "city": "Hongkong",
+     "date": "2027-01-21",
+     "venue": "AsiaWorld-Arena"
+    },
+    {
+     "cc": "HK",
+     "city": "Hongkong",
+     "date": "2027-01-22",
+     "venue": "AsiaWorld-Arena"
+    },
     {
      "cc": "SG",
      "city": "Singapur",
      "date": "2027-02-20",
      "venue": "Singapore National Stadium"
+    },
+    {
+     "cc": "KR",
+     "city": "Goyang (Seul)",
+     "date": "2027-04-17",
+     "venue": "Goyang Stadium"
     }
    ],
    "tier": 3,
-   "title": "SUPER PLANET – stadion narodowy w Singapurze",
+   "title": "SUPER PLANET – trasa po Azji: Tajpej, Hongkong, Singapur, Goyang (Seul)",
+   "updatedAt": "2026-12-26",
    "url": "https://www.bandwagon.asia/articles/yoasobi-to-headline-singapore-s-national-stadium-in-february-2027-for-only-sea-stop-of-super-planet-tour",
    "id": "sg-2027-02-yoasobi-super-planet-singapore"
   },
@@ -10417,8 +11530,19 @@
   {
    "about": "Azjatyckie stadionowe koncerty japońskiego wokalisty i pianisty Fujii Kaze.",
    "artist": "Fujii Kaze",
-   "dateEnd": "2027-01-09",
-   "dateStart": "2026-12-26",
+   "changeNote": "Bangkok z 26.12 odwołany, nowy termin 1.05.2027",
+   "dateEnd": "2027-05-01",
+   "dateStart": "2027-01-09",
+   "facts": [
+    {
+     "k": "Bangkok – ceny",
+     "v": "2800–4300 THB (Ticketmaster)"
+    },
+    {
+     "k": "Bangkok – sprzedaż",
+     "v": "posiadacze biletów 20–22.01.2027, ogólna od 22.01.2027"
+    }
+   ],
    "foundAt": "2026-12-06",
    "hits": [
     "Fujii Kaze – Shinunoga E-Wa",
@@ -10426,26 +11550,73 @@
     "Fujii Kaze – Hachikō"
    ],
    "kind": "trasa",
-   "note": "Informacji o sprzedaży biletów na te daty źródło nie podaje.",
+   "note": "ODWOŁANE: Bangkok 26.12.2026 (przeniesiony na 1.05.2027). Koncert w Seulu 9.01.2027 bez zmian.",
    "region": "TH",
    "stops": [
-    {
-     "cc": "TH",
-     "city": "Bangkok",
-     "date": "2026-12-26",
-     "venue": "Supachalasai National Stadium"
-    },
     {
      "cc": "KR",
      "city": "Seul",
      "date": "2027-01-09",
      "venue": "Gocheok Sky Dome"
+    },
+    {
+     "cc": "TH",
+     "city": "Bangkok",
+     "date": "2027-05-01",
+     "venue": "Supachalasai National Stadium"
     }
    ],
    "tier": 1,
    "title": "Prema World Tour: stadion w Bangkoku i Gocheok Sky Dome w Seulu",
+   "updatedAt": "2026-12-26",
    "url": "https://otomo.net/contents/1067246",
    "id": "th-2026-12-fujii-kaze-prema-bangkok-seoul"
+  },
+  {
+   "about": "Jednodniowy koncert japońskich artystów w Bangkoku organizowany przez CEIPA i Toyota Group.",
+   "artist": "matsuri ’27",
+   "dateEnd": "2027-02-13",
+   "dateStart": "2027-02-13",
+   "facts": [
+    {
+     "k": "Sprzedaż",
+     "v": "od 1.11.2026 11:00 (czas tajski)"
+    },
+    {
+     "k": "Gość specjalny",
+     "v": "SU-METAL (BABYMETAL), POTATO"
+    }
+   ],
+   "foundAt": "2026-12-26",
+   "hits": [
+    "LiSA – 紅蓮華",
+    "LiSA – 炎",
+    "milet – Anytime Anywhere",
+    "AiNA THE END – 革命道中"
+   ],
+   "kind": "festiwal",
+   "lineup": [
+    "LiSA",
+    "milet",
+    "AiNA THE END",
+    "SU-METAL (gość)",
+    "POTATO"
+   ],
+   "note": "Festiwal japońskiej muzyki; bilety w sprzedaży od 1.11.2026 (ThaiTicketMajor). O streamie brak informacji.",
+   "region": "TH",
+   "stops": [
+    {
+     "cc": "TH",
+     "city": "Bangkok",
+     "date": "2027-02-13",
+     "venue": "UOB LIVE, EMSPHERE"
+    }
+   ],
+   "tickets": "https://www.thaiticketmajor.com/concert/matsuri-27-japanese-music-experience-bangkok.html",
+   "tier": 3,
+   "title": "matsuri ’27: Japanese Music Experience Bangkok – LiSA, milet, AiNA THE END",
+   "url": "https://www.sonymusic.co.jp/artist/lisa/info/587695",
+   "id": "th-2027-02-matsuri-27-bangkok-lisa"
   },
   {
    "about": "Tajska edycja Anime Festival Asia z koncertami anisong.",
