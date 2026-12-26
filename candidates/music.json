@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T21:24:58Z",
- "about": "Premiery 2026-12-11..2027-01-24 artystów z watch.json, których nie ma w music.json",
- "count": 14,
+ "generated": "2026-12-26T20:16:17Z",
+ "about": "Premiery 2026-12-12..2027-01-25 artystów z watch.json, których nie ma w music.json",
+ "count": 9,
  "items": [
   {
    "watch": "ryo (supercell)",
@@ -13,66 +13,39 @@
    "source": "itunes"
   },
   {
-   "watch": "Parang",
-   "artist": "Saku & Parang",
-   "title": "Pure (Parang Remix) - Single",
-   "released": "2026-12-25",
+   "watch": "Vane Lily",
+   "artist": "Vane Lily",
+   "title": "A Crow's Trial (2026)",
+   "released": "2026-12-26",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/pure-parang-remix-single/6848088434?uo=4",
-   "source": "itunes"
+   "url": "https://musicbrainz.org/release-group/749f5cbb-9e40-4d08-8b9c-7cceebb28a42",
+   "source": "musicbrainz"
   },
   {
-   "watch": "アトラスサウンドチーム",
-   "artist": "佐々木詩織, アトラスサウンドチーム & ATLUS GAME MUSIC",
-   "title": "Snowflakes (Revival) [Soundtrack] - Single",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/snowflakes-revival-soundtrack-single/6842847082?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "市瀬るぽ",
-   "artist": "書店太郎, 市瀬るぽ feat. 巡音ルカ, 鏡音リン",
-   "title": "Scaret Chromatics",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://youtu.be/idjiI1ux6Z4",
+   "watch": "Vane Lily",
+   "artist": "LuvP feat. Synthesizer V AI Megpoid, DEX",
+   "title": "A Crow's Trial",
+   "released": "2026-12-26",
+   "kind": "cover",
+   "url": "https://youtu.be/pfH_JD8wTII",
    "source": "vocadb"
   },
   {
-   "watch": "いのうつはSA",
-   "artist": "湯煎白雪, いのうつはSA feat. ついなちゃん AI, 小春六花 AI",
-   "title": "ちょっと息とめて",
-   "released": "2026-12-25",
+   "watch": "さたぱんP",
+   "artist": "さたぱんP feat. 初音ミク",
+   "title": "脳筋算数道場",
+   "released": "2026-12-26",
    "kind": "singiel",
-   "url": "https://youtu.be/27Ta6OXIcdA",
+   "url": "https://youtu.be/N14D5JrFmg0",
    "source": "vocadb"
   },
   {
    "watch": "タケノコ少年",
-   "artist": "タケノコ少年 feat. 鏡音リン, 鏡音レン",
-   "title": "イエローモンスター",
-   "released": "2026-12-25",
+   "artist": "タケノコ少年 feat. 鏡音レン",
+   "title": "WANTED！！ ",
+   "released": "2026-12-26",
    "kind": "singiel",
-   "url": "https://youtu.be/kWfv8HdmHQE",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Wonderful★opportunity!",
-   "artist": "じーざすP, マイナスP, WONDERFUL★OPPORTUNITY! feat. 鏡音リン, 鏡音レン",
-   "title": "DOG or CAT?",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://youtu.be/aukoFVoMRDY",
-   "source": "vocadb"
-  },
-  {
-   "watch": "ぽて",
-   "artist": "ぽて feat. 鏡音リン",
-   "title": "わたしのピザトースト",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1086741",
+   "url": "https://youtu.be/_jR11uHK0q0",
    "source": "vocadb"
   },
   {
@@ -109,24 +82,6 @@
    "released": "2026-12-23",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/idol-blues-single/6849518047?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "BABYMETAL",
-   "artist": "BABYMETAL",
-   "title": "LEGEND - METAL FORTH",
-   "released": "2026-12-23",
-   "kind": "album",
-   "url": "https://musicbrainz.org/release-group/f91a4cc6-cb74-4734-adde-9d257ffb357a",
-   "source": "musicbrainz"
-  },
-  {
-   "watch": "kz",
-   "artist": "ULTRA SMASH, D.Jewelry, Ishikawa Nao, kz",
-   "title": "貧乏当たり前 - Single",
-   "released": "2026-12-14",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/%E8%B2%A7%E4%B9%8F%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D-single/6838213970?uo=4",
    "source": "itunes"
   }
  ]
