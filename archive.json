@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26T05:41:54Z",
+ "updated": "2026-12-27T05:41:49Z",
  "events": [
+  {
+   "id": "kr-2026-12-japanimation-ost-concert-seoul",
+   "artist": "Japanimation OST Concert 2026",
+   "title": "Koncert klasyczny z muzyką z japońskich animacji w Seulu",
+   "kind": "symfoniczny",
+   "region": "KR",
+   "tier": 2,
+   "dateStart": "2026-12-26",
+   "dateEnd": "2026-12-26",
+   "stops": [
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2026-12-26",
+     "venue": "Lotte Concert Hall"
+    }
+   ],
+   "url": "https://nol.yanolja.com/ticket/places/26000484/products/26015546"
+  },
   {
    "id": "jp-2026-12-hakui-koyori-1st-live-dream-spark",
    "artist": "Hakui Koyori",

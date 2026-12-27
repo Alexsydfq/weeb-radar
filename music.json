@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:41:54Z",
+ "updated": "2026-12-27T05:41:49Z",
  "songs": [
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
@@ -38,6 +38,18 @@
    "id": "chico-honeyworks-chase"
   },
   {
+   "about": "HARDCORE TANO*C to japońska wytwórnia J-core i hardcore.",
+   "artist": "HARDCORE TANO*C (różni artyści)",
+   "foundAt": "2026-12-27",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Zapowiedziana premiera: ósma część kompilacji MEGATON KICK.",
+   "title": "MEGATON KICK 8",
+   "url": "https://www.tano-c.net/release/tcplus-0066/",
+   "id": "hardcore-tanoc-megaton-kick-8"
+  },
+  {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
    "artist": "Key (VISUAL ARTS)",
    "foundAt": "2026-12-13",
@@ -74,6 +86,78 @@
    "id": "key-summer-pockets-illumina"
   },
   {
+   "about": "さたぱんP to producent Vocaloid.",
+   "artist": "さたぱんP feat. 初音ミク",
+   "foundAt": "2026-12-27",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Żartobliwy kawałek z Hatsune Miku o „siłowej” matematyce.",
+   "title": "脳筋算数道場",
+   "url": "https://youtu.be/N14D5JrFmg0",
+   "id": "satapanp-noukin-sansuu-doujou"
+  },
+  {
+   "about": "VTuberka z 1. generacji hololive.",
+   "artist": "白上フブキ (Shirakami Fubuki)",
+   "foundAt": "2026-12-27",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Cover piosenki „ブラフマン”.",
+   "title": "ブラフマン (cover)",
+   "url": "https://www.youtube.com/watch?v=9oLBcswTYVE",
+   "id": "shirakami-fubuki-brahman"
+  },
+  {
+   "about": "VTuberka z 1. generacji hololive.",
+   "artist": "白上フブキ (Shirakami Fubuki)",
+   "foundAt": "2026-12-27",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Cover zaśpiewany w wersji „czarnej” Fubuki.",
+   "title": "未完成婚姻論 (黒上フブキ Ver.) (cover)",
+   "url": "https://www.youtube.com/watch?v=HUWNDEPGJpk",
+   "id": "shirakami-fubuki-mikansei-koninron"
+  },
+  {
+   "about": "タケノコ少年 to producent Vocaloid.",
+   "artist": "タケノコ少年 feat. 鏡音レン",
+   "foundAt": "2026-12-27",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Nowy utwór z Kagamine Lenem.",
+   "title": "WANTED！！",
+   "url": "https://youtu.be/_jR11uHK0q0",
+   "id": "takenoko-shounen-wanted"
+  },
+  {
+   "about": "Vane Lily to twórczyni muzyki na syntezatorach śpiewu.",
+   "artist": "Vane Lily",
+   "foundAt": "2026-12-27",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Nowa wersja utworu „A Crow's Trial” z 2026 roku.",
+   "title": "A Crow's Trial (2026)",
+   "url": "https://musicbrainz.org/release-group/749f5cbb-9e40-4d08-8b9c-7cceebb28a42",
+   "id": "vane-lily-a-crows-trial-2026"
+  },
+  {
+   "about": "aran to producent J-core z wytwórni HARDCORE TANO*C.",
+   "artist": "aran",
+   "foundAt": "2026-12-27",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowe wydawnictwo TANO*C (TCDR-0437).",
+   "title": "Scaredy Cat",
+   "url": "https://www.tano-c.net/release/tcdr-0437/",
+   "id": "aran-scaredy-cat"
+  },
+  {
    "about": "ATLUS Sound Team to kompozytorzy muzyki z gier Atlusa, m.in. serii Persona.",
    "artist": "佐々木詩織 & アトラスサウンドチーム",
    "foundAt": "2026-12-26",
@@ -84,6 +168,18 @@
    "title": "Snowflakes (Revival)",
    "url": "https://music.apple.com/jp/album/snowflakes-revival-soundtrack-single/6842847082?uo=4",
    "id": "atlus-sound-team-snowflakes-revival"
+  },
+  {
+   "about": "Pięć VTuberek z „zerowej” generacji hololive.",
+   "artist": "hololive 0期生 (Sora, Roboco, Suisei, Miko, AZKi)",
+   "foundAt": "2026-12-27",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Pierwsza wspólna oryginalna piosenka, premiera na świątecznym lajwie 3D; wydanie cyfrowe nie jest potwierdzone.",
+   "title": "Merry Go Home",
+   "url": "https://holoindex.com/en/lives/hololive-gen0-3d-live-merry-go-home",
+   "id": "hololive-gen0-merry-go-home"
   },
   {
    "about": "市瀬るぽ to producent vocaloidowy.",
@@ -108,6 +204,18 @@
    "title": "ちょっと息とめて",
    "url": "https://youtu.be/27Ta6OXIcdA",
    "id": "inoutsuha-sa-chotto-iki-tomete"
+  },
+  {
+   "about": "Japońska seiyuu i piosenkarka.",
+   "artist": "西尾夕香 (Nishio Yuka)",
+   "foundAt": "2026-12-27",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-25",
+   "songAbout": "Cyfrowy singiel z teledyskiem.",
+   "title": "Noisy Signal Operation",
+   "url": "https://www.lisani.jp/0000325116/",
+   "id": "nishio-yuuka-noisy-signal-operation"
   },
   {
    "about": "Tokijski zespół znany m.in. z endingu „DOGLAND” do anime „Chainsaw Man”.",
@@ -444,6 +552,30 @@
    "title": "たいくつ♡ロマンティカ feat.ニア・リストン",
    "url": "https://www.hmv.co.jp/news/article/260911145/",
    "id": "tsunomaki-watame-taikutsu-romantica"
+  },
+  {
+   "about": "VTuberka z 4. generacji hololive, znana z mocnego wokalu.",
+   "artist": "角巻わため (Tsunomaki Watame)",
+   "foundAt": "2026-12-27",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-23",
+   "songAbout": "Oryginalna piosenka wydana równolegle z „リスポーン!!”.",
+   "title": "WAYWARD",
+   "url": "https://www.youtube.com/watch?v=KoNY_0Dpey4",
+   "id": "tsunomaki-watame-wayward"
+  },
+  {
+   "about": "VTuberka z hololive, członkini holoX.",
+   "artist": "博衣こより (Hakui Koyori)",
+   "foundAt": "2026-12-27",
+   "kind": "MV",
+   "pick": false,
+   "released": "2026-12-22",
+   "songAbout": "Nowa oryginalna piosenka z MV.",
+   "title": "VOICE",
+   "url": "https://www.youtube.com/watch?v=UsENQU490vs",
+   "id": "hakui-koyori-voice"
   },
   {
    "about": "VTuberka hololive, członkini grupy ReGLOSS.",
@@ -840,6 +972,18 @@
    "title": "6mg (feat. Young B)",
    "url": "https://music.apple.com/jp/album/6mg-feat-young-b-single/6845846700?uo=4",
    "id": "jin-6mg-feat-young-b"
+  },
+  {
+   "about": "Laur to producent hardcore i muzyki do gier rytmicznych, wydający w TANO*C.",
+   "artist": "Laur",
+   "foundAt": "2026-12-27",
+   "kind": "album",
+   "pick": false,
+   "released": "2026-12-17",
+   "songAbout": "Nowe wydawnictwo TANO*C (TCDR-0435).",
+   "title": "Legendary Dominion",
+   "url": "https://www.tano-c.net/release/tcdr-0435/",
+   "id": "laur-legendary-dominion"
   },
   {
    "about": "luna to artystka elektroniczna wydająca serię singli w klimacie pop i dance.",
