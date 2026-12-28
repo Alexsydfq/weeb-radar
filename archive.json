@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T05:41:49Z",
+ "updated": "2026-12-28T05:42:01Z",
  "events": [
+  {
+   "id": "jp-2026-12-holospa-2nd-mogra",
+   "artist": "holoLis SUPER PARTY 2nd Anniversary (MOGRA)",
+   "title": "Fanowska impreza DJ-ska z muzyką hololive, goście: Poplica i Honda Yuki (EverNest)",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-27",
+   "dateEnd": "2026-12-27",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2026-12-27",
+     "venue": "MOGRA"
+    }
+   ],
+   "lineup": [
+    "Honda Yuki (EverNest)",
+    "Poplica",
+    "DJ EN34世",
+    "G!mm!C",
+    "Kr@U",
+    "Gren",
+    "SMAAAASH!!",
+    "Sū-san",
+    "Rei"
+   ],
+   "url": "https://club-mogra.jp/2026/12/27/10735/"
+  },
   {
    "id": "kr-2026-12-japanimation-ost-concert-seoul",
    "artist": "Japanimation OST Concert 2026",
@@ -637,6 +667,42 @@
     }
    ],
    "url": "https://www.eventimapollo.com/events/resident-evil"
+  },
+  {
+   "id": "kr-2026-11-love-live-15th-seoul-fan-events",
+   "artist": "Love Live! 15th Anniversary Seoul – fan eventy seiyuu (Nitta Emi, Saito Shuka, Pile)",
+   "title": "Fan eventy w Seulu przy wystawie Love Live! Series 15th Anniversary",
+   "kind": "koncert",
+   "region": "KR",
+   "tier": 2,
+   "dateStart": "2026-11-28",
+   "dateEnd": "2026-12-27",
+   "stops": [
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2026-11-28",
+     "venue": "Eobeu Studio, Seongsu-dong"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2026-12-05",
+     "venue": "Eobeu Studio, Seongsu-dong"
+    },
+    {
+     "cc": "KR",
+     "city": "Seul",
+     "date": "2026-12-26",
+     "venue": "Eobeu Studio, Seongsu-dong"
+    }
+   ],
+   "lineup": [
+    "Nitta Emi (28–29.11)",
+    "Saito Shuka (5–6.12)",
+    "Pile (26–27.12)"
+   ],
+   "url": "https://sports.khan.co.kr/en/article/202610221111007"
   },
   {
    "id": "2026-11-hololive-meet-super-karaoke-party-dreamhack-stockholm",

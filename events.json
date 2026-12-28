@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:41:49Z",
+ "updated": "2026-12-28T05:42:01Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -494,13 +494,13 @@
   {
    "about": "Irlandzki zespół noise-rockowy i post-punkowy z Dublina, dawniej występujący jako Girl Band. Trasa towarzyszy nowemu albumowi „Pugnello”.",
    "artist": "Gilla Band",
-   "changeNote": "Doszedł Edinburgh Psych Fest 5.09.2027",
+   "changeNote": "Warszawa: support Makeshift Art Bar, bilety od 106,90 zł",
    "dateEnd": "2027-09-05",
    "dateStart": "2026-10-07",
    "facts": [
     {
      "k": "Warszawa 30.01.2027",
-     "v": "Hydrozagadka, ul. 11 Listopada 22, start 20:00; bilety przez Ticketmaster, ceny nie udało się potwierdzić"
+     "v": "Hydrozagadka, start 20:00; support Makeshift Art Bar; bilety od 106,90 zł (eBilet, z opłatami)"
     },
     {
      "k": "Berlin 29.01.2027",
@@ -508,7 +508,7 @@
     },
     {
      "k": "Supporty",
-     "v": "Berlin: Makeshift Art Bar; Dublin: SILVERWINGKILLER; na trasie także Annie-Claude Deschênes i Tournament (bez przypisania do miast)"
+     "v": "Warszawa i Berlin: Makeshift Art Bar; Dublin: SILVERWINGKILLER; na trasie także Annie-Claude Deschênes i Tournament"
     }
    ],
    "foundAt": "2026-10-04",
@@ -528,6 +528,21 @@
     "SILVERWINGKILLER"
    ],
    "note": "Warszawa 30.01.2027 w Hydrozagadce (start 20:00, bilety przez Ticketmaster). W regionie także Hamburg 26.01, Berlin 29.01 (SO36), Praga 31.01 (Subzero) i Wiedeń 3.02 (Fluc Wanne); Słowacji na trasie nie ma. Pełną listę podaje Songkick; JamBase pokazuje tylko jej część i dla Dublina błędnie 22.02 (link biletowy wskazuje 27.02). Nazwy trasy ani cen źródła nie podają; supporty wymienione są zbiorczo, bez przypisania do miast.",
+   "setlist": [
+    "The Angelus",
+    "Post Ryan",
+    "Alogia",
+    "Lawman",
+    "Going Norway",
+    "Bin Liner Fashion",
+    "Giraffe",
+    "Three Hands Clapping",
+    "At the Gallop",
+    "Shoulderblades",
+    "Placeholder",
+    "Backwash"
+   ],
+   "setlistFrom": "Chicago, Bottom Lounge, 23.10.2026 (setlist.fm; pierwsze 12 utworów)",
    "stops": [
     {
      "cc": "UK",
@@ -713,7 +728,7 @@
    "tickets": "https://www.ticketmaster.pl/event/gilla-band-bilety/1691255868",
    "tier": 3,
    "title": "Europa i Wielka Brytania 2027 (album „Pugnello”) + Salford i Londyn w październiku 2026",
-   "updatedAt": "2026-12-06",
+   "updatedAt": "2026-12-28",
    "url": "https://www.songkick.com/artists/10184465/calendar",
    "id": "2026-10-gilla-band-europe"
   },
@@ -3005,6 +3020,7 @@
   {
    "about": "Koncert niemieckich twórców anime-rapu (utwory o postaciach i seriach anime) z gośćmi z niemieckiego dubbingu. Scena znana głównie z YouTube i konwentów w DACH.",
    "artist": "Anime Rap Revolution Vol. I",
+   "changeNote": "Oficjalne afterparty 16.01 od 23:00 (osobny bilet)",
    "dateEnd": "2027-01-16",
    "dateStart": "2027-01-16",
    "facts": [
@@ -3019,10 +3035,20 @@
     {
      "k": "Wiek",
      "v": "od 8 lat"
+    },
+    {
+     "k": "Afterparty",
+     "v": "Anime Night Hangover, 16.01 od 23:00, Kesselhaus; osobny bilet 21,69 € + opłaty"
     }
    ],
    "foundAt": "2026-10-09",
-   "hits": [],
+   "hits": [
+    "OPFuture i goście – Uchiha Cypher",
+    "OPFuture i goście – Hashira Cypher",
+    "Anbu Monastir & Momoku – Anime Rizz",
+    "Anbu Monastir x Animetrix – Mein Freund Kurama",
+    "Anbu Monastir x Momoku – Nezuko Chan"
+   ],
    "kind": "koncert",
    "lineup": [
     "Anbu Monastir",
@@ -3043,6 +3069,7 @@
    "tickets": "https://www.eventim.de/eventseries/anime-rap-revolution-vol-i-4063900/",
    "tier": 2,
    "title": "Anime-rapowy koncert w Berlinie: Anbu Monastir, Animetrix, Momoku, Onican & Amelia + niemieccy seiyuu",
+   "updatedAt": "2026-12-28",
    "url": "https://www.regioactive.de/konzert/anime-rap-revolution-vol-i-prenzlauer-berg-events-in-der-kulturbrauerei-2027-01-16-tickets-lFGfKMXLcz",
    "id": "2027-01-anime-rap-revolution-vol-1-berlin"
   },
@@ -3237,6 +3264,94 @@
    "updatedAt": "2026-12-08",
    "url": "https://desucon.fi/frostbite2027/",
    "id": "2027-01-desucon-frostbite"
+  },
+  {
+   "about": "Kameralny kwartet (fortepian, śpiew, skrzypce, wiolonczela) grający muzykę Joe Hisaishiego z filmów Hayao Miyazakiego.",
+   "artist": "Les plus belles musiques des films de Miyazaki (Grissini Project) 2027",
+   "dateEnd": "2027-03-26",
+   "dateStart": "2027-01-14",
+   "foundAt": "2026-12-28",
+   "hits": [
+    "Merry-Go-Round of Life",
+    "One Summer's Day",
+    "My Neighbor Totoro",
+    "Princess Mononoke"
+   ],
+   "kind": "symfoniczny",
+   "note": "Daty zebrane z kilku serwisów; lista może być niepełna.",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-01-14",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-01-15",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Nantes",
+     "date": "2027-01-16",
+     "venue": "Cité des Congrès"
+    },
+    {
+     "cc": "FR",
+     "city": "Bordeaux",
+     "date": "2027-01-19",
+     "venue": "Théâtre Fémina"
+    },
+    {
+     "cc": "FR",
+     "city": "Lille",
+     "date": "2027-01-23",
+     "venue": "Le Splendid"
+    },
+    {
+     "cc": "FR",
+     "city": "Tuluza",
+     "date": "2027-01-26",
+     "venue": "Auditorium Saint-Pierre-des-Cuisines"
+    },
+    {
+     "cc": "FR",
+     "city": "Lyon",
+     "date": "2027-01-27",
+     "venue": "Salle Molière"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-01-29",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Montpellier",
+     "date": "2027-03-21",
+     "venue": "Corum, Salle Pasteur"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-03-23",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Lyon",
+     "date": "2027-03-26",
+     "venue": "Salle Molière"
+    }
+   ],
+   "tickets": "https://www.fnacspectacles.com/artist/grissini-project/",
+   "tier": 2,
+   "title": "Muzyka z filmów Studia Ghibli, trasa po Francji",
+   "url": "https://www.jds.fr/lyon/spectacles/cinema/les-plus-belles-musiques-des-films-de-miyazaki-grissini-project-1496693_A",
+   "id": "2027-01-grissini-miyazaki-france"
   },
   {
    "about": "Konwent mangi i anime organizowany przez Opolski Klub Fantastyki Fenix.",
@@ -3469,6 +3584,49 @@
    "id": "2027-01-metaphor-refantazio-orchestra-concert"
   },
   {
+   "about": "Mały zespół grający muzykę z filmów Ghibli i z anime.",
+   "artist": "Miyazaki Dreams / Le Voyage de Chihiro (Simple Music Ensemble World)",
+   "dateEnd": "2027-02-20",
+   "dateStart": "2027-01-23",
+   "facts": [
+    {
+     "k": "23.01",
+     "v": "program ze Spirited Away"
+    },
+    {
+     "k": "20.02",
+     "v": "Miyazaki Dreams, też Sailor Moon i Evangelion"
+    }
+   ],
+   "foundAt": "2026-12-28",
+   "hits": [
+    "One Summer's Day",
+    "Merry-Go-Round of Life",
+    "A Cruel Angel's Thesis"
+   ],
+   "kind": "symfoniczny",
+   "note": "Data pierwszego koncertu do sprawdzenia: źródła podają 23.01 albo 30.01.",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-01-23",
+     "venue": "Conservatoire Rachmaninoff"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-02-20",
+     "venue": "Conservatoire Rachmaninoff"
+    }
+   ],
+   "tickets": "https://www.fnacspectacles.com/eventseries/miyazaki-dreams-4124467/",
+   "tier": 2,
+   "title": "Kameralne koncerty z muzyką Ghibli i anime w Paryżu",
+   "url": "https://75.agendaculturel.fr/concert/miyazaki-dreams-1.html",
+   "id": "2027-01-miyazaki-dreams-paris"
+  },
+  {
    "about": "Węgierski konwent popkultury i anime w Budapeszcie, organizowany kilka razy w roku.",
    "artist": "MondoCon Winter 2027",
    "changeNote": "Ceny biletów: 5000 HUF do 11.12",
@@ -3502,6 +3660,79 @@
    "updatedAt": "2026-12-08",
    "url": "https://www.mondocon.hu/",
    "id": "2027-01-mondocon-winter-budapeszt"
+  },
+  {
+   "about": "Kameralny fortepianowy koncert z motywami z gier wideo przy świecach.",
+   "artist": "Koncert fortepianowy przy świecach: Muzyka z gier",
+   "dateEnd": "2027-01-31",
+   "dateStart": "2027-01-24",
+   "facts": [
+    {
+     "k": "Godzina",
+     "v": "20:00"
+    },
+    {
+     "k": "Forma",
+     "v": "fortepian przy świecach"
+    }
+   ],
+   "foundAt": "2026-12-28",
+   "kind": "symfoniczny",
+   "note": "Programu nie opublikowano w źródle, więc nie wiadomo, czy są w nim japońskie gry.",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-01-24",
+     "venue": "Pałac Staszica"
+    },
+    {
+     "cc": "PL",
+     "city": "Poznań",
+     "date": "2027-01-31",
+     "venue": "Sala Lubrańskiego (Collegium Minus)"
+    }
+   ],
+   "tier": 1,
+   "title": "Candle Live Music w Warszawie i Poznaniu",
+   "url": "https://www.ebilet.pl/klasyka/muzyka-filmowa/koncert-fortepianowy-muzyka-z-gier",
+   "id": "2027-01-muzyka-z-gier-przy-swiecach"
+  },
+  {
+   "about": "Muzyka Joe Hisaishiego z filmów Studia Ghibli.",
+   "artist": "Les Rêves de Hayao Miyazaki (Mystery Ensemble)",
+   "dateEnd": "2027-01-28",
+   "dateStart": "2027-01-28",
+   "facts": [
+    {
+     "k": "Godzina",
+     "v": "19:30"
+    },
+    {
+     "k": "Ceny",
+     "v": "29–50 CHF"
+    }
+   ],
+   "foundAt": "2026-12-28",
+   "hits": [
+    "My Neighbor Totoro",
+    "One Summer's Day",
+    "Merry-Go-Round of Life"
+   ],
+   "kind": "symfoniczny",
+   "note": "Mały koncert kameralny.",
+   "stops": [
+    {
+     "cc": "CH",
+     "city": "Genewa",
+     "date": "2027-01-28",
+     "venue": "Salle Centrale de la Madeleine"
+    }
+   ],
+   "tier": 2,
+   "title": "Kameralny koncert muzyki Ghibli w Genewie",
+   "url": "https://www.geneve.com/de/veranstaltungen-1/les-reves-de-hayao-miyazaki-par-mystery-ensemble",
+   "id": "2027-01-reves-de-miyazaki-geneve"
   },
   {
    "about": "Japoński zespół grający mieszankę metalu, punku i reggae. Światową sławę dał mu „The Rumbling”, opening finałowego sezonu Attack on Titan.",
@@ -4138,6 +4369,27 @@
    "id": "2027-02-kenshi-yonezu-ghost-europe"
   },
   {
+   "about": "Łódzkie wydarzenie łączące występy idolowe z konwentem.",
+   "artist": "Majilove 2027",
+   "dateEnd": "2027-02-13",
+   "dateStart": "2027-02-13",
+   "foundAt": "2026-12-28",
+   "kind": "konwent",
+   "note": "Wykonawców jeszcze nie ogłoszono.",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Łódź",
+     "date": "2027-02-13",
+     "venue": "Akademia Techników Medycznych, ul. Żubardzka 26"
+    }
+   ],
+   "tier": 1,
+   "title": "Wydarzenie idolowe połączone z konwentem w Łodzi",
+   "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2353-majilove-2027",
+   "id": "2027-02-majilove-lodz"
+  },
+  {
    "about": "Włoski zespół rockowy, zwycięzca Eurowizji 2021 i Sanremo 2021, znany z globalnych hitów.",
    "artist": "Måneskin",
    "dateEnd": "2027-02-20",
@@ -4577,6 +4829,64 @@
    "id": "2027-03-despairsray-europe"
   },
   {
+   "about": "Czteroosobowy zespół z Kolonii grający muzykę z gier; program to utwory Kojiego Kondo z Majora's Mask.",
+   "artist": "Endgegner – Before the Moon Falls 2027",
+   "dateEnd": "2027-04-04",
+   "dateStart": "2027-03-18",
+   "foundAt": "2026-12-28",
+   "hits": [
+    "Termina Field",
+    "Clock Town",
+    "Deku Palace",
+    "Astral Observatory"
+   ],
+   "kind": "trasa",
+   "note": "Nieoficjalny koncert zespołu coverującego muzykę z gry Nintendo.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Norymberga",
+     "date": "2027-03-18",
+     "venue": "Orpheum"
+    },
+    {
+     "cc": "DE",
+     "city": "Karlsruhe",
+     "date": "2027-03-19",
+     "venue": "P8"
+    },
+    {
+     "cc": "DE",
+     "city": "Bochum",
+     "date": "2027-03-24",
+     "venue": "Bahnhof Langendreer"
+    },
+    {
+     "cc": "DE",
+     "city": "Hamburg",
+     "date": "2027-04-01",
+     "venue": "Stellwerk"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-04-02",
+     "venue": "Kulturhaus Spandau"
+    },
+    {
+     "cc": "DE",
+     "city": "Kolonia",
+     "date": "2027-04-04",
+     "venue": "artheater"
+    }
+   ],
+   "tickets": "https://www.regioactive.de/konzert/before-the-moon-falls-a-live-game-music-concert-nuernberg-orpheum-2027-03-18-7lXhPSNr1y",
+   "tier": 2,
+   "title": "Muzyka z The Legend of Zelda: Majora's Mask na żywo",
+   "url": "https://www.eventbrite.com/e/1991051387297/",
+   "id": "2027-03-endgegner-majoras-mask-germany"
+  },
+  {
    "about": "Japoński zespół visual kei grający symfoniczny power metal, założony w 2013 r. przez muzyków Versailles, z gitarzystami Hizakim i Teru na czele. Wirtuozerskie gitary, orkiestrowe aranżacje i barokowa estetyka.",
    "artist": "Jupiter",
    "changeNote": "Doszła data w Polsce: Warszawa, VooDoo Club, 11.04.2027 (55 €, VIP 95 €); w Monachium VIP wyprzedany",
@@ -4834,8 +5144,27 @@
   {
    "about": "Symphony on Titan to orkiestrowy koncert Grissini Project z muzyką z anime Attack on Titan (Shingeki no Kyojin), autorstwa m.in. Hiroyuki Sawano.",
    "artist": "Symphony on Titan (Grissini Project) 2027",
-   "dateEnd": "2027-03-23",
-   "dateStart": "2027-03-22",
+   "changeNote": "Zamiast samego Paryża pełna trasa po Francji (od 16.01)",
+   "dateEnd": "2027-03-26",
+   "dateStart": "2027-01-16",
+   "facts": [
+    {
+     "k": "Organizator",
+     "v": "Grissini Project"
+    },
+    {
+     "k": "Muzyka",
+     "v": "„Attack on Titan”, m.in. Hiroyuki Sawano"
+    },
+    {
+     "k": "Paryż",
+     "v": "Salle Cortot, 22–23.03, 19:00 i 21:00"
+    },
+    {
+     "k": "Bilety (Paryż)",
+     "v": "41–46 €"
+    }
+   ],
    "foundAt": "2026-11-18",
    "hits": [
     "Attack on Titan – Guren no Yumiya",
@@ -4844,22 +5173,85 @@
     "Attack on Titan – Apple Seed"
    ],
    "kind": "symfoniczny",
-   "note": "Termin 22–23.03.2027 z agendy kulturalnej Paryża; miejsce nie potwierdzone. Seria grana też w Polsce (eBilet: ICE Kraków, bez daty na stronie).",
+   "lineup": [
+    "Romain Vaudé (fortepian)",
+    "Maja Samuelsson (śpiew)",
+    "Florestan Raes (skrzypce)",
+    "Clara Germont (wiolonczela)"
+   ],
+   "note": "11 koncertów we Francji (lista z agregatora InfoConcert).",
    "stops": [
     {
      "cc": "FR",
-     "city": "Paryż",
-     "date": "2027-03-22"
+     "city": "Nantes",
+     "date": "2027-01-16",
+     "venue": "Cité des Congrès"
+    },
+    {
+     "cc": "FR",
+     "city": "Rennes",
+     "date": "2027-01-17",
+     "venue": "Couvent des Jacobins"
+    },
+    {
+     "cc": "FR",
+     "city": "Lille",
+     "date": "2027-01-23",
+     "venue": "Le Splendid"
+    },
+    {
+     "cc": "FR",
+     "city": "Tuluza",
+     "date": "2027-01-26",
+     "venue": "Auditorium Saint-Pierre-des-Cuisines"
+    },
+    {
+     "cc": "FR",
+     "city": "Lyon",
+     "date": "2027-01-27",
+     "venue": "Salle Molière"
+    },
+    {
+     "cc": "FR",
+     "city": "Albert",
+     "date": "2027-01-30",
+     "venue": "Théâtre du Jeu de Paume"
+    },
+    {
+     "cc": "FR",
+     "city": "Dijon",
+     "date": "2027-02-01",
+     "venue": "Théâtre des Feuillants"
+    },
+    {
+     "cc": "FR",
+     "city": "Montpellier",
+     "date": "2027-03-21",
+     "venue": "Corum, Salle Pasteur"
     },
     {
      "cc": "FR",
      "city": "Paryż",
-     "date": "2027-03-23"
+     "date": "2027-03-22",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-03-23",
+     "venue": "Salle Cortot"
+    },
+    {
+     "cc": "FR",
+     "city": "Lyon",
+     "date": "2027-03-26",
+     "venue": "Salle Molière"
     }
    ],
    "tier": 2,
-   "title": "Koncert symfoniczny z muzyką z Attack on Titan, Paryż",
-   "url": "https://75.agendaculturel.fr/concert/symphony-on-titan-1.html",
+   "title": "Muzyka z Attack on Titan, trasa po Francji",
+   "updatedAt": "2026-12-28",
+   "url": "https://www.infoconcert.com/artiste/symphony-on-titan-grissini-project-234337/dates-du-spectacle",
    "id": "2027-03-symphony-on-titan-paris"
   },
   {
@@ -6099,6 +6491,52 @@
    "id": "2027-06-download-festival-hanabie-pierce-the-veil"
   },
   {
+   "about": "Nowy festiwal J-rocka i visual kei organizowany przez Kinetic Vibe. Gwiazdą jest GACKT, znany też jako głos vocaloida Gackpoid.",
+   "artist": "Festival Asia To Europe (FATE ∞) 2027",
+   "dateEnd": "2027-06-26",
+   "dateStart": "2027-06-26",
+   "facts": [
+    {
+     "k": "Bilety",
+     "v": "TicketOne, ceny idą w górę od 1.01.2027"
+    },
+    {
+     "k": "Organizator",
+     "v": "Kinetic Vibe, w ramach Rock in Roma"
+    }
+   ],
+   "foundAt": "2026-12-28",
+   "hits": [
+    "GACKT – Vanilla",
+    "GACKT – REDEMPTION",
+    "coldrain – The Revelation",
+    "coldrain – Final Destination"
+   ],
+   "kind": "festiwal",
+   "lineup": [
+    "GACKT (YELLOW FRIED CHICKENz)",
+    "KAMIJO",
+    "Kaya",
+    "coldrain",
+    "DAMNED",
+    "ASH DA HERO"
+   ],
+   "note": "Festiwal azjatyckiego rocka w ramach Rock in Roma; ogłoszono pierwsze 6 japońskich zespołów, skład ma rosnąć.",
+   "stops": [
+    {
+     "cc": "IT",
+     "city": "Rzym",
+     "date": "2027-06-26",
+     "venue": "Ippodromo delle Capannelle"
+    }
+   ],
+   "tickets": "https://www.ticketone.it/en/event/gackt-fate-festival-ippodromo-le-capannelle-22303749/",
+   "tier": 1,
+   "title": "Pierwsza edycja: GACKT, KAMIJO, Kaya, coldrain, DAMNED, ASH DA HERO (Rzym)",
+   "url": "https://avo-magazine.com/en/2026/12/festival-asia-to-europe-fate-%e2%88%9e-revealed-first-six-acts-for-first-edition/",
+   "id": "2027-06-fate-festival-rome"
+  },
+  {
    "about": "Japoński wokalista i pianista J-popu z Okayamy, który zaczynał od coverów na YouTube; globalny viral zrobiło „Shinunoga E-Wa”.",
    "artist": "Fujii Kaze",
    "dateEnd": "2027-08-31",
@@ -7027,7 +7465,7 @@
   {
    "about": "Jeden z najstarszych niemieckich konwentów anime, z koncertami japońskich artystów w głównej sali Rosengarten w Mannheimie. Największą gwiazdą muzyczną edycji 2027 jest Hironobu Kageyama, głos „CHA-LA HEAD-CHA-LA” z Dragon Ball Z; obok niego Eir Aoi (Sword Art Online) i Little Glee Monster (My Hero Academia, Boruto).",
    "artist": "AnimagiC 2027",
-   "changeNote": "Nowi w line-upie: MADKID",
+   "changeNote": "Nowi w line-upie: ReoNa, TrySail, Who-ya Extended; SACRA MUSIC FES. w sobotę 31.07",
    "dateEnd": "2027-08-01",
    "dateStart": "2027-07-30",
    "facts": [
@@ -7046,18 +7484,25 @@
     {
      "k": "Night of Cosplay",
      "v": "sobota 20:30–2:30, 18+, osobny bilet; tylko 171 miejsc"
+    },
+    {
+     "k": "SACRA MUSIC FES.",
+     "v": "sobota 31.07, Mozartsaal; wykonawcy wkrótce"
     }
    ],
    "foundAt": "2026-10-02",
    "hits": [
+    "ReoNa – ANIMA",
+    "ReoNa – forget-me-not",
     "Hironobu Kageyama – CHA-LA HEAD-CHA-LA",
     "Hironobu Kageyama – Saint Shinwa ~Soldier Dream~",
-    "Eir Aoi – IGNITE",
-    "Little Glee Monster – Dakara, Hitori ja nai",
-    "SHIHORI – Holy Steel"
+    "Eir Aoi – IGNITE"
    ],
    "kind": "konwent",
    "lineup": [
+    "ReoNa",
+    "TrySail",
+    "Who-ya Extended",
     "Hironobu Kageyama",
     "Little Glee Monster",
     "Eir Aoi",
@@ -7067,7 +7512,7 @@
     "VIDEOGAMES live in concert",
     "Taiko Heidelberg"
    ],
-   "note": "Ogłoszeni muzycznie: Hironobu Kageyama (50-lecie kariery), Little Glee Monster (pierwszy raz w Europie w sześcioosobowym składzie), Eir Aoi (dwa koncerty), SHIHORI, a także VIDEOGAMES live in concert i Taiko Heidelberg. Organizator zapowiada kolejnych gości.",
+   "note": "Ogłoszeni muzycznie m.in. ReoNa, TrySail, Who-ya Extended, Eir Aoi, Hironobu Kageyama, Little Glee Monster, MADKID, Maki Otsuki i SHIHORI. Organizator zapowiada kolejnych.",
    "stops": [
     {
      "cc": "DE",
@@ -7078,9 +7523,31 @@
    ],
    "tier": 3,
    "title": "SHOWTIME",
-   "updatedAt": "2026-12-10",
+   "updatedAt": "2026-12-28",
    "url": "https://animagic.de/",
    "id": "2027-07-animagic"
+  },
+  {
+   "about": "Duży warszawski konwent mangi, anime i kultury japońskiej.",
+   "artist": "Animatsuri 2027",
+   "dateEnd": "2027-07-18",
+   "dateStart": "2027-07-16",
+   "foundAt": "2026-12-28",
+   "kind": "konwent",
+   "note": "Termin z kalendarza Konwentów Południowych; gości muzycznych jeszcze nie ogłoszono.",
+   "stops": [
+    {
+     "cc": "PL",
+     "city": "Warszawa",
+     "date": "2027-07-16",
+     "venue": "EXPO XXI, ul. Prądzyńskiego 12/14"
+    }
+   ],
+   "tickets": "https://festiwal.animatsuri.pl/bilety/",
+   "tier": 3,
+   "title": "Warszawski Festiwal Kultury Japońskiej",
+   "url": "https://konwenty-poludniowe.pl/konwenty/kalendarz/2311-animatsuri-2027",
+   "id": "2027-07-animatsuri"
   },
   {
    "about": "Konwent anime w Poczdamie-Babelsbergu. Największą gwiazdą muzyczną edycji jest nano, wokalistka znana z openingów Aldnoah.Zero i Senki Zesshō Symphogear, w koncercie jubileuszowym z zespołem.",
@@ -7544,8 +8011,27 @@
   {
    "about": "Hiszpański festiwal rocka i metalu nad morzem. Broken By The Scream to japońskie idol-metalowe wokalistki łączące growl i czysty śpiew.",
    "artist": "Rock Imperium Festival 2027",
+   "changeNote": "Jest podział na dni: Broken By The Scream gra 3.07; festiwal trwa 1–4.07",
    "dateEnd": "2027-07-04",
    "dateStart": "2027-07-01",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "1–4.07.2027 (4 dni), Parque El Batel, Cartagena"
+    },
+    {
+     "k": "Broken By The Scream",
+     "v": "sobota 3.07"
+    },
+    {
+     "k": "Headlinerzy",
+     "v": "czw. Marilyn Manson, pt. Evanescence, sob. Bruce Dickinson, niedz. Helloween"
+    },
+    {
+     "k": "Karnety",
+     "v": "kupione przed rozszerzeniem ważne na wszystkie 4 dni"
+    }
+   ],
    "foundAt": "2026-12-06",
    "hits": [
     "Broken By The Scream – 花鏑 (Hanakabura)",
@@ -7556,13 +8042,42 @@
    "kind": "festiwal",
    "lineup": [
     "Broken By The Scream",
+    "Marilyn Manson",
+    "Evanescence",
+    "Bruce Dickinson",
     "Helloween",
+    "Accept",
+    "Edguy",
     "Children of Bodom",
+    "Motionless in White",
+    "Paradise Lost",
+    "Alcest",
+    "Igorrr",
+    "Overkill",
     "Mayhem",
     "Venom",
-    "Erik Grönwall"
+    "I Am Morbid",
+    "Calva Louise",
+    "Metal Church",
+    "Gwar",
+    "Orbita Kadaver",
+    "Fear Factory",
+    "Erik Grönwall",
+    "British Lion",
+    "Steve 'n' Seagulls",
+    "Scar Symmetry",
+    "Tierra Santa",
+    "Lord of the Lost",
+    "Sôber",
+    "Killus",
+    "Myrath",
+    "Cryptopsy",
+    "Celtian",
+    "Ignea",
+    "Lex Lüger",
+    "Eleine"
    ],
-   "note": "Udział Broken By The Scream podaje na razie tylko Songkick (daty 1–4.07); zapowiedź pierwszych zespołów mówi o 2–4.07 i ich nie wymienia. Dzień występu nieznany.",
+   "note": "Festiwal trwa 4 dni; Broken By The Scream gra w sobotę 3.07.",
    "stops": [
     {
      "cc": "ES",
@@ -7574,7 +8089,8 @@
    "tickets": "https://www.rockimperiumfestival.es/en/tickets",
    "tier": 3,
    "title": "Festiwal metalowy w Cartagenie z Broken By The Scream",
-   "url": "https://www.songkick.com/festivals/3373532-rock-imperium/id/43322970-rock-imperium-festival-2027",
+   "updatedAt": "2026-12-28",
+   "url": "https://www.lahiguera.net/musicalia/noticias/31834.html",
    "id": "2027-07-rock-imperium-broken-by-the-scream"
   },
   {
@@ -8362,6 +8878,48 @@
    "title": "Zimowa edycja konwentu popkultury w Messe Dortmund",
    "url": "https://www.rostercon.com/en/event-convention/german-film-comic-con-winter-edition-dortmund-2027",
    "id": "2027-12-german-film-comic-con-dortmund"
+  },
+  {
+   "about": "Program z muzyką dwóch japońskich kompozytorów filmowych.",
+   "artist": "L'Héritage Musical de Joe Hisaishi & Ryuichi Sakamoto",
+   "dateEnd": "2028-01-23",
+   "dateStart": "2028-01-22",
+   "facts": [
+    {
+     "k": "Godziny",
+     "v": "22.01 20:00, 23.01 17:30"
+    },
+    {
+     "k": "Ceny",
+     "v": "od 55 €"
+    }
+   ],
+   "foundAt": "2026-12-28",
+   "hits": [
+    "Summer",
+    "Merry-Go-Round of Life",
+    "Merry Christmas Mr. Lawrence"
+   ],
+   "kind": "symfoniczny",
+   "note": "Wykonawców nie podano; sami kompozytorzy nie są zapowiedziani jako uczestnicy.",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2028-01-22",
+     "venue": "Salle Pleyel"
+    },
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2028-01-23",
+     "venue": "Salle Pleyel"
+    }
+   ],
+   "tier": 2,
+   "title": "Koncert symfoniczny w Salle Pleyel",
+   "url": "https://75.agendaculturel.fr/concert/l-heritage-musical-de-joe-hisaishi-ryuichi-sakamoto.html",
+   "id": "2028-01-hisaishi-sakamoto-pleyel"
   },
   {
    "about": "Polski konwent mangi i anime, jubileuszowa 10. edycja.",

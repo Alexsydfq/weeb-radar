@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T05:41:49Z",
+ "updated": "2026-12-28T05:42:01Z",
  "songs": [
+  {
+   "about": "HIMEHINA to duet wirtualnych artystek: Tanaka Hime i Suzuki Hina.",
+   "artist": "HIMEHINA",
+   "foundAt": "2026-12-28",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-13",
+   "songAbout": "Zapowiedziana premiera (cyfrowo 13.01): opening 2. sezonu anime „Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai”.",
+   "title": "メチャチュウ!!",
+   "url": "https://www.lisani.jp/0000325210/",
+   "id": "himehina-mechachuu"
+  },
   {
    "about": "理芽 (RIM) to wirtualna wokalistka z KAMITSUBAKI STUDIO, członkini V.W.P.",
    "artist": "理芽",
@@ -36,6 +48,18 @@
    "title": "CHASE!",
    "url": "https://www.lisani.jp/0000324287/",
    "id": "chico-honeyworks-chase"
+  },
+  {
+   "about": "Oozora Subaru to energiczna VTuberka z 2. generacji hololive.",
+   "artist": "大空スバル (Oozora Subaru)",
+   "foundAt": "2026-12-28",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2027-01-05",
+   "songAbout": "Zapowiedziana premiera (5.01): ending anime „すだちの魔王城”, jej pierwszy solowy tie-up anime.",
+   "title": "超快晴コンティニュー！！",
+   "url": "https://holoindex.com/articles/oozora-subaru-choukaisei-continue-sudachi-ed",
+   "id": "oozora-subaru-choukaisei-continue"
   },
   {
    "about": "HARDCORE TANO*C to japońska wytwórnia J-core i hardcore.",
@@ -84,6 +108,18 @@
    "title": "Summer Pockets Piano Arrange Album \"ILLUMINA\"",
    "url": "https://musicbrainz.org/release-group/952ad34a-06a9-43a1-b383-d11322b32140",
    "id": "key-summer-pockets-illumina"
+  },
+  {
+   "about": "GuitarHeroPianoZero to niezależny producent tworzący piosenki z wokalami syntezatorowymi.",
+   "artist": "GuitarHeroPianoZero feat. OLIVER Altair",
+   "foundAt": "2026-12-28",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-27",
+   "songAbout": "Nowy oryginał z angielskim vocaloidem OLIVER.",
+   "title": "Memories",
+   "url": "https://youtu.be/jJAymW7F0Es",
+   "id": "guitarheropianozero-memories"
   },
   {
    "about": "さたぱんP to producent Vocaloid.",
@@ -170,6 +206,18 @@
    "id": "atlus-sound-team-snowflakes-revival"
   },
   {
+   "about": "電音部 (Denonbu) to muzyczny projekt Bandai Namco o szkolnych klubach DJ-skich, z utworami od znanych producentów klubowych.",
+   "artist": "電音部 & 立秋",
+   "foundAt": "2026-12-28",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-25",
+   "songAbout": "Nowy klubowy singiel projektu nagrany z 立秋.",
+   "title": "Lu",
+   "url": "https://music.apple.com/jp/album/lu-single/6848987410?uo=4",
+   "id": "denonbu-ritsushu-lu"
+  },
+  {
    "about": "Pięć VTuberek z „zerowej” generacji hololive.",
    "artist": "hololive 0期生 (Sora, Roboco, Suisei, Miko, AZKi)",
    "foundAt": "2026-12-27",
@@ -204,6 +252,18 @@
    "title": "ちょっと息とめて",
    "url": "https://youtu.be/27Ta6OXIcdA",
    "id": "inoutsuha-sa-chotto-iki-tomete"
+  },
+  {
+   "about": "Mika Nakashima to japońska wokalistka znana m.in. z roli i piosenek w filmie „NANA”.",
+   "artist": "中島美嘉 (Mika Nakashima)",
+   "foundAt": "2026-12-28",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-25",
+   "songAbout": "Nowe MV do utworu przewodniego filmu „装甲騎兵ボトムズ 灰色の魔女”.",
+   "title": "名も無き詩人のように",
+   "url": "https://www.lisani.jp/0000325016/",
+   "id": "mika-nakashima-namonaki-shijin-no-you-ni"
   },
   {
    "about": "Japońska seiyuu i piosenkarka.",
@@ -324,6 +384,18 @@
    "title": "かんせい (クリスマスVer.)",
    "url": "https://youtu.be/T5Svwd4VO-o",
    "id": "daibaku-hashin-kansei-christmas-ver"
+  },
+  {
+   "about": "電音部 (Denonbu) to muzyczny projekt Bandai Namco; ☆Taku Takahashi to DJ i producent z m-flo.",
+   "artist": "東京電脳, 電音部, ☆Taku Takahashi & 苺りなはむ",
+   "foundAt": "2026-12-28",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-24",
+   "songAbout": "Wersja „Neo Future” z wokalem postaci Neneruneru (CV: 苺りなはむ).",
+   "title": "Neo Future (Neneruneru Ver.)",
+   "url": "https://music.apple.com/jp/album/neo-future-feat-neneruneru-cv-ichigorinahamu-neneruneru/6847932367?uo=4",
+   "id": "denonbu-neo-future-neneruneru-ver"
   },
   {
    "about": "夢限大みゅーたいぷ (Mugendai Mewtype) to wirtualny zespół dziewczyn z projektu BanG Dream!, mający też własne anime „BanG Dream! YUME∞MITA”.",
