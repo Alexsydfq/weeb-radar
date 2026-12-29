@@ -1,26 +1,8 @@
 {
- "generated": "2026-12-29T01:02:49Z",
+ "generated": "2026-12-29T22:41:16Z",
  "about": "Premiery 2026-12-15..2027-01-28 artystów z watch.json, których nie ma w music.json",
- "count": 13,
+ "count": 7,
  "items": [
-  {
-   "watch": "みつあくま",
-   "artist": "みつあくま feat. 初音ミク",
-   "title": "アンチ魔法少女",
-   "released": "2027-01-27",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1079612",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MAMEKAKAO",
-   "artist": "豆カカオ feat. 初音ミク",
-   "title": "アイシテル・アイシクル",
-   "released": "2027-01-27",
-   "kind": "singiel",
-   "url": "https://vocadb.net/S/1079616",
-   "source": "vocadb"
-  },
   {
    "watch": "Ryu*",
    "artist": "Ryu",
@@ -58,24 +40,6 @@
    "source": "itunes"
   },
   {
-   "watch": "picco",
-   "artist": "picco feat. りむる",
-   "title": "シリウスをさがして ",
-   "released": "2026-12-28",
-   "kind": "singiel",
-   "url": "https://youtu.be/WmX06eA_qPA",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MonochroMenace",
-   "artist": "estinhasto・wav feat. Maru-ware Mokuba",
-   "title": "GIMMICK GIRL",
-   "released": "2026-12-28",
-   "kind": "cover",
-   "url": "https://youtu.be/3oeygR6fR_g",
-   "source": "vocadb"
-  },
-  {
    "watch": "ryo (supercell)",
    "artist": "RYO",
    "title": "Genkai Kaigo - Single",
@@ -83,24 +47,6 @@
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/genkai-kaigo-single/6851163087?uo=4",
    "source": "itunes"
-  },
-  {
-   "watch": "Parang",
-   "artist": "Parang, Saku feat. 初音ミク",
-   "title": "ピュアー (Parang Remix)",
-   "released": "2026-12-26",
-   "kind": "singiel",
-   "url": "https://youtu.be/WDlzWpQRKJA",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Riproducer",
-   "artist": "jadziajan feat. 牧心 AI 2",
-   "title": "You're an Awful Person",
-   "released": "2026-12-26",
-   "kind": "cover",
-   "url": "https://youtu.be/oaXZXV6nts0",
-   "source": "vocadb"
   },
   {
    "watch": "ryo (supercell)",
