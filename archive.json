@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-28T05:42:01Z",
+ "updated": "2026-12-29T05:41:53Z",
  "events": [
+  {
+   "id": "jp-2026-12-mogra-prisma-afterglow",
+   "artist": "Prisma AFTERGLOW",
+   "title": "Nocna impreza w MOGRA",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 2,
+   "dateStart": "2026-12-28",
+   "dateEnd": "2026-12-28",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2026-12-28",
+     "venue": "MOGRA"
+    }
+   ],
+   "url": "https://club-mogra.jp/2026/12/28/11155/"
+  },
   {
    "id": "jp-2026-12-holospa-2nd-mogra",
    "artist": "holoLis SUPER PARTY 2nd Anniversary (MOGRA)",

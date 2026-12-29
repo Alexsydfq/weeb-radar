@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T05:42:01Z",
+ "updated": "2026-12-29T05:41:53Z",
  "songs": [
+  {
+   "about": "豆カカオ (MAMEKAKAO) to producent Vocaloid.",
+   "artist": "豆カカオ feat. 初音ミク",
+   "foundAt": "2026-12-29",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-27",
+   "songAbout": "Premiera zapowiedziana na 27 stycznia; utwór z Hatsune Miku.",
+   "title": "アイシテル・アイシクル",
+   "url": "https://vocadb.net/S/1079616",
+   "id": "mamekakao-aishiteru-aishikuru"
+  },
+  {
+   "about": "みつあくま to producent Vocaloid.",
+   "artist": "みつあくま feat. 初音ミク",
+   "foundAt": "2026-12-29",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-27",
+   "songAbout": "Premiera zapowiedziana na 27 stycznia; utwór z Hatsune Miku.",
+   "title": "アンチ魔法少女",
+   "url": "https://vocadb.net/S/1079612",
+   "id": "mitsuakuma-anti-mahou-shoujo"
+  },
   {
    "about": "HIMEHINA to duet wirtualnych artystek: Tanaka Hime i Suzuki Hina.",
    "artist": "HIMEHINA",
@@ -110,6 +134,30 @@
    "id": "key-summer-pockets-illumina"
   },
   {
+   "about": "Twórca ze sceny syntezatorów głosu (Vocaloid i pokrewne).",
+   "artist": "estinhasto・wav feat. Maru-ware Mokuba",
+   "foundAt": "2026-12-29",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-28",
+   "songAbout": "Cover z wokalem syntetycznym.",
+   "title": "GIMMICK GIRL",
+   "url": "https://youtu.be/3oeygR6fR_g",
+   "id": "estinhasto-wav-gimmick-girl"
+  },
+  {
+   "about": "picco to japoński producent muzyki elektronicznej i utworów Vocaloid, współpracujący m.in. z IOSYS i 電音部.",
+   "artist": "picco feat. りむる",
+   "foundAt": "2026-12-29",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-28",
+   "songAbout": "Nowy utwór picco z wokalem りむる.",
+   "title": "シリウスをさがして",
+   "url": "https://youtu.be/WmX06eA_qPA",
+   "id": "picco-rimuru-sirius-wo-sagashite"
+  },
+  {
    "about": "GuitarHeroPianoZero to niezależny producent tworzący piosenki z wokalami syntezatorowymi.",
    "artist": "GuitarHeroPianoZero feat. OLIVER Altair",
    "foundAt": "2026-12-28",
@@ -120,6 +168,18 @@
    "title": "Memories",
    "url": "https://youtu.be/jJAymW7F0Es",
    "id": "guitarheropianozero-memories"
+  },
+  {
+   "about": "Twórca coverów na syntezatorach głosu.",
+   "artist": "jadziajan feat. 牧心 AI 2",
+   "foundAt": "2026-12-29",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Cover z wokalem 牧心 (Synthesizer V / AI).",
+   "title": "You're an Awful Person",
+   "url": "https://youtu.be/oaXZXV6nts0",
+   "id": "jadziajan-youre-an-awful-person"
   },
   {
    "about": "さたぱんP to producent Vocaloid.",
@@ -1392,6 +1452,18 @@
    "title": "僕らの宇宙汽行",
    "url": "https://vocadb.net/S/1081681",
    "id": "mealerrand-sakuramoti-bokura-no-uchuu-kikou"
+  },
+  {
+   "about": "Neo-Porte to japoński projekt VTuberów nastawiony na gry i muzykę, którego właścicielami są まふまふ i そらる.",
+   "artist": "Neo-Porte",
+   "foundAt": "2026-12-29",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-14",
+   "songAbout": "Druga oryginalna piosenka grupy, śpiewana przez 12 osób; słowa そらる, muzyka まふまふ.",
+   "title": "Contre-Jour",
+   "url": "https://prtimes.jp/main/html/rd/p/000000726.000044525.html",
+   "id": "neo-porte-contre-jour"
   },
   {
    "about": "Towa i La+ to VTuberki z hololive, obie znane z mocnych coverów.",
