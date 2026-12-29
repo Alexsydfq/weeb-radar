@@ -16800,6 +16800,22 @@
     }
    ],
    "url": "https://filharmonia-slaska.eu/?p=12711"
+  },
+  {
+   "id": "past-2026-01-16-starjunk-95-warszawa",
+   "artist": "STARJUNK 95",
+   "title": "Koncert w Warszawie (future house, J-pop, estetyka anime)",
+   "kind": "koncert",
+   "dateStart": "2026-01-16",
+   "stops": [
+    {
+     "date": "2026-01-16",
+     "city": "Warszawa",
+     "cc": "PL",
+     "venue": "Klub Oczki"
+    }
+   ],
+   "url": "https://www.ebilet.pl/muzyka/elektro-techno/starjunk-95"
   }
  ]
 }
