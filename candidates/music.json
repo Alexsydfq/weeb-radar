@@ -1,15 +1,78 @@
 {
- "generated": "2026-12-27T20:39:30Z",
- "about": "Premiery 2026-12-13..2027-01-26 artystów z watch.json, których nie ma w music.json",
- "count": 7,
+ "generated": "2026-12-29T01:02:49Z",
+ "about": "Premiery 2026-12-15..2027-01-28 artystów z watch.json, których nie ma w music.json",
+ "count": 13,
  "items": [
   {
-   "watch": "Guitarheropianozero",
-   "artist": "GuitarHeroPianoZero feat. OLIVER Altair",
-   "title": "Memories",
-   "released": "2026-12-27",
+   "watch": "みつあくま",
+   "artist": "みつあくま feat. 初音ミク",
+   "title": "アンチ魔法少女",
+   "released": "2027-01-27",
    "kind": "singiel",
-   "url": "https://youtu.be/jJAymW7F0Es",
+   "url": "https://vocadb.net/S/1079612",
+   "source": "vocadb"
+  },
+  {
+   "watch": "MAMEKAKAO",
+   "artist": "豆カカオ feat. 初音ミク",
+   "title": "アイシテル・アイシクル",
+   "released": "2027-01-27",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1079616",
+   "source": "vocadb"
+  },
+  {
+   "watch": "Ryu*",
+   "artist": "Ryu",
+   "title": "121 - Single",
+   "released": "2026-12-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/121-single/6849487326?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ryu*",
+   "artist": "Ryu",
+   "title": "Tiny Suns - Single",
+   "released": "2026-12-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/tiny-suns-single/6849487558?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ryu*",
+   "artist": "Ryu",
+   "title": "Ao - Single",
+   "released": "2026-12-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/ao-single/6849487882?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Ryu*",
+   "artist": "Ryu",
+   "title": "Soshitara Watashidate - Single",
+   "released": "2026-12-29",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/soshitara-watashidate-single/6849488278?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "picco",
+   "artist": "picco feat. りむる",
+   "title": "シリウスをさがして ",
+   "released": "2026-12-28",
+   "kind": "singiel",
+   "url": "https://youtu.be/WmX06eA_qPA",
+   "source": "vocadb"
+  },
+  {
+   "watch": "MonochroMenace",
+   "artist": "estinhasto・wav feat. Maru-ware Mokuba",
+   "title": "GIMMICK GIRL",
+   "released": "2026-12-28",
+   "kind": "cover",
+   "url": "https://youtu.be/3oeygR6fR_g",
    "source": "vocadb"
   },
   {
@@ -22,6 +85,15 @@
    "source": "itunes"
   },
   {
+   "watch": "Parang",
+   "artist": "Parang, Saku feat. 初音ミク",
+   "title": "ピュアー (Parang Remix)",
+   "released": "2026-12-26",
+   "kind": "singiel",
+   "url": "https://youtu.be/WDlzWpQRKJA",
+   "source": "vocadb"
+  },
+  {
    "watch": "Riproducer",
    "artist": "jadziajan feat. 牧心 AI 2",
    "title": "You're an Awful Person",
@@ -29,24 +101,6 @@
    "kind": "cover",
    "url": "https://youtu.be/oaXZXV6nts0",
    "source": "vocadb"
-  },
-  {
-   "watch": "電音部",
-   "artist": "電音部 & 立秋",
-   "title": "Lu - Single",
-   "released": "2026-12-25",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/lu-single/6848987410?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "電音部",
-   "artist": "東京電脳, 電音部, ☆Taku Takahashi & 苺りなはむ",
-   "title": "Neo Future (feat. Neneruneru (CV:ICHIGORINAHAMU)) [Neneruneru Ver.] - Single",
-   "released": "2026-12-24",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/neo-future-feat-neneruneru-cv-ichigorinahamu-neneruneru/6847932367?uo=4",
-   "source": "itunes"
   },
   {
    "watch": "ryo (supercell)",

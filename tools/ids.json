@@ -236,7 +236,7 @@
   "vocadb": 101146
  },
  "Apashe": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-29",
   "mbid": "ce0724ab-2d63-415b-bbb1-839f97bb771a",
   "songkick": "7621484",
   "vocadb": null
@@ -1815,6 +1815,18 @@
   "songkick": null,
   "vocadb": 91914
  },
+ "P*Light": {
+  "checked": "2026-12-29",
+  "mbid": "21144f7f-70f0-4c06-b365-5f1651dc8944",
+  "names": [
+   "MissamaP",
+   "P*Light",
+   "pichnopop",
+   "ミッサマP"
+  ],
+  "songkick": null,
+  "vocadb": 252
+ },
  "PAS TASTA": {
   "checked": "2026-12-01",
   "mbid": "7a15b5b3-04f7-489b-8311-d8e5cf3de178",
@@ -2220,6 +2232,16 @@
   "mbid": null,
   "songkick": null,
   "vocadb": null
+ },
+ "Sakaki Ness": {
+  "checked": "2026-12-29",
+  "mbid": null,
+  "names": [
+   "Sakaki Ness",
+   "榊ネス"
+  ],
+  "songkick": null,
+  "vocadb": 200972
  },
  "Sakuzyo": {
   "checked": "2026-12-18",
@@ -3413,6 +3435,20 @@
   "mbid": null,
   "songkick": null,
   "vocadb": null
+ },
+ "yuri": {
+  "checked": "2026-12-29",
+  "mbid": "40bad6e2-77f9-47b7-b0da-ffe035a10f67",
+  "names": [
+   "ABC Project",
+   "YURI",
+   "yurikoyatsu",
+   "こやゆり",
+   "友里",
+   "小谷津 友里"
+  ],
+  "songkick": "155944-yuri",
+  "vocadb": 670
  },
  "Żabson": {
   "checked": "2026-12-10",
