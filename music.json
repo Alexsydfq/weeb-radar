@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T05:41:53Z",
+ "updated": "2026-12-30T05:41:58Z",
  "songs": [
+  {
+   "about": "ChroNoiR to duet VTuberów z NIJISANJI, Kanae i Kuzuha, znany m.in. z hitu „不可Boom”.",
+   "artist": "ChroNoiR",
+   "foundAt": "2026-12-30",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2027-01-27",
+   "songAbout": "Zapowiedziana premiera nowego singla; w maju 2027 duet gra w GMO Arenie Saitama swój 2nd Live.",
+   "title": "白夜城",
+   "url": "https://www.4gamer.net/games/004/G100451/20261225053/",
+   "id": "chronoir-byakuyajo"
+  },
   {
    "about": "豆カカオ (MAMEKAKAO) to producent Vocaloid.",
    "artist": "豆カカオ feat. 初音ミク",
@@ -1020,6 +1032,18 @@
    "title": "シェルター",
    "url": "https://www.lisani.jp/0000323151/",
    "id": "murasaki-shelter-monogatari"
+  },
+  {
+   "about": "ぴーなた to twórca piosenek Vocaloid z japońskiej sceny niezależnej.",
+   "artist": "ぴーなた",
+   "foundAt": "2026-12-30",
+   "kind": "MV",
+   "pick": true,
+   "released": "2026-12-18",
+   "songAbout": "Świeży utwór Vocaloid z grudniowego zestawienia nowości.",
+   "title": "何にもできない！！！",
+   "url": "https://www.youtube.com/watch?v=9gClr-2v-9g",
+   "id": "pinata-nanni-mo-dekinai"
   },
   {
    "about": "JIN (Shizen no Teki-P) to producent Vocaloid, twórca Kagerou Project i „Kagerou Days”.",

@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-29T05:41:53Z",
+ "updated": "2026-12-30T05:41:58Z",
  "events": [
+  {
+   "id": "jp-2026-12-hatsune-miku-countdown-japan-26-27",
+   "artist": "Hatsune Miku @ COUNTDOWN JAPAN 26/27",
+   "title": "Pierwszy występ Miku na festiwalu rockin'on, 29 grudnia",
+   "kind": "festiwal",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-29",
+   "dateEnd": "2026-12-29",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Chiba (Makuhari)",
+     "date": "2026-12-29",
+     "venue": "Makuhari Messe"
+    }
+   ],
+   "url": "https://www.haveagood-holiday.com/en/articles/hatsune-miku-countdown-japan-26-27-dec-29"
+  },
   {
    "id": "jp-2026-12-mogra-prisma-afterglow",
    "artist": "Prisma AFTERGLOW",
@@ -5966,6 +5985,22 @@
     }
    ],
    "url": "https://avo-magazine.com/en/2025/08/ash-da-hero-to-tour-europe-for-the-first-time-in-january-2026/"
+  },
+  {
+   "id": "past-2026-01-16-starjunk-95-warszawa",
+   "artist": "STARJUNK 95",
+   "title": "Koncert w Warszawie (future house, J-pop, estetyka anime)",
+   "kind": "koncert",
+   "dateStart": "2026-01-16",
+   "stops": [
+    {
+     "date": "2026-01-16",
+     "city": "Warszawa",
+     "cc": "PL",
+     "venue": "Klub Oczki"
+    }
+   ],
+   "url": "https://www.ebilet.pl/muzyka/elektro-techno/starjunk-95"
   },
   {
    "id": "past-2025-12-19-muzyka-studia-ghibli-wrocaw",
@@ -16800,22 +16835,6 @@
     }
    ],
    "url": "https://filharmonia-slaska.eu/?p=12711"
-  },
-  {
-   "id": "past-2026-01-16-starjunk-95-warszawa",
-   "artist": "STARJUNK 95",
-   "title": "Koncert w Warszawie (future house, J-pop, estetyka anime)",
-   "kind": "koncert",
-   "dateStart": "2026-01-16",
-   "stops": [
-    {
-     "date": "2026-01-16",
-     "city": "Warszawa",
-     "cc": "PL",
-     "venue": "Klub Oczki"
-    }
-   ],
-   "url": "https://www.ebilet.pl/muzyka/elektro-techno/starjunk-95"
   }
  ]
 }
