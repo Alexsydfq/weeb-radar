@@ -1,8 +1,80 @@
 {
- "generated": "2026-12-29T22:41:16Z",
- "about": "Premiery 2026-12-15..2027-01-28 artystów z watch.json, których nie ma w music.json",
- "count": 7,
+ "generated": "2026-12-31T00:29:23Z",
+ "about": "Premiery 2026-12-16..2027-01-29 artystów z watch.json, których nie ma w music.json",
+ "count": 17,
  "items": [
+  {
+   "watch": "Grace (Vo.Hikari Kodama)",
+   "artist": "GRACE, ポール・オークンフォールド & Marlon Hoffstadt",
+   "title": "Not Over Yet (Grace, Paul Oakenfold vs. Marlon Hoffstadt) - Single",
+   "released": "2026-12-31",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/not-over-yet-grace-paul-oakenfold-vs-marlon-hoffstadt/6842036120?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "夢限大みゅーたいぷ",
+   "artist": "夢限大みゅーたいぷ",
+   "title": "UNDEAD (Cover) - Single",
+   "released": "2026-12-30",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/undead-cover-single/6842892319?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "夢限大みゅーたいぷ",
+   "artist": "夢限大みゅーたいぷ",
+   "title": "UNDEAD",
+   "released": "2026-12-30",
+   "kind": "singiel",
+   "url": "https://musicbrainz.org/release-group/9eef5cc4-e458-4b76-9843-57216216a2c1",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "Kairiki Bear",
+   "artist": "かいりきベア feat. various",
+   "title": "メンタルチェインソー",
+   "released": "2026-12-30",
+   "kind": "cover",
+   "url": "https://vocadb.net/S/1088894",
+   "source": "vocadb"
+  },
+  {
+   "watch": "ヒゲドライバー (Hige Driver)",
+   "artist": "ヒゲドライバー feat. Delay Lama",
+   "title": "Slap Temple",
+   "released": "2026-12-30",
+   "kind": "singiel",
+   "url": "https://youtu.be/BjnnSevLegw",
+   "source": "vocadb"
+  },
+  {
+   "watch": "いのうつはSA",
+   "artist": "Various artists",
+   "title": "ĞOAT",
+   "released": "2026-12-30",
+   "kind": "singiel",
+   "url": "https://youtu.be/KioGbgKSJpg",
+   "source": "vocadb"
+  },
+  {
+   "watch": "MonochroMenace",
+   "artist": "MonochroMenace feat. MENACE-R",
+   "title": "lalalapipipi 🎵💜⚙",
+   "released": "2026-12-30",
+   "kind": "cover",
+   "url": "https://youtu.be/rPBokxLMq-I",
+   "source": "vocadb"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "Luna",
+   "title": "Drown in the Bass - EP",
+   "released": "2026-12-29",
+   "kind": "EP",
+   "url": "https://music.apple.com/jp/album/drown-in-the-bass-ep/6853562926?uo=4",
+   "source": "itunes"
+  },
   {
    "watch": "Ryu*",
    "artist": "Ryu",
@@ -64,6 +136,24 @@
    "released": "2026-12-23",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/idol-blues-single/6849518047?uo=4",
+   "source": "itunes"
+  },
+  {
+   "watch": "Sasuke Haraguchi",
+   "artist": "てらいと feat. Delay Lama",
+   "title": "遅延、もしくはラマ",
+   "released": "2026-12-21",
+   "kind": "singiel",
+   "url": "https://vocadb.net/S/1089177",
+   "source": "vocadb"
+  },
+  {
+   "watch": "*Luna",
+   "artist": "Lido & Luna",
+   "title": "Leslie Cooks In A Van - Single",
+   "released": "2026-12-18",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/leslie-cooks-in-a-van-single/6854392027?uo=4",
    "source": "itunes"
   }
  ]
