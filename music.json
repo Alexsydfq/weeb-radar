@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:41:58Z",
+ "updated": "2026-12-31T05:41:40Z",
  "songs": [
   {
    "about": "ChroNoiR to duet VTuberów z NIJISANJI, Kanae i Kuzuha, znany m.in. z hitu „不可Boom”.",
@@ -108,6 +108,66 @@
    "title": "MEGATON KICK 8",
    "url": "https://www.tano-c.net/release/tcplus-0066/",
    "id": "hardcore-tanoc-megaton-kick-8"
+  },
+  {
+   "about": "Hige Driver to kompozytor chiptune i anisongów, autor wielu piosenek do anime i gier.",
+   "artist": "ヒゲドライバー feat. Delay Lama",
+   "foundAt": "2026-12-31",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Żartobliwy utwór z syntezatorem Delay Lama, czyli „śpiewającym mnichem”.",
+   "title": "Slap Temple",
+   "url": "https://youtu.be/BjnnSevLegw",
+   "id": "hige-driver-slap-temple"
+  },
+  {
+   "about": "いのうつはSA to twórca ze sceny syntezatorów wokalnych.",
+   "artist": "Various artists (m.in. いのうつはSA)",
+   "foundAt": "2026-12-31",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Wspólny utwór kilku twórców sceny vocalsynth.",
+   "title": "ĞOAT",
+   "url": "https://youtu.be/KioGbgKSJpg",
+   "id": "inoutsu-sa-various-goat"
+  },
+  {
+   "about": "Kairiki Bear to producent vocaloidowy znany m.in. z „Venom” i „Darling Dance”.",
+   "artist": "かいりきベア feat. various",
+   "foundAt": "2026-12-31",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Wersja utworu „Mental Chainsaw” z różnymi wokalami, w gęstym, rockowym stylu autora.",
+   "title": "メンタルチェインソー",
+   "url": "https://vocadb.net/S/1088894",
+   "id": "kairiki-bear-mental-chainsaw-cover"
+  },
+  {
+   "about": "MonochroMenace to producent ze sceny syntezatorów wokalnych z własnym głosem MENACE-R.",
+   "artist": "MonochroMenace feat. MENACE-R",
+   "foundAt": "2026-12-31",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Cover zaśpiewany przez MENACE-R.",
+   "title": "lalalapipipi 🎵💜⚙",
+   "url": "https://youtu.be/rPBokxLMq-I",
+   "id": "monochromenace-lalalapipipi"
+  },
+  {
+   "about": "Wirtualny zespół z projektu BanG Dream!, łączący VTuberki z graniem na żywo.",
+   "artist": "夢限大みゅーたいぷ",
+   "foundAt": "2026-12-31",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Zespołowy cover „UNDEAD”, znanego przede wszystkim jako piosenka YOASOBI z serii Monogatari.",
+   "title": "UNDEAD (Cover)",
+   "url": "https://music.apple.com/jp/album/undead-cover-single/6842892319?uo=4",
+   "id": "mugendai-mewtype-undead-cover"
   },
   {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
@@ -470,6 +530,18 @@
    "id": "denonbu-neo-future-neneruneru-ver"
   },
   {
+   "about": "Kasamura Tota to producent vocaloidowy znany z emocjonalnych ballad z mocnym tekstem.",
+   "artist": "傘村トータ",
+   "foundAt": "2026-12-31",
+   "kind": "singiel",
+   "pick": true,
+   "released": "2026-12-24",
+   "songAbout": "Nowa, spokojna piosenka w stylu autora, na wyciszenie.",
+   "title": "お守りみたいに君を守って",
+   "url": "https://www.youtube.com/watch?v=c_e3blgkQtY",
+   "id": "kasamura-tota-omamori-mitai-ni"
+  },
+  {
    "about": "夢限大みゅーたいぷ (Mugendai Mewtype) to wirtualny zespół dziewczyn z projektu BanG Dream!, mający też własne anime „BanG Dream! YUME∞MITA”.",
    "artist": "夢限大みゅーたいぷ",
    "foundAt": "2026-12-24",
@@ -768,6 +840,18 @@
    "title": "Somewhere in Between",
    "url": "https://music.apple.com/jp/album/somewhere-in-between-single/6846577751?uo=4",
    "id": "luna-somewhere-in-between"
+  },
+  {
+   "about": "てらいと to niezależny twórca ze sceny vocalsynth.",
+   "artist": "てらいと feat. Delay Lama",
+   "foundAt": "2026-12-31",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-21",
+   "songAbout": "Eksperymentalny, żartobliwy kawałek z głosem syntezatora Delay Lama.",
+   "title": "遅延、もしくはラマ",
+   "url": "https://vocadb.net/S/1089177",
+   "id": "terait-delay-lama-chien-moshikuwa-rama"
   },
   {
    "about": "MonochroMenace – producent elektroniczny/vocaloidowy, tworzy bass- i glitchowe utwory z syntezowanym wokalem.",
