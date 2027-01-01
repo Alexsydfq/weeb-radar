@@ -1,24 +1,51 @@
 {
- "generated": "2026-12-31T22:14:39Z",
- "about": "Premiery 2026-12-17..2027-01-30 artystów z watch.json, których nie ma w music.json",
- "count": 14,
+ "generated": "2027-01-01T22:32:17Z",
+ "about": "Premiery 2026-12-18..2027-01-31 artystów z watch.json, których nie ma w music.json",
+ "count": 10,
  "items": [
   {
-   "watch": "田中あいみ",
-   "artist": "田中あいみ & 住田愛子",
-   "title": "Get Wild (Cover) - Single",
+   "watch": "suzie",
+   "artist": "suzie",
+   "title": "YAWN - Single",
+   "released": "2027-01-02",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/yawn-single/6855043141?uo=4",
+   "source": "itunes+musicbrainz"
+  },
+  {
+   "watch": "suzie",
+   "artist": "suzie feat. MENACE-R",
+   "title": "YAWN",
+   "released": "2027-01-02",
+   "kind": "singiel",
+   "url": "https://youtu.be/bDnvknVHtOY",
+   "source": "vocadb"
+  },
+  {
+   "watch": "いろはにほへっと あやふぶみ",
+   "artist": "いろはにほへっと あやふぶみ",
+   "title": "Onikemoranbu - Single",
    "released": "2027-01-01",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/get-wild-cover-single/6853224188?uo=4",
+   "url": "https://music.apple.com/jp/album/onikemoranbu-single/6850521288?uo=4",
    "source": "itunes"
   },
   {
-   "watch": "HoYoFair",
-   "artist": "HoYoFair & Gakkun",
-   "title": "Zhongli: A Vocal Fantasy - Single",
+   "watch": "いのうつはSA",
+   "artist": "いのうつはSA feat. 初音ミク",
+   "title": "Xin chàoでしょ！",
    "released": "2027-01-01",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/zhongli-a-vocal-fantasy-single/6845495093?uo=4",
+   "url": "https://youtu.be/MaNNL_rhKcs",
+   "source": "vocadb"
+  },
+  {
+   "watch": "電音部",
+   "artist": "中野電脳 & 電音部",
+   "title": "Moshimo.. (feat. INUKAI LULU (CV:YURICO)) - Single",
+   "released": "2026-12-31",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/moshimo-feat-inukai-lulu-cv-yurico-single/6840226792?uo=4",
    "source": "itunes"
   },
   {
@@ -31,69 +58,6 @@
    "source": "itunes"
   },
   {
-   "watch": "sasakure.UK",
-   "artist": "sasakure.UK feat. 初音ミク",
-   "title": "イデオット",
-   "released": "2026-12-31",
-   "kind": "singiel",
-   "url": "https://youtu.be/sUU25Nk2Q0k",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Yuuyu",
-   "artist": "ゆうゆ feat. various",
-   "title": "クローバー♧クラブ -C♧C-",
-   "released": "2026-12-31",
-   "kind": "cover",
-   "url": "https://youtu.be/d17ZM-ANszw",
-   "source": "vocadb"
-  },
-  {
-   "watch": "ミ瑞",
-   "artist": "ミ瑞, Dele+e feat. 初音ミク",
-   "title": "サバヰバ",
-   "released": "2026-12-31",
-   "kind": "singiel",
-   "url": "https://youtu.be/iWc4FTJ6TmU",
-   "source": "vocadb"
-  },
-  {
-   "watch": "MAMEKAKAO",
-   "artist": "takaken, 豆カカオ feat. 初音ミク",
-   "title": "メッセージコール",
-   "released": "2026-12-31",
-   "kind": "singiel",
-   "url": "https://youtu.be/85QKW62dZec",
-   "source": "vocadb"
-  },
-  {
-   "watch": "Capchii",
-   "artist": "Capchii feat. 初音ミク",
-   "title": "MEGA禍CANDY",
-   "released": "2026-12-31",
-   "kind": "singiel",
-   "url": "https://youtu.be/wUNByB8Ywxk",
-   "source": "vocadb"
-  },
-  {
-   "watch": "電音部",
-   "artist": "輝きノスタルジア & 電音部",
-   "title": "Blue Lagoon (Cover) - Single",
-   "released": "2026-12-30",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/blue-lagoon-cover-single/6827792014?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "麻婆豆腐",
-   "artist": "麻婆豆腐",
-   "title": "Partner - Single",
-   "released": "2026-12-30",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/partner-single/6845354880?uo=4",
-   "source": "itunes"
-  },
-  {
    "watch": "Vane Lily",
    "artist": "Radio*P feat. Bennett, ゲキヤク",
    "title": "A CROW'S TRIAL",
@@ -103,12 +67,21 @@
    "source": "vocadb"
   },
   {
-   "watch": "ryo (supercell)",
-   "artist": "Ryo",
-   "title": "First Pick - Single",
-   "released": "2026-12-24",
+   "watch": "Camellia",
+   "artist": "Camellia",
+   "title": "Jiufen: Lanterns in the Mist",
+   "released": "2026-12-27",
    "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/first-pick-single/6845541443?uo=4",
+   "url": "https://musicbrainz.org/release-group/16afbb2c-13af-4b77-a09b-eccc036b6445",
+   "source": "musicbrainz"
+  },
+  {
+   "watch": "D.watt",
+   "artist": "D.watt",
+   "title": "RIO FUNK - Single",
+   "released": "2026-12-26",
+   "kind": "singiel",
+   "url": "https://music.apple.com/jp/album/rio-funk-single/6854555661?uo=4",
    "source": "itunes"
   },
   {
@@ -118,15 +91,6 @@
    "released": "2026-12-23",
    "kind": "singiel",
    "url": "https://music.apple.com/jp/album/idol-blues-single/6849518047?uo=4",
-   "source": "itunes"
-  },
-  {
-   "watch": "*Luna",
-   "artist": "Lido & Luna",
-   "title": "Leslie Cooks In A Van - Single",
-   "released": "2026-12-18",
-   "kind": "singiel",
-   "url": "https://music.apple.com/jp/album/leslie-cooks-in-a-van-single/6854392027?uo=4",
    "source": "itunes"
   }
  ]
