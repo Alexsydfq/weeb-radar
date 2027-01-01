@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:41:58Z",
+ "updated": "2027-01-01T05:41:37Z",
  "events": [
   {
    "about": "Japoński kompozytor muzyki do anime, łączący orkiestrę z rockiem i elektroniką. Autor ścieżek dźwiękowych do Naruto Shippuden, Fairy Tail i Pretty Cure.",
@@ -3735,6 +3735,78 @@
    "id": "2027-01-reves-de-miyazaki-geneve"
   },
   {
+   "about": "Raper znany ze współpracy z Nujabesem i openingu „Battlecry” do anime Samurai Champloo.",
+   "artist": "Shing02",
+   "dateEnd": "2027-02-02",
+   "dateStart": "2027-01-26",
+   "facts": [
+    {
+     "k": "Skład",
+     "v": "Shing02, SPIN MASTER A-1 (gramofony), Sam Nakamura (gitara)"
+    },
+    {
+     "k": "Ceny",
+     "v": "Londyn od £42.63, Paryż od 38 €, Berlin od 46,75 €"
+    }
+   ],
+   "foundAt": "2027-01-01",
+   "hits": [
+    "Battlecry",
+    "Luv(sic)",
+    "Luv(sic) Part 2",
+    "Luv(sic) Part 3"
+   ],
+   "kind": "trasa",
+   "lineup": [
+    "Shing02",
+    "SPIN MASTER A-1",
+    "Sam Nakamura"
+   ],
+   "note": "Japoński raper wykonuje całą serię Luv(sic) nagraną z Nujabesem, ze SPIN MASTER A-1 i Samem Nakamurą.",
+   "stops": [
+    {
+     "cc": "FR",
+     "city": "Paryż",
+     "date": "2027-01-26",
+     "venue": "L'Élysée Montmartre"
+    },
+    {
+     "cc": "UK",
+     "city": "Londyn",
+     "date": "2027-01-28",
+     "venue": "KOKO"
+    },
+    {
+     "cc": "UK",
+     "city": "Manchester",
+     "date": "2027-01-29",
+     "venue": "Academy 3"
+    },
+    {
+     "cc": "UK",
+     "city": "Bristol",
+     "date": "2027-01-30",
+     "venue": "Strange Brew"
+    },
+    {
+     "cc": "NL",
+     "city": "Amsterdam",
+     "date": "2027-02-01",
+     "venue": "Melkweg"
+    },
+    {
+     "cc": "DE",
+     "city": "Berlin",
+     "date": "2027-02-02",
+     "venue": "Anna Spree"
+    }
+   ],
+   "tier": 1,
+   "title": "Luv(sic) Hexalogy Europe Tour 2027",
+   "url": "https://www.japannakama.co.uk/events/shing02-luv-sic-hexalogy-koko/",
+   "id": "2027-01-shing02-luv-sic-hexalogy-europe"
+  },
+  {
    "about": "Japoński zespół grający mieszankę metalu, punku i reggae. Światową sławę dał mu „The Rumbling”, opening finałowego sezonu Attack on Titan.",
    "artist": "SiM",
    "dateEnd": "2027-02-16",
@@ -6256,6 +6328,16 @@
    "artist": "Magnificon Expo 2027",
    "dateEnd": "2027-05-30",
    "dateStart": "2027-05-28",
+   "facts": [
+    {
+     "k": "Termin",
+     "v": "28–30.05.2027"
+    },
+    {
+     "k": "Miejsce",
+     "v": "EXPO Kraków, ul. Galicyjska 9"
+    }
+   ],
    "foundAt": "2026-12-30",
    "kind": "konwent",
    "note": "Termin z kalendarza EXPO Kraków. Gości muzycznych i cen jeszcze nie ogłoszono.",
@@ -6740,6 +6822,67 @@
    "title": "Festiwalowy debiut ATARASHII GAKKO! – jedyny japoński akt w pierwszej fali line-upu",
    "url": "https://www.electricbloomwebzine.com/2026/11/atarashii-gakko-glastonbury-2027.html",
    "id": "2027-06-glastonbury-atarashii-gakko"
+  },
+  {
+   "about": "Duże niemieckie festiwale rockowo-alternatywne grane równolegle na północy i południu kraju.",
+   "artist": "Hurricane & Southside Festival",
+   "dateEnd": "2027-06-20",
+   "dateStart": "2027-06-18",
+   "facts": [
+    {
+     "k": "Terminy",
+     "v": "18–20.06.2027, oba miejsca równolegle"
+    },
+    {
+     "k": "Bilety",
+     "v": "w sprzedaży, ok. 199 € plus opłaty"
+    }
+   ],
+   "foundAt": "2027-01-01",
+   "hits": [
+    "Pierce The Veil – King for a Day",
+    "Muse – Starlight",
+    "Placebo – Every You Every Me",
+    "Phoebe Bridgers – Motion Sickness"
+   ],
+   "kind": "festiwal",
+   "lineup": [
+    "Muse",
+    "Machine Gun Kelly",
+    "Phoebe Bridgers",
+    "Pierce The Veil",
+    "Placebo",
+    "I Prevail",
+    "Dropkick Murphys",
+    "Simple Plan",
+    "The Interrupters",
+    "Giant Rooks",
+    "Kontra K",
+    "Ikkimel",
+    "Paula Hartmann",
+    "Sofia Isella",
+    "Angine de Poitrine",
+    "Apsilon",
+    "Deine Cousine",
+    "Feine Sahne Fischfilet",
+    "Mehnersmoos"
+   ],
+   "note": "Dwa festiwale w ten sam weekend ze wspólnym line-upem, m.in. Muse, Phoebe Bridgers i Pierce The Veil.",
+   "stops": [
+    {
+     "cc": "DE",
+     "city": "Scheeßel",
+     "venue": "Eichenring"
+    },
+    {
+     "cc": "DE",
+     "city": "Neuhausen ob Eck"
+    }
+   ],
+   "tier": 3,
+   "title": "Bliźniacze festiwale Hurricane i Southside 2027",
+   "url": "https://www.festivalinfo.nl/news/59337/O-a-Muse-Phoebe-Bridgers-en-MGK-aangekondigd-voor-Southside-en-Hurricane-2027/",
+   "id": "2027-06-hurricane-southside-pierce-the-veil"
   },
   {
    "about": "Joe Hisaishi to kompozytor muzyki do większości filmów Hayao Miyazakiego i studia Ghibli. Gra z Orchestra dell'Accademia Nazionale di Santa Cecilia i Orchestre de Paris.",

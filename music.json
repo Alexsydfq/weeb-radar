@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:41:40Z",
+ "updated": "2027-01-01T05:41:37Z",
  "songs": [
   {
    "about": "ChroNoiR to duet VTuberów z NIJISANJI, Kanae i Kuzuha, znany m.in. z hitu „不可Boom”.",
@@ -98,6 +98,102 @@
    "id": "oozora-subaru-choukaisei-continue"
   },
   {
+   "about": "HoYoFair to fanowsko-oficjalny projekt twórczości wokół gier HoYoverse.",
+   "artist": "HoYoFair & Gakkun",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-01",
+   "songAbout": "Utwór wokalny poświęcony Zhongliemu z Genshin Impact.",
+   "title": "Zhongli: A Vocal Fantasy",
+   "url": "https://music.apple.com/jp/album/zhongli-a-vocal-fantasy-single/6845495093?uo=4",
+   "id": "hoyofair-gakkun-zhongli-a-vocal-fantasy"
+  },
+  {
+   "about": "Japońskie wokalistki i seiyuu; Aimi Tanaka znana m.in. z roli Umaru w „Himouto! Umaru-chan”.",
+   "artist": "田中あいみ & 住田愛子",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-01",
+   "songAbout": "Cover „Get Wild” TM NETWORK, słynnego endingu anime „City Hunter”.",
+   "title": "Get Wild (Cover)",
+   "url": "https://music.apple.com/jp/album/get-wild-cover-single/6853224188?uo=4",
+   "id": "tanaka-aimi-sumita-aiko-get-wild-cover"
+  },
+  {
+   "about": "Producent elektroniki i muzyki vocaloidowej.",
+   "artist": "Capchii feat. 初音ミク",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Nowa piosenka z Hatsune Miku.",
+   "title": "MEGA禍CANDY",
+   "url": "https://youtu.be/wUNByB8Ywxk",
+   "id": "capchii-mega-ka-candy"
+  },
+  {
+   "about": "Twórcy piosenek vocaloidowych.",
+   "artist": "ミ瑞, Dele+e feat. 初音ミク",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Nowa piosenka z Hatsune Miku.",
+   "title": "サバヰバ",
+   "url": "https://youtu.be/iWc4FTJ6TmU",
+   "id": "mizui-deleplus-e-sabaiba"
+  },
+  {
+   "about": "Producent vocaloidowy i kompozytor do gier rytmicznych, znany z gęstych, chiptune'owo-rockowych aranży.",
+   "artist": "sasakure.UK feat. 初音ミク",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Nowa piosenka z Hatsune Miku wydana w sylwestra.",
+   "title": "イデオット",
+   "url": "https://youtu.be/sUU25Nk2Q0k",
+   "id": "sasakure-uk-idiot-hatsune-miku"
+  },
+  {
+   "about": "豆カカオ (MAMEKAKAO) to twórca piosenek vocaloidowych.",
+   "artist": "takaken, 豆カカオ feat. 初音ミク",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Wspólna piosenka z Hatsune Miku.",
+   "title": "メッセージコール",
+   "url": "https://youtu.be/85QKW62dZec",
+   "id": "takaken-mamekakao-message-call"
+  },
+  {
+   "about": "ゆうゆ to producent vocaloidowy znany m.in. z „深海少女”.",
+   "artist": "ゆうゆ feat. various",
+   "foundAt": "2027-01-01",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Nowa wersja „クローバー♧クラブ” z kilkoma głosami.",
+   "title": "クローバー♧クラブ -C♧C-",
+   "url": "https://youtu.be/d17ZM-ANszw",
+   "id": "yuuyu-clover-club"
+  },
+  {
+   "about": "電音部 to projekt Bandai Namco łączący postacie z muzyką klubową.",
+   "artist": "輝きノスタルジア & 電音部",
+   "foundAt": "2027-01-01",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Cover „Blue Lagoon” w klubowym projekcie 電音部.",
+   "title": "Blue Lagoon (Cover)",
+   "url": "https://music.apple.com/jp/album/blue-lagoon-cover-single/6827792014?uo=4",
+   "id": "denonbu-kagayaki-nostalgia-blue-lagoon-cover"
+  },
+  {
    "about": "HARDCORE TANO*C to japońska wytwórnia J-core i hardcore.",
    "artist": "HARDCORE TANO*C (różni artyści)",
    "foundAt": "2026-12-27",
@@ -144,6 +240,18 @@
    "title": "メンタルチェインソー",
    "url": "https://vocadb.net/S/1088894",
    "id": "kairiki-bear-mental-chainsaw-cover"
+  },
+  {
+   "about": "Producent elektroniki znany ze sceny gier rytmicznych.",
+   "artist": "麻婆豆腐",
+   "foundAt": "2027-01-01",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-30",
+   "songAbout": "Nowy singiel.",
+   "title": "Partner",
+   "url": "https://music.apple.com/jp/album/partner-single/6845354880?uo=4",
+   "id": "mabodofu-partner"
   },
   {
    "about": "MonochroMenace to producent ze sceny syntezatorów wokalnych z własnym głosem MENACE-R.",
