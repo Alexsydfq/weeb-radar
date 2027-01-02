@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T05:41:58Z",
+ "updated": "2027-01-02T05:41:32Z",
  "events": [
+  {
+   "id": "jp-2026-12-mogra-countdown",
+   "artist": "MOGRA COUNTDOWN PARTY 26/27",
+   "title": "Sylwester w Akihabarze: Aiobahn +81, 原口沙輔, TeddyLoid, YUC'e i inni",
+   "kind": "rave",
+   "region": "JP",
+   "tier": 3,
+   "dateStart": "2026-12-31",
+   "dateEnd": "2027-01-01",
+   "stops": [
+    {
+     "cc": "JP",
+     "city": "Tokio (Akihabara)",
+     "date": "2026-12-31",
+     "venue": "MOGRA"
+    }
+   ],
+   "lineup": [
+    "Aiobahn +81",
+    "原口沙輔 (Haraguchi Sasuke)",
+    "TeddyLoid",
+    "DJ WILDPARTY",
+    "D-YAMA",
+    "水槽 (suisoh)",
+    "YUC'e",
+    "Pa's Lam System",
+    "Alicemetix",
+    "Roy Yano",
+    "chefoba",
+    "Nemonoika"
+   ],
+   "url": "https://club-mogra.jp/2026/12/31/10739/"
+  },
   {
    "id": "jp-2026-12-hatsune-miku-countdown-japan-26-27",
    "artist": "Hatsune Miku @ COUNTDOWN JAPAN 26/27",

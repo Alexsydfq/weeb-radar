@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:41:37Z",
+ "updated": "2027-01-02T05:41:32Z",
  "songs": [
   {
    "about": "ChroNoiR to duet VTuberów z NIJISANJI, Kanae i Kuzuha, znany m.in. z hitu „不可Boom”.",
@@ -86,6 +86,30 @@
    "id": "chico-honeyworks-chase"
   },
   {
+   "about": "VTuberka z hololive (1. generacja).",
+   "artist": "白上フブキ (Shirakami Fubuki)",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-06",
+   "songAbout": "Premiera zapowiedziana: opening 2. coura anime „凶乱令嬢ニア・リストン”, napisany przez Fear, and Loathing in Las Vegas.",
+   "title": "White Dawn",
+   "url": "https://kai-you.net/article/97585",
+   "id": "shirakami-fubuki-white-dawn"
+  },
+  {
+   "about": "Wokalistka anisong znana m.in. z openingów Demon Slayera i Sword Art Online.",
+   "artist": "LiSA",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-05",
+   "songAbout": "Premiera zapowiedziana (cyfrowo 5.01): opening anime „雑用付与術師が自分の最強に気付くまで”.",
+   "title": "Ecstatic Buffer",
+   "url": "https://www.sonymusic.co.jp/artist/lisa/info/589676",
+   "id": "lisa-ecstatic-buffer"
+  },
+  {
    "about": "Oozora Subaru to energiczna VTuberka z 2. generacji hololive.",
    "artist": "大空スバル (Oozora Subaru)",
    "foundAt": "2026-12-28",
@@ -96,6 +120,18 @@
    "title": "超快晴コンティニュー！！",
    "url": "https://holoindex.com/articles/oozora-subaru-choukaisei-continue-sudachi-ed",
    "id": "oozora-subaru-choukaisei-continue"
+  },
+  {
+   "about": "suzie – producentka z kręgu vocaloidowego i syntezatorów śpiewających.",
+   "artist": "suzie feat. MENACE-R",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-02",
+   "songAbout": "Nowy singiel z głosem MENACE-R.",
+   "title": "YAWN",
+   "url": "https://youtu.be/bDnvknVHtOY",
+   "id": "suzie-menace-r-yawn"
   },
   {
    "about": "HoYoFair to fanowsko-oficjalny projekt twórczości wokół gier HoYoverse.",
@@ -110,6 +146,30 @@
    "id": "hoyofair-gakkun-zhongli-a-vocal-fantasy"
   },
   {
+   "about": "いのうつはSA – vocaloidowy producent.",
+   "artist": "いのうつはSA feat. 初音ミク",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-01",
+   "songAbout": "Noworoczny utwór z Hatsune Miku.",
+   "title": "Xin chàoでしょ！",
+   "url": "https://youtu.be/MaNNL_rhKcs",
+   "id": "inoutsu-sa-xin-chao-desho"
+  },
+  {
+   "about": "Duet VTuberek hololive: Nakiri Ayame i Shirakami Fubuki.",
+   "artist": "いろはにほへっと あやふぶみ",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-01",
+   "songAbout": "Noworoczna oryginalna piosenka z MV.",
+   "title": "鬼獣乱舞 (Kijū Ranbu)",
+   "url": "https://music.apple.com/jp/album/onikemoranbu-single/6850521288?uo=4",
+   "id": "irohanihohetto-ayafubumi-kijuu-ranbu"
+  },
+  {
    "about": "Japońskie wokalistki i seiyuu; Aimi Tanaka znana m.in. z roli Umaru w „Himouto! Umaru-chan”.",
    "artist": "田中あいみ & 住田愛子",
    "foundAt": "2027-01-01",
@@ -120,6 +180,30 @@
    "title": "Get Wild (Cover)",
    "url": "https://music.apple.com/jp/album/get-wild-cover-single/6853224188?uo=4",
    "id": "tanaka-aimi-sumita-aiko-get-wild-cover"
+  },
+  {
+   "about": "Suara to wokalistka anisong i VN; SOUND HOLIC – znany krąg aranżacji Touhou.",
+   "artist": "東方LostWord feat. Suara × SOUND HOLIC",
+   "foundAt": "2027-01-02",
+   "kind": "MV",
+   "pick": true,
+   "released": "2027-01-01",
+   "songAbout": "Aranżacja „有頂天変 ~ Wonderful Heaven” z MV dla gry Touhou LostWord.",
+   "title": "SVARGA",
+   "url": "https://gamepedia.jp/archives/115546",
+   "id": "touhou-lostword-suara-sound-holic-svarga"
+  },
+  {
+   "about": "VTuberka z hololive (4. generacja), znana ze śpiewania.",
+   "artist": "角巻わため (Tsunomaki Watame)",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2027-01-01",
+   "songAbout": "Imprezowy numer na rok owcy: tekst まろん (IOSYS), muzyka 堀江晶太, gościnnie Shirakami Fubuki.",
+   "title": "わためのドドド☆パーリナイ",
+   "url": "https://www.youtube.com/watch?v=q8D8CRtB38s",
+   "id": "tsunomaki-watame-watame-no-dododo-party-night"
   },
   {
    "about": "Producent elektroniki i muzyki vocaloidowej.",
@@ -144,6 +228,18 @@
    "title": "サバヰバ",
    "url": "https://youtu.be/iWc4FTJ6TmU",
    "id": "mizui-deleplus-e-sabaiba"
+  },
+  {
+   "about": "電音部 (Denonbu) – muzyczny projekt klubowy Bandai Namco z postaciami-DJ-kami.",
+   "artist": "中野電脳 & 電音部",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-31",
+   "songAbout": "Klubowy singiel z udziałem postaci Inukai Lulu.",
+   "title": "Moshimo.. (feat. INUKAI LULU (CV:YURICO))",
+   "url": "https://music.apple.com/jp/album/moshimo-feat-inukai-lulu-cv-yurico-single/6840226792?uo=4",
+   "id": "nakano-dennou-denonbu-moshimo"
   },
   {
    "about": "Producent vocaloidowy i kompozytor do gier rytmicznych, znany z gęstych, chiptune'owo-rockowych aranży.",
@@ -278,6 +374,18 @@
    "id": "mugendai-mewtype-undead-cover"
   },
   {
+   "about": "VTuberka z hololive DEV_IS (ReGLOSS).",
+   "artist": "一条莉々華 (Ichijou Ririka)",
+   "foundAt": "2027-01-02",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-29",
+   "songAbout": "Cover klasyka Lii, openingu AIR.",
+   "title": "鳥の詩",
+   "url": "https://www.youtube.com/watch?v=q9TqdK3jJd8",
+   "id": "ichijou-ririka-tori-no-uta"
+  },
+  {
    "about": "Key to studio visual novel (Clannad, Angel Beats!), znane z mocnych ścieżek dźwiękowych.",
    "artist": "Key (VISUAL ARTS)",
    "foundAt": "2026-12-13",
@@ -314,6 +422,18 @@
    "id": "key-summer-pockets-illumina"
   },
   {
+   "about": "VTuberka z hololive (holoX).",
+   "artist": "鷹嶺ルイ (Takane Lui)",
+   "foundAt": "2027-01-02",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-29",
+   "songAbout": "Cover wydany pod koniec roku konia.",
+   "title": "ファンファーレ",
+   "url": "https://holoindex.com/articles/omaru-polka-youtube-gaming-replay-2026",
+   "id": "takane-lui-fanfare"
+  },
+  {
    "about": "Twórca ze sceny syntezatorów głosu (Vocaloid i pokrewne).",
    "artist": "estinhasto・wav feat. Maru-ware Mokuba",
    "foundAt": "2026-12-29",
@@ -324,6 +444,18 @@
    "title": "GIMMICK GIRL",
    "url": "https://youtu.be/3oeygR6fR_g",
    "id": "estinhasto-wav-gimmick-girl"
+  },
+  {
+   "about": "VTuberki z hololive.",
+   "artist": "尾丸ポルカ, 不知火フレア, 儒烏風亭らでん, 虎金妃笑虎",
+   "foundAt": "2027-01-02",
+   "kind": "cover",
+   "pick": false,
+   "released": "2026-12-28",
+   "songAbout": "Cover piosenki z Umamusume na pożegnanie roku konia.",
+   "title": "めにしゅき♡ラッシュっしゅ！",
+   "url": "https://www.youtube.com/watch?v=Y1OdONXfcjo",
+   "id": "omaru-polka-menishuki-rushshu"
   },
   {
    "about": "picco to japoński producent muzyki elektronicznej i utworów Vocaloid, współpracujący m.in. z IOSYS i 電音部.",
@@ -338,6 +470,18 @@
    "id": "picco-rimuru-sirius-wo-sagashite"
   },
   {
+   "about": "Camellia (かめりあ) – japoński producent J-core i muzyki do gier rytmicznych.",
+   "artist": "Camellia",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-27",
+   "songAbout": "Nowy singiel Camellii.",
+   "title": "Jiufen: Lanterns in the Mist",
+   "url": "https://musicbrainz.org/release-group/16afbb2c-13af-4b77-a09b-eccc036b6445",
+   "id": "camellia-jiufen-lanterns-in-the-mist"
+  },
+  {
    "about": "GuitarHeroPianoZero to niezależny producent tworzący piosenki z wokalami syntezatorowymi.",
    "artist": "GuitarHeroPianoZero feat. OLIVER Altair",
    "foundAt": "2026-12-28",
@@ -348,6 +492,18 @@
    "title": "Memories",
    "url": "https://youtu.be/jJAymW7F0Es",
    "id": "guitarheropianozero-memories"
+  },
+  {
+   "about": "D.watt (IOSYS) – producent z kręgu denpa i muzyki klubowej.",
+   "artist": "D.watt",
+   "foundAt": "2027-01-02",
+   "kind": "singiel",
+   "pick": false,
+   "released": "2026-12-26",
+   "songAbout": "Singiel w klimacie brazylijskiego funku (sądząc po tytule).",
+   "title": "RIO FUNK",
+   "url": "https://music.apple.com/jp/album/rio-funk-single/6854555661?uo=4",
+   "id": "d-watt-rio-funk"
   },
   {
    "about": "Twórca coverów na syntezatorach głosu.",
